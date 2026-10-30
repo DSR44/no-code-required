@@ -1,5 +1,5 @@
 ---
-title: "Google I/O 2026: Free AI Tools for Non-Developers | NCR"
+title: "Google I/O 2026: Free AI Tools for Non-Developers | No Code Required"
 hiddenInHomeList: true
 date: 2026-05-31
 draft: false

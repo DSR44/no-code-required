@@ -1,5 +1,5 @@
 ---
-title: "How I Decided Whether to Lock In AI Pricing Before the Custom-Chip Wave Hits Your Bill"
+title: "How I Decided Whether to Lock In AI Pricing Before Custom Chips Hit"
 date: 2026-10-29
 draft: false
 description: "Anthropic is hiring chip designers and every AI lab wants its own silicon. I ran a 20-minute pricing check to decide what to lock in before costs shift."

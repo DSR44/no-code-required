@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Education Study Retracted: What Went Wrong"
+title: "ChatGPT Education Study Retracted: What Went Wrong | No Code Required"
 hiddenInHomeList: true
 date: 2026-06-17
 draft: false

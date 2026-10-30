@@ -1,5 +1,5 @@
 ---
-title: "How Anthropic May Have Talked Itself Into an AI Export Ban"
+title: "Did Anthropic Talk Itself Into an AI Export Ban? | NCR"
 hiddenInHomeList: true
 date: 2026-07-05
 draft: false

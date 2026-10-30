@@ -1,5 +1,5 @@
 ---
-title: "Anthropic's J-Lens: Understanding AI Behavior Made Simple"
+title: "Anthropic's J-Lens: Understanding AI Behavior, No Code Required"
 hiddenInHomeList: true
 date: 2026-07-27
 draft: false
