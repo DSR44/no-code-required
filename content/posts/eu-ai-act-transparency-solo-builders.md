@@ -1,5 +1,5 @@
 ---
-title: "EU AI Act Labeling Rules: A Practical Take for Solo Builders | NCR"
+title: "EU AI Act Labeling Rules: A Practical Take for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-30
 draft: false

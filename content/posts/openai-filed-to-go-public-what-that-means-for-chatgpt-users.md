@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Filed for an IPO: What It Means for ChatGPT Users"
+title: "OpenAI Files for IPO: What It Means for ChatGPT Users"
 hiddenInHomeList: true
 date: 2026-07-02
 draft: false
