@@ -57,3 +57,8 @@ Remotion sidesteps that entirely. The core framework is MIT-licensed on GitHub w
 There's a commercial "Remotion Studio" product that adds a visual preview editor and cloud rendering, but the framework itself remains free. For teams generating thousands of videos monthly — think e-commerce product showcases, personalized marketing clips, or automated social content — self-hosting the renderer can cut costs by 80-90% compared to per-render SaaS pricing.
 
 The trade-off? You need a Node.js environment with enough CPU and memory to handle rendering. A 30-second 1080p video might take 2-5 minutes to render on a standard cloud instance. For batch jobs, you'll want to set up a queue system like BullMQ or use Remotion's built-in Lambda rendering for parallel processing across AWS infrastructure.
+## Related reading
+
+- [making a TikTok video with AI](https://www.nocoderequired.net/posts/tiktok-dance-video-ai-for-39-cents/)
+- [white-labeling Cal.com for profit](https://www.nocoderequired.net/posts/white-label-cal-com-resell/)
+- [building an AI content engine](https://www.nocoderequired.net/posts/i-built-an-entire-content-engine-for-60-month/)

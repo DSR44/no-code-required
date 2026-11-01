@@ -94,3 +94,8 @@ I ran the same 12,000-task-per-month workload through all three tools to compare
 ## Which plan should you pick?
 
 Start with your task math, not the plan names. Count your likely runs per month, multiply by the number of actions per run, and compare that number against the tiers above. Under 100 tasks with simple two-step needs: stay free. Anything multi-step: Professional, and budget for growth, because task usage always grows faster than you predict. Teams sharing automations: Team tier, and no cheaper alternative matches Zapier's collaboration features yet. If your task count crosses 10,000 a month, price the same workload in Make before you renew — that five-minute comparison is usually worth $80+ a month.
+## Related reading
+
+- [my honest switch from Zapier to Make](https://www.nocoderequired.net/posts/zapier-vs-make-2026-switched-what-happened/)
+- [Zapier vs Make costs compared](https://www.nocoderequired.net/posts/zapier-vs-make-2026-updated-comparison/)
+- [whether Make's free plan is enough](https://www.nocoderequired.net/posts/make-com-pricing-2026-free-plan/)

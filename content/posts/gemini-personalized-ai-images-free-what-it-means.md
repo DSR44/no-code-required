@@ -87,3 +87,8 @@ Start with the first one. It's the fastest way to see what the model actually kn
 ## Is it worth using?
 
 Yes, with eyes open. It's free, it's fast, and it produces personalized images no competitor can match right now because no competitor has your Google data. The costs are privacy-based, not financial, and you can dial them down to whatever level sits comfortably. With Gemini 4 Carbon's improvements landing and third-party app access expanding, the personalization will only get sharper — which cuts both ways. Try it with Photos connected only, run one of the prompts above, and decide from there.
+## Related reading
+
+- [when free AI image generation helps](https://www.nocoderequired.net/posts/gemini-free-personalized-images-google-data-practical/)
+- [what Gemini's free images mean](https://www.nocoderequired.net/posts/gemini-personalized-ai-image-generation-free/)
+- [solopreneur's guide to Gemini images](https://www.nocoderequired.net/posts/gemini-free-ai-images-solopreneurs-2026/)

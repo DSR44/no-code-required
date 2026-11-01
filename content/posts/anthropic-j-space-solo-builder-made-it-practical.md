@@ -57,3 +57,8 @@ Second, pick a prompt you care about. Something you'd actually use in your produ
 Third, test edge cases. Send the model a tricky prompt — a trick question, a request it should refuse, a prompt that's ambiguous. Watch what J-space does. Does it light up with "this seems wrong" or "I'm not sure"? That's useful information. It tells you where your prompt needs work or where the model might fail.
 
 One thing to keep in mind: J-lens works best as a diagnostic tool, not a production feature. It's slow, and the output is noisy. But for testing and debugging prompts, it's one of the most useful things to come out of AI research in the last year.
+## Related reading
+
+- [what J-Space means for no-code builders](https://www.nocoderequired.net/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/)
+- [when AI groupthink hurts solo builders](https://www.nocoderequired.net/posts/ai-groupthink-problem-solo-builders/)
+- [what's inside Claude's hidden mind](https://www.nocoderequired.net/posts/claude-world-models-solo-builders-practical-guide/)

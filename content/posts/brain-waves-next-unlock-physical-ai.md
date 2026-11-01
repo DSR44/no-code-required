@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "brain-waves-next-unlock-physical-ai"
 date: 2026-08-16
 draft: false
-description: "Brain-computer interfaces are moving from medical devices to consumer AI tools. Here's what's actually happening and what it means for non-coders."
+description: "Brain-computer interfaces are moving from medical devices to consumer AI tools. Explore the evidence on brain waves as the next unlock for physical AI — no code required."
 tags: ["AI tools", "brain-computer interface", "physical AI", "neural interface", "no-code"]
 categories: ["tools"]
 slug: "brain-waves-next-unlock-physical-ai"

@@ -1,5 +1,5 @@
 ---
-title: "How to Reach OpenAI, Anthropic, and Gemini Models Through One Cloud Bill After the Google–OpenAI Deal"
+title: "Access OpenAI, Anthropic & Gemini Models on One Cloud Bill"
 date: 2026-10-31
 draft: false
 description: "OpenAI's GPT models land in Google Cloud's Model Garden and Antigravity. How solo builders reach all three top AI labs through one spend commitment."

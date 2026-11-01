@@ -91,3 +91,8 @@ None of these kill the thesis. They just mean the $2.3B valuation assumes execut
 Three things will tell you whether this bet pays off within 18 months. First, a signed licensing deal with a major publisher — that validates the data supply. Second, a manipulation demo, not just navigation, because manipulation is where the commercial market actually lives. Third, a customer: someone paying for a robot trained this way, deployed somewhere real.
 
 If those land, gameplay data becomes the default training substrate for embodied AI, and General Intuition's early position looks prescient. If they don't, the company becomes a cautionary tale about transferring skills across a gap that looked smaller than it was. Either way, the next year settles it, and the eight-minute office demo is the reason I'm leaning toward the first outcome.
+## Related reading
+
+- [startup training AI on game data](https://www.nocoderequired.net/posts/general-intuition-ai-agents-video-game-data/)
+- [the $2.3B valuation explained](https://www.nocoderequired.net/posts/general-intuition-2-billion-valuation-nerve-gamers/)
+- [AI agents running in loops](https://www.nocoderequired.net/posts/the-ai-world-is-getting-loopy/)

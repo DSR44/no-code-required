@@ -1,5 +1,5 @@
 ---
-title: "How to Set Up a Voice-First AI Workflow Before OpenAI's Hardware Devices Ship"
+title: "How to Build a No-Code Voice AI Workflow Before OpenAI Hardware Ships"
 date: 2026-11-01
 draft: false
 description: "OpenAI is building a family of hardware devices for ChatGPT. Here's how to set up voice-first AI workflows today so you're ready the moment they ship."
@@ -12,6 +12,17 @@ TocOpen: false
 cover:
   image: "/images/posts/openai-hardware-devices-voice-workflow.jpg"
   alt: "Zoe at a coffee-shop table talking into her phone while a laptop shows an AI workflow, surprised expression"
+faqs:
+  - q: "What I actually did"
+    a: "I picked my five most-repeated AI tasks and forced myself to do every one of them by voice for a full workday. No typing prompts. I used ChatGPT's voice mode on my phone, voice dictation in my browser, and a custom GPT I'd built months ago and mostly ignored."
+  - q: "What Brockman actually said"
+    a: "The interview covered more than devices, and a few details matter for anyone planning around this."
+  - q: "Do this yourself"
+    a: "Here's the setup I landed on after the experiments. Total time: about 20 minutes, all free."
+  - q: "What failed"
+    a: "Voice dictation mangles proper nouns relentlessly. Client names, product names, anything not in a dictionary — the AI guesses, sometimes hilariously, sometimes expensively. One client email went out with the wrong company name because I didn't proof the dictated draft."
+  - q: "Who should skip this"
+    a: "If your AI work is mostly editing and refining existing text, keep typing. Precision editing by voice is slower and more error-prone, full stop."
 ---
 {{< audio src="/audio/openai-hardware-devices-voice-workflow.mp3" >}}
 

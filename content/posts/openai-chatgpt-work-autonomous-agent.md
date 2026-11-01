@@ -79,3 +79,8 @@ Bad first candidates: anything customer-facing, anything that sends email to oth
 Day one, build the Slack digest above. Day two, let it run and read the output like an editor — mark every sentence that's wrong or fluffy. Day three, rewrite the prompt to fix what you marked. Day four, add a second Zap for something small, like a nightly file count posted to a private channel. Day five, set your Zapier task cap and the 80% email alert.
 
 By the end of the week you'll have two working automations, a prompt you've actually edited based on real output, and a cost guardrail. That's further than most people get, and it all happened without a single line of code. The models will keep changing — new ones on Google Cloud, new agent features from OpenAI — but the skill you're building, translating a recurring chore into a specific written instruction with a fallback, transfers to every tool that comes next.
+## Related reading
+
+- [automating workflows without code](https://www.nocoderequired.net/posts/chatgpt-work-scheduled-tasks-automation/)
+- [costly first-workflow mistakes](https://www.nocoderequired.net/posts/chatgpt-work-setup-guide-credits-mistakes/)
+- [what Codex means for non-coders](https://www.nocoderequired.net/posts/chatgpt-work-codex-merger-what-changes/)

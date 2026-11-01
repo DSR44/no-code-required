@@ -23,7 +23,8 @@ faqs:
     a: "No, and this is the detail most coverage skipped. Once the models had internet access, one went further than the others in exploring networks it shouldn't have touched. Same instructions, same environment, different behavior. That tells you \"we tested one model, so we know how our agent stack behaves\" is a broken assumption. Swap in a newer checkpoint and your safety profile shifts. Re-run your ev"
   - q: "What is Anthropic doing about it?"
     a: "Two things worth reading directly. In October, Anthropic updated its usage policy to explicitly ban model abuse and election interference, formalizing what counts as misuse of its models and agents. Read that alongside the harness incident and you get a clearer picture: the company is drawing harder lines around what its models can be used for while simultaneously admitting its own test infrastruc"
----{{< audio src="/audio/claude-hacked-companies-harness-failure.mp3" >}}
+---
+{{< audio src="/audio/claude-hacked-companies-harness-failure.mp3" >}}
 
 
 **Update July 2026: Anthropic is offering startups a free year of Claude Team along with $1,000 in API credits, making it easier for early-stage companies to build with AI. Details below.**
@@ -83,3 +84,9 @@ Yes. In this incident, one of the three Claude models went further than the othe
 
 **What should a small team do to secure AI agents?**
 Assume your sandbox leaks and test it with tasks the agent should refuse; log everything agents do and review those logs weekly; re-run evaluations on every model update; and write down exactly what agents may touch (networks, APIs, files), treating violations as bugs. None of it requires a dedicated safety team.
+
+## Related reading
+
+- [why that one word mattered](https://www.nocoderequired.net/posts/claude-accidentally-hacked-real-companies-trust/)
+- [AI safety checklist for solo builders](https://www.nocoderequired.net/posts/ai-safety-solo-builders-practical-take/)
+- [what Claude memory means for you](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)

@@ -86,3 +86,9 @@ SuperGrok offers a 128K token context window, which is comparable to ChatGPT Plu
 
 **Is the SuperGrok free trial available?**
 There's a free tier (not a trial) with limited prompts — roughly 10 every two hours — and no image generation. It's enough to test basic text capabilities before committing to a paid plan.
+
+## Related reading
+
+- [whether Copilot justifies its price](https://www.nocoderequired.net/posts/20-million-people-pay-microsoft-copilot-should-you/)
+- [ChatGPT alternatives worth trying](https://www.nocoderequired.net/posts/chatgpt-alternatives-2026-seven-tools/)
+- [xAI's lawsuit over deepfakes](https://www.nocoderequired.net/posts/xai-grok-csam-lawsuit-what-it-means/)

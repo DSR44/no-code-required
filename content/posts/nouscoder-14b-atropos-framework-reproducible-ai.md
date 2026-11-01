@@ -1,9 +1,9 @@
 ---
-title: "NousCoder-14B & Atropos: What Fully Reproducible AI Means"
+title: "NousCoder-14B & Atropos: Fully Reproducible AI | No Code Required"
 hiddenInHomeList: true
 date: 2026-07-05
 draft: false
-description: "Nous Research open-sourced NousCoder's entire training pipeline — not just weights. Here's why that changes everything for AI coding tools."
+description: "Discover how NousCoder-14B and Atropos deliver fully reproducible AI training. We break down the evidence behind open-source code models—no code required to follow along."
 tags: ["AI tools", "open source", "AI coding", "reinforcement learning", "no-code"]
 categories: ["tools"]
 slug: "nouscoder-14b-atropos-framework-reproducible-ai"

@@ -1,5 +1,5 @@
 ---
-title: "Edit Videos by Talking to Google's New AI — No Code Required"
+title: "Edit Videos by Talking to Google's New AI"
 hiddenInHomeList: true
 date: 2026-05-25
 draft: false

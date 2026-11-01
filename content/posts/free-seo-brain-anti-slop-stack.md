@@ -1,5 +1,5 @@
 ---
-title: "Free SEO Stack: Auto-Fix Your Blog With Python, No Code Required"
+title: "Free SEO Stack: Auto-Fix Your Blog With Python, No Code Needed"
 hiddenInHomeList: true
 date: 2026-08-31
 draft: false
