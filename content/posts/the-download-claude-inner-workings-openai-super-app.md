@@ -3,7 +3,7 @@ title: "Claude Memory & OpenAI's Super App: What It Means for You"
 hiddenInHomeList: true
 date: 2026-07-12
 draft: false
-description: "I break down Claude's new memory and OpenAI's app plans, showing you exactly how to use these tools to work smarter today."
+description: "Claude memory is here—and OpenAI's super app isn't far behind. I break down what these AI upgrades actually mean for your workflow, with evidence, not hype."
 tags: ["AI tools", "Anthropic", "OpenAI", "Claude", "ChatGPT", "no-code"]
 categories: ["tools"]
 slug: "the-download-claude-inner-workings-openai-super-app"
@@ -73,3 +73,9 @@ Yes. Anthropic's experiments showed they could swap internal representations—m
 
 **How do you verify AI outputs from tools like Claude and ChatGPT Work?**
 Break complex tasks into phases with checkpoints. For Claude, ask for step-by-step reasoning before the final answer. For ChatGPT Work, require summaries or key data points at the end of each phase before allowing the AI to proceed.
+
+## Related reading
+
+- [OpenAI's IPO filing explained](https://www.nocoderequired.net/posts/openai-filed-to-go-public-what-that-means-for-chatgpt-users/)
+- [Anthropic's pharma play for builders](https://www.nocoderequired.net/posts/anthropic-claude-science-pharma-solo-builders/)
+- [Claude's J-space discovery for solo builders](https://www.nocoderequired.net/posts/what-anthropics-claude-discovery-actually-means-solo-builders/)

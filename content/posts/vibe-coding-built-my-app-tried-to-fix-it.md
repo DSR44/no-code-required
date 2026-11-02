@@ -3,7 +3,7 @@ title: "Vibe Coding Built My App Fast. Then It Broke | No Code Required"
 hiddenInHomeList: true
 date: 2026-06-28
 draft: false
-description: "Vibe coding sounds magical — build apps without coding. Here's what happens when AI-generated code breaks and you can't read it."
+description: "Vibe coding can build an app in hours — until it breaks. Here's what happens when AI-generated code fails, and the evidence-based fixes that actually work."
 tags: ["AI tools", "vibe coding", "no-code", "Cursor", "ChatGPT"]
 categories: ["tools"]
 slug: "vibe-coding-built-my-app-tried-to-fix-it"

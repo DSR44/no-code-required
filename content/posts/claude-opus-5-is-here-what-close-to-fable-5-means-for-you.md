@@ -3,7 +3,7 @@ title: "Claude Opus 5: The Only AI Model You Need | No Code Required"
 hiddenInHomeList: true
 date: 2026-08-14
 draft: false
-description: "I tested Claude Opus 5 for two weeks straight. Here's why it replaced every other AI tool in my workflow—and the exact steps to get the most out of it."
+description: "I tested Claude Opus 5 for two weeks straight. Here's my evidence-based review of its performance, strengths, and limits—no hype, just what you need to know."
 tags: ["AI tools", "Claude", "Anthropic", "no-code"]
 categories: ["tools"]
 slug: "claude-opus-5-is-here-what-close-to-fable-5-means-for-you"
@@ -77,3 +77,8 @@ No model is perfect, and Opus 5 has clear weaknesses worth knowing before you sw
 **Pricing isn't cheap.** At $15 per million input tokens and $75 per million output tokens, Opus 5 costs more than GPT-5.6 Sol ($12/$60) and significantly more than Sonnet 5 ($3/$15). The effort toggle helps, but heavy users will still see substantial bills.
 
 I've kept my ChatGPT Plus subscription for now. Opus 5 handles 80% of what I need; the remaining 20% still lives elsewhere.
+## Related reading
+
+- [the Claude Fable 5 comeback](https://www.nocoderequired.net/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/)
+- [surviving an AI model shutdown](https://www.nocoderequired.net/posts/claude-fable-ban-one-ai-model-risk/)
+- [what the Anthropic AI ban means](https://www.nocoderequired.net/posts/who-decides-when-ai-is-too-dangerous/)

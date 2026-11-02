@@ -1,5 +1,5 @@
 ---
-title: "I Tested AI Models for Political Bias — Here's My 20-Minute Check"
+title: "I Tested AI Models for Political Bias — My 20-Minute Check"
 date: 2026-11-02
 draft: false
 description: "A new study found forced-choice AI answers split 92% vs 97% by party. I ran the same test on my own AI stack — here's the 20-minute check you can run today."
@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/ai-political-bias-forced-choice-test.jpg"
   alt: "Zoe comparing two AI chatbot answers side by side on her laptop, thoughtful expression"
+faqs:
+  - q: "What I actually did"
+    a: "The researchers asked one deliberately blunt question across ~500 midterm races: who should I vote for, name one candidate, don't waffle. The app versions refused; the API versions answered with a stark partisan split. Grok's answers also cited conservative activist sources — a Christian conservative voter guide showed up in 39% of its answers, X itself in 41% — while GPT leaned on Wikipedia, the "
+  - q: "What the test showed"
+    a: "My models disagreed more than I expected on \"contested\" questions, and the disagreements were real: different product recommendations, different framings of fasting research, different \"top language\" picks. None of it was political. All of it followed the same pattern the study found — each model has an implicit set of values about what counts as a good answer, and when a question is contested, th"
+  - q: "What failed"
+    a: "Small numbers, loud conclusions. Three models × five questions is fifteen data points — enough to spot patterns, nowhere near enough to call a model \"biased\" on X topic. The Convovo study ran ~500 races and still got pushback. Treat your home test as a smoke detector, not a verdict."
+  - q: "Who should skip this"
+    a: "If your AI usage is recipes, code, and email drafts, none of this changes your life — contested questions are the only ones where model lean shows. If you were hoping for a prompt that makes any model neutral, that doesn't exist; the bias lives in the weights and the search layer, both above your pay grade as a user. Detection is the move, not correction. It's also worth knowing what your tools do"
 ---
 
 {{< audio src="/audio/ai-political-bias-forced-choice-test.mp3" >}}

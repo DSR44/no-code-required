@@ -1,5 +1,5 @@
 ---
-title: "Reward hacking and suspected Iranian cyberattacks: A take for solo builders"
+title: "Reward hacking & suspected Iranian cyberattacks: a take for solo builders"
 hiddenInHomeList: true
 date: 2026-09-29
 draft: false

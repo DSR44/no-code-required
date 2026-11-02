@@ -3,7 +3,7 @@ title: "General Intuition's $2.3B Bet on Game Data for AI | NCR"
 hiddenInHomeList: true
 date: 2026-07-07
 draft: false
-description: "I break down why General Intuition paid $2.3B for video game data to train AI, what it means, and the tools I'd use to follow this space myself."
+description: "Why General Intuition paid $2.3B for video game data to train AI — the evidence, the strategy, and what it means for the future of AI agents."
 tags: ["AI agents", "video games", "AI training", "no-code"]
 categories: ["tools"]
 slug: "general-intuition-gameplay-data-training-ai-agents"

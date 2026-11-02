@@ -29,7 +29,7 @@ faqs:
 
 {{< audio src="/audio/the-7-ai-tools-id-learn-first-if-i-started-over-in-2026.mp3" >}}
 
-# 7 AI Tools to Learn First (In This Exact Order) | NCR — No Code Required
+## 7 AI Tools to Learn First (In This Exact Order) | NCR — No Code Required
 
 Someone asked me last week: "If you knew nothing about AI and had to start over, what would you learn first?" Not which tools are best — but what to learn, in what order, and why that sequence matters.
 

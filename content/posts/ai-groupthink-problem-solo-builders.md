@@ -3,7 +3,7 @@ title: "AI Groupthink: A Warning for Solo Builders | No Code Required"
 hiddenInHomeList: true
 date: 2026-07-18
 draft: false
-description: "LLMs converge on similar outputs, creating AI groupthink. Here's what that means for solo builders and how to avoid generic AI-generated content."
+description: "AI groupthink is real: LLMs converge on the same answers, and solo builders are at risk. See the evidence and learn how to keep your independent thinking sharp."
 tags: ["AI tools", "no-code", "solo builders", "LLMs", "AI content"]
 categories: ["tools"]
 slug: "ai-groupthink-problem-solo-builders"

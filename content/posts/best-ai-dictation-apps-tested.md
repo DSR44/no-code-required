@@ -1,5 +1,5 @@
 ---
-title: "Best AI Dictation Apps: Tested for Speed &amp; Accuracy"
+title: "Best AI Dictation Apps Tested for Speed &amp; Accuracy"
 hiddenInHomeList: true
 date: 2026-05-09
 draft: false
@@ -176,3 +176,9 @@ Superwhisper, VoiceInk, and Whisper all support offline use. Wispr Flow and Otte
 ---
 
 *Some links above are affiliate links. If you sign up through them, I may earn a small commission at no extra cost to you. I only recommend tools I actually use.*
+
+## Related reading
+
+- [a single prompt that changed everything](https://www.nocoderequired.net/posts/the-one-prompt-that-changed-everything/)
+- [best AI image generators I tested](https://www.nocoderequired.net/posts/best-ai-image-generators/)
+- [my automation pipeline setup](https://www.nocoderequired.net/posts/my-automation-pipeline/)

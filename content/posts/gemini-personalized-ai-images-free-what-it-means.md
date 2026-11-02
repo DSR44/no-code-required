@@ -3,7 +3,7 @@ title: "Google Gemini's Free AI Image Generation: What It Means | NCR"
 hiddenInHomeList: true
 date: 2026-07-17
 draft: false
-description: "I tried Gemini's free AI photo generator so you don't have to — here's how it works, what it gets right, and the limits Google won't tell you about."
+description: "Discover what Google Gemini's free AI image generation really delivers. Evidence-based review of features, quality, and limits — no hype, just what you need to know."
 tags: ["Google Gemini", "AI images", "personalized AI", "free AI tools", "Nano Banana"]
 categories: ["tools"]
 slug: "gemini-personalized-ai-images-free-what-it-means"
