@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "doordash-cli-agentic-commerce-solo-builders"
 date: 2026-08-03
 draft: false
-description: "DoorDash launched a CLI for developers. Here's what agentic commerce means for solo builders and how to get ahead of the curve."
+description: "DoorDash CLI puts agentic commerce in developers' hands. Here's what solo builders need to know about ordering via AI agents—no code required."
 tags: ["ai-agents", "solo-builders", "agentic-commerce", "developer-tools", "automation"]
 categories: ["tools"]
 keywords: ["DoorDash CLI", "agentic commerce", "AI agent ordering", "solo builder tools", "command line food ordering"]

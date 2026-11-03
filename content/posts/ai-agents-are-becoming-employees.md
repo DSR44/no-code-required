@@ -3,7 +3,7 @@ title: "Hiring an AI Agent as Your Next Employee"
 hiddenInHomeList: true
 date: 2026-06-29
 draft: false
-description: "AI agents aren't just tools anymore — they're taking on employee-level roles. Here's what that means for solo creators and small businesses."
+description: "Discover how to hire an AI agent as your next employee—no code required. Evidence-based insights on deploying AI agents to cut costs and boost productivity."
 tags: ["AI tools", "AI agents", "automation", "business", "no-code"]
 categories: ["tools"]
 slug: "ai-agents-are-becoming-employees"

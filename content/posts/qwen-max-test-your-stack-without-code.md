@@ -1,5 +1,5 @@
 ---
-title: "Test Qwen-Max Against Your Stack Without Code: My 30-Minute Method"
+title: "Test Qwen-Max Against Your Stack, No Code Needed: My 30-Min Method"
 date: 2026-10-03
 draft: false
 description: "Alibaba's open-weight Qwen-Max is challenging US AI dominance. Here's how I tested it against my own stack without code — and the 30-minute method to copy."

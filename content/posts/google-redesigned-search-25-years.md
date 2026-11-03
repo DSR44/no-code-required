@@ -1,9 +1,9 @@
 ---
-title: "Google Redesigned Search: What Changed for Non-Coders"
+title: "Google's Redesigned AI Search: What Changed for Non-Coders"
 hiddenInHomeList: true
 date: 2026-06-27
 draft: false
-description: "Google just overhauled its search box with AI. Here's what changed, what it means for non-coders, and how to use the new features today."
+description: "Google's AI-powered search redesign changes how results appear. Here's what non-coders need to know, what actually changed, and how to adapt—no code required."
 tags: ["Google Search", "AI tools", "no-code", "Gemini", "AI Mode"]
 categories: ["tools"]
 slug: "google-redesigned-search-25-years"
@@ -72,3 +72,8 @@ These features are live now in most countries where AI Mode is available. Here's
 4. After getting an AI Overview, click "Ask a follow-up" to start a conversation.
 
 If you don't see the new box yet, check that your Chrome browser is updated to the latest version. Google is rolling this out gradually, so it might take a few days to reach your account.
+## Related reading
+
+- [Google's $100/month AI plan](https://www.nocoderequired.net/posts/google-ai-ultra-plan-100-dollars/)
+- [AI agent that shops and books for you](https://www.nocoderequired.net/posts/google-ai-agents-browse-web-for-you/)
+- [Gemini in everyday cars](https://www.nocoderequired.net/posts/google-gemini-in-cars-what-changes-for-you/)

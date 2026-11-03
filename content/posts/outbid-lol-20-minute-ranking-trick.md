@@ -1,5 +1,5 @@
 ---
-title: "Startups Pay $10K for This Ranking Trick — I Tested the Free Version in 20 Minutes"
+title: "Startups Pay $10K for This Ranking Trick — I Tested It Free"
 date: 2026-11-03
 draft: false
 description: "Startups pay up to $10,000 to rank on outbid.lol. I studied the pay-to-rank leaderboard for 20 minutes and copied what wins attention — free."
@@ -12,6 +12,13 @@ TocOpen: false
 cover:
   image: "/images/posts/outbid-lol-20-minute-ranking-trick.jpg"
   alt: "Zoe at a laptop studying a public leaderboard of product listings in a warm coffee shop"
+faqs:
+  - q: "What I actually did"
+    a: "I opened outbid.lol, picked the closest category to my product, sorted the board by All-time, and studied the top 10 paid listings. Then I read only one thing: the one-line description under each product name. I wrote down every verb they used and every promise they made. Fifteen minutes of reading, five minutes of writing."
+  - q: "Do this yourself (20 minutes, no code, today)"
+    a: "1. Open outbid.lol and find your category (2 minutes). Sort by All-time. Ignore the bid amounts at first — read the descriptions. 2. Steal the verbs, not the claims (5 minutes). Screenshot the top 10 one-liners. Count how many words each spends on features (usually none) versus outcomes (usually all). 3. Rewrite your first line (5 minutes). Your homepage headline, your Product Hunt tagline, your d"
+  - q: "Who should skip this"
+    a: "If you already have a channel that works, skip the bidding. If SEO, a community, or one good automation pipeline sends you steady traffic, a pay-to-rank board is a research tool, not a strategy. Spend the $10 on a listing only if you need a fast public feedback number. If you're still deciding where distribution should come from at all, start with the stack I'd build with $0 today — free distribut"
 ---
 
 {{< audio src="/audio/outbid-lol-20-minute-ranking-trick.mp3" >}}

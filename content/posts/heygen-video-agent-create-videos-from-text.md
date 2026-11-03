@@ -1,5 +1,5 @@
 ---
-title: "HeyGen's Video Agent: AI Video Creation Without Code | NCR"
+title: "HeyGen's Video Agent: AI Video Creation Without Code"
 date: 2026-07-06
 draft: false
 description: "I built a HeyGen Agent to make AI videos without touching code—here's my step-by-step walkthrough, from setup to publishing. No fluff, just what worked."
@@ -83,3 +83,8 @@ One more tip: regenerate rather than micro-edit when the structure is wrong. Fix
 ## Is it worth the credits?
 
 For most people using HeyGen regularly, yes — with one caveat. If you make one video a month, the standard workflow costs you nothing extra and gives you full control. If you make four or more videos a month, the time savings alone justify the plan, and the agent is the reason. Thirty minutes of monthly output won't cover a heavy content calendar, so check your credit usage before committing to a higher tier.
+## Related reading
+
+- [batch video workflow in 30 minutes](https://www.nocoderequired.net/posts/heygen-batch-video-content-workflow/)
+- [talking-head videos without a camera](https://www.nocoderequired.net/posts/heygen-talking-head-video-no-camera/)
+- [translate videos for global audiences](https://www.nocoderequired.net/posts/heygen-video-translation-global-audiences/)

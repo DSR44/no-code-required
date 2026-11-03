@@ -3,7 +3,7 @@ title: "Claude Science: What Anthropic's Pharma Play Means for AI Builders"
 hiddenInHomeList: true
 date: 2026-07-17
 draft: false
-description: "Anthropic's Claude Science enters pharma drug discovery. Learn what this AI-first strategy means for builders, the no-code future, and healthcare innovation."
+description: "Discover what Anthropic's move into pharma reveals about Claude's science capabilities—and what AI builders should learn from it. Evidence-based analysis inside."
 tags: ["Anthropic", "Claude", "AI tools", "solo builders", "AI agents"]
 categories: ["tools"]
 slug: "anthropic-claude-science-pharma-solo-builders"

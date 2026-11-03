@@ -1,9 +1,9 @@
 ---
-title: "Gemini&#39;s Free AI Images: A Solopreneur&#39;s Guide | NCR"
+title: "Gemini Free AI Images: A Solopreneur's Guide | No Code Required"
 hiddenInHomeList: true
 date: 2026-07-14
 draft: false
-description: "Gemini's personalized AI image generation is now free for US users. Here's how to use it for your business without paying for Midjourney."
+description: "Discover how to use Gemini's free AI images to create pro visuals for your business—no design skills or budget needed. A practical, evidence-based guide."
 tags: ["AI tools", "image generation", "Google", "Gemini", "solopreneurs", "free tools"]
 categories: ["tools"]
 slug: "gemini-free-ai-images-solopreneurs-2026"
