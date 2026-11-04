@@ -2,7 +2,7 @@
 title: "Qwen3.8-Max vs Claude Tested: Who Should Switch and Who Shouldn't"
 date: 2026-10-13
 draft: false
-description: "Alibaba's Qwen3.8-Max hits near-frontier capability at $2 per million tokens. I tested it against my paid stack — here's when switching makes sense."
+description: "We tested Qwen3.8-Max vs Claude on real tasks. Here's who should switch — and who'll regret it — backed by benchmark data and hands-on results."
 tags: ["AI models", "Qwen", "AI pricing"]
 categories: ["tools"]
 slug: "qwen3-8-max-solo-builders-test"

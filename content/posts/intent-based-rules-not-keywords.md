@@ -2,7 +2,7 @@
 title: "Reddit's AI Moderator Replaces Keyword Rules: Writing Intent-Based Rules"
 date: 2026-10-19
 draft: false
-description: "Reddit's Rules Hub replaces brittle keyword matching with AI that reads intent. Here's how to write intent-based rules for your own community or workflow."
+description: "Reddit's AI moderator replaces keyword rules with intent-based moderation. Learn how to write smarter rules—no code required. Evidence-based guide inside."
 tags: ["AI tools", "no-code", "automation", "community management"]
 categories: ["tools"]
 slug: "intent-based-rules-not-keywords"

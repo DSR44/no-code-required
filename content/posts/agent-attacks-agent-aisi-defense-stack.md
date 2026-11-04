@@ -2,7 +2,7 @@
 title: "Rebuilding the UK's AI Agent Defense Stack for My Automations"
 date: 2026-10-18
 draft: false
-description: "The AISI report shows AI agents attacking other AI agents via prompt injection. I adapted the UK's three defenses for non-coder automations — here's the stack."
+description: "The AISI report revealed AI agents attacking other AI agents via prompt injection — so I rebuilt my UK automation defense stack. Here's how, no code required."
 tags: ["AI agents", "AI security", "automation"]
 categories: ["security"]
 slug: "agent-attacks-agent-aisi-defense-stack"

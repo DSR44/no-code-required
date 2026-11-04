@@ -2,7 +2,7 @@
 title: "I Tested the AI Music Detector Behind a Billboard Hot 100 Scandal"
 date: 2026-10-17
 draft: false
-description: "Treblo's open-source classifier flags a Billboard Hot 100 song as 'very likely' AI. What detection tools can and can't do — and your disclosure playbook."
+description: "I tested the AI music detector at the center of a Billboard Hot 100 scandal. Here's what it caught, what it missed, and what it means for music's future."
 tags: ["AI music", "content detection", "AI tools"]
 categories: ["tools"]
 slug: "ai-music-detector-treblo-classifier-test"

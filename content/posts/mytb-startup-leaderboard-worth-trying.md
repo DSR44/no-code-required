@@ -1,5 +1,5 @@
 ---
-title: "Mytb: I Found This on a Startup Leaderboard — Worth It?"
+title: "Mytb: Found It on a Startup Leaderboard — Worth It? | No Code Required"
 date: 2026-11-04
 draft: false
 description: "I found myTB.ai on a startup leaderboard. Here's what this AI bookkeeping tool actually does, what it costs you in effort, and who should skip it."
@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/mytb-startup-leaderboard-worth-trying.jpg"
   alt: "Woman at a laptop reviewing a bookkeeping dashboard with bank statements and coffee, warm editorial photo"
+faqs:
+  - q: "What I actually did"
+    a: "I read myTB.ai end to end — the homepage walkthrough, the pricing page, the FAQ, and their own QuickBooks comparison (which, credit where due, includes columns where QuickBooks wins). No demo account exists that I could find, so this is a product teardown, not a laptop test. I'll tell you exactly where that line is."
+  - q: "Do this yourself"
+    a: "If you run a business with messy books — or more than one entity — here's the shortest path to finding out if this saves you time. Budget one afternoon."
+  - q: "What failed"
+    a: "Being honest about the friction, because a leaderboard bid buys attention and the details are where products earn trust:"
+  - q: "Who should skip this"
+    a: "Skip myTB.ai if you're a freelancer with one entity who already likes your current setup — the switching cost buys you nothing. Skip it if you need invoicing, payroll, or inventory in the same tool; that's QuickBooks territory and they admit it. And skip it if you're not willing to review AI decisions at all — \"Auto\" mode exists, but handing a machine unsupervised write access to your books in mon"
 ---
 
 {{< audio src="/audio/mytb-startup-leaderboard-worth-trying.mp3" >}}

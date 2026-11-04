@@ -2,7 +2,7 @@
 title: "How to Use AI Graphs for 5 Real Workflows — No Code Required"
 date: 2026-10-04
 draft: false
-description: "Graphs aren't a buzzword — they're a shape. Five workflows where branching AI agents pay for themselves, with the steps to copy each one without code."
+description: "Discover how AI graphs power 5 real workflows with no code required. Evidence-based guide showing exactly where graph intelligence delivers measurable results."
 tags: ["AI agents", "AI workflows", "automation", "no-code"]
 categories: ["tools"]
 slug: "how-to-use-ai-graphs-5-workflows"

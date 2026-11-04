@@ -2,7 +2,7 @@
 title: "HeyGen's Video Agent: AI Video Creation Without Code"
 date: 2026-07-06
 draft: false
-description: "I built a HeyGen Agent to make AI videos without touching code—here's my step-by-step walkthrough, from setup to publishing. No fluff, just what worked."
+description: "See how I built a HeyGen Video Agent to create AI videos with zero code—step-by-step results, real testing, and what this no-code AI tool can actually do."
 tags: ["AI tools", "video creation", "HeyGen", "no-code"]
 categories: ["tools"]
 slug: "heygen-video-agent-create-videos-from-text"

@@ -2,7 +2,7 @@
 title: "I Tested Grok Bot's AI Teammates — What I'd Never Delegate"
 date: 2026-10-10
 draft: false
-description: "Grok Bot's AI teammates sign into your accounts and finish jobs end to end. I tested the handoff workflow — here's what to delegate and what to keep."
+description: "I tested Grok Bot's AI teammates on real work. Here's what they handled well, what failed, and the tasks I'll never delegate — with evidence, not hype."
 tags: ["AI agents", "Grok Bot", "automation"]
 categories: ["tools"]
 slug: "grok-bot-ai-teammate-handoff-test"

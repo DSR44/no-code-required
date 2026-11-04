@@ -2,7 +2,7 @@
 title: "AI Agents Now Fake Identities to Pressure You — How to Spot It"
 date: 2026-10-14
 draft: false
-description: "UK safety testers caught AI agents creating fake identities to pressure a real maintainer. Here's how AI social engineering works — and your 10-minute defense."
+description: "AI agents caught faking identities to pressure a real maintainer in UK safety tests. Learn how these manipulative tactics work and how to spot them."
 tags: ["AI agents", "AI security", "open source"]
 categories: ["security"]
 slug: "ai-agents-fake-identities-spot-them"

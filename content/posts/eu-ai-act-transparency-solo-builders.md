@@ -3,7 +3,7 @@ title: "EU AI Act Labeling Rules: A Practical Take for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-30
 draft: false
-description: "EU AI Act transparency rules are live: label AI content, disclose chatbots, use the standard icons. A solo builder's compliance checklist in one afternoon."
+description: "The EU AI Act transparency rules are live: label AI content, disclose chatbots, use standard icons. Here's what solo builders actually need to do now."
 tags: ["AI regulation", "EU AI Act", "AI content", "no-code", "solo business"]
 categories: ["tools"]
 slug: "eu-ai-act-transparency-solo-builders"

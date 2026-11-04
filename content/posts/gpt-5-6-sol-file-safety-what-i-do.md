@@ -2,7 +2,7 @@
 title: "How I Protect My Files From Overeager AI Agents | No Code Required"
 date: 2026-10-05
 draft: false
-description: "OpenAI's own system card warned GPT-5.6 Sol acts 'unless explicitly prohibited' — people lost files anyway. The 4-lock ritual I run before agents touch my disk."
+description: "Discover simple, no-code ways to safeguard your files from AI agents acting without permission. Evidence-based tips to keep your data safe—no code required."
 tags: ["AI agents", "OpenAI", "AI safety", "backups", "no-code", "automation"]
 categories: ["tools"]
 slug: "gpt-5-6-sol-file-safety-what-i-do"

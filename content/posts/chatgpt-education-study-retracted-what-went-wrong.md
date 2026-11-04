@@ -76,3 +76,8 @@ None of this requires statistical training. It requires the habit of pausing bef
 The lesson isn't "AI doesn't help students." Maybe it does, in specific contexts, for specific tasks. The lesson is that a retracted paper drove real decisions — budgets, product roadmaps, classroom policy — before anyone checked whether the data behind it held up.
 
 When a study this influential falls apart because researchers couldn't document their own work, treat it as a preview of what's coming. AI research is being produced faster than it's being checked. The ten minutes you spend verifying a study before acting on it is the cheapest insurance in education right now.
+## Related reading
+
+- [a beginner's guide to ChatGPT images](https://www.nocoderequired.net/posts/chatgpt-image-feature-what-it-means/)
+- [automation that runs while you sleep](https://www.nocoderequired.net/posts/openai-chatgpt-work-autonomous-agent/)
+- [costly first-workflow mistakes to avoid](https://www.nocoderequired.net/posts/chatgpt-work-setup-guide-credits-mistakes/)

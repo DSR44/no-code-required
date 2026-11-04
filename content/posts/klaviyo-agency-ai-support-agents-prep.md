@@ -2,7 +2,7 @@
 title: "Get Your Store Ready for AI Customer Agents Before Competitors Do"
 date: 2026-10-15
 draft: false
-description: "Klaviyo just bought Agency and is shipping AI support agents to 200,000 businesses. Here's how to prep your store so the agents work for you, not against you."
+description: "AI customer agents are coming to 200,000 businesses after Klaviyo's Agency acquisition. Learn how to prep your store now—no code required—before rivals catch up."
 tags: ["AI agents", "e-commerce", "customer support"]
 categories: ["tools"]
 slug: "klaviyo-agency-ai-support-agents-prep"

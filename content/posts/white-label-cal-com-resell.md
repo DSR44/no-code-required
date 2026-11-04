@@ -3,7 +3,7 @@ title: "White-Label Cal.com and Sell It for $200/Month — No Code Needed"
 hiddenInHomeList: true
 date: 2026-05-22
 draft: false
-description: "Cal.com is an open-source scheduling tool that does everything Calendly does — for free. But here's the real play: white-label it and sell it to professionals who don't know it exists. Dentists, lawyers, therapists. $200/month each. Here's how."
+description: "Discover how to white-label Cal.com, the free open-source alternative to Calendly, and sell it as your own scheduling tool for $200/month — no code required."
 tags: ["AI tools", "no-code", "automation", "business", "open source", "monetization"]
 categories: ["tools"]
 slug: "white-label-cal-com-resell"
@@ -151,3 +151,9 @@ This is the kind of thing I talk about on [@manalbuilds](https://instagram.com/m
 2. Cal.com Official Website — https://cal.com
 3. Cal.com White Label Documentation — https://cal.com/docs/white-label
 4. Cal.com Review 2026 — https://efficient.app/apps/cal
+
+## Related reading
+
+- [AI tools changing how we build](https://www.nocoderequired.net/posts/whats-next-tools-2026/)
+- [building the web of AI](https://www.nocoderequired.net/posts/nonprofit-building-world-wide-web-ai-free-for-everyone/)
+- [tools that work while you sleep](https://www.nocoderequired.net/posts/build-a-tool-that-actually-does-something/)
