@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/gemini-personalized-ai-images-free-what-it-means.jpg"
   alt: "Zoe excited while generating personalized AI images on her laptop"
-lastmod: 2026-11-04
+lastmod: 2026-11-05
 faqs:
   - q: "How can I access Google Gemini's free AI image generation?"
     a: "You can access it through the Google Gemini app or web interface if you're in the US. Simply sign in with your Google account and start creating images with the Nano Banana model at no cost."
@@ -24,6 +24,8 @@ faqs:
   - q: "What are the main benefits of Gemini's free AI image tool?"
     a: "It provides accessible, no-cost image generation for US users, helping streamline creative workflows without software subscriptions. This can be especially useful for quick prototyping, social media content, or exploring AI art."
 ---
+> **Update June 2025: Google announced Gemini for Home now integrates with AT&T's smart security system, expanding how the assistant controls connected home devices. Details below.**
+
 **Update July 2026: Google is bringing its more personalized Gemini AI to cars, with conversational navigation rolling out to Apple CarPlay. This means drivers can now interact with Gemini naturally to get smarter, tailored directions—details below.**
 
 **Update June 2026: Google's Gemini can now call businesses on your behalf, handling those long hold times for you. The company has also confirmed its models were used in simulated hacking exercises against three companies in May 2026 — details below.**
