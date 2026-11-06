@@ -1,5 +1,5 @@
 ---
-title: "NousCoder-14B Proves Open-Source AI Can Rival Claude Code"
+title: "NousCoder-14B: Free Open-Source AI Rivaling Claude Code"
 hiddenInHomeList: true
 date: 2026-07-06
 draft: false

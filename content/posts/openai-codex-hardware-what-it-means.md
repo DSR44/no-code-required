@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "openai-codex-hardware-what-it-means"
 date: 2026-07-11
 draft: false
-description: "OpenAI is launching a physical macro pad for Codex with Work Louder. Here's why that matters if you've never written a line of code."
+description: "OpenAI Codex hardware is here: a physical macro pad built with Work Louder that lets non-coders use AI coding tools. See what it does and why it matters."
 summary: "OpenAI just teased a physical hardware device for its AI coding tool Codex — and it signals that AI-powered development is about to get a lot more accessible."
 tags: ["OpenAI", "Codex", "hardware", "AI coding", "no-code"]
 categories: ["tools"]

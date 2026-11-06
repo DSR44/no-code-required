@@ -3,7 +3,7 @@ title: "OpenAI's AI Hacker Attacks Its Own Models: Lessons for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-05
 draft: false
-description: "OpenAI's GPT-Red red-teams its models with automated attacks. Here's what prompt injection and AI red-teaming mean for your solo-built automations."
+description: "OpenAI's AI hacker attacked its own models—here's what the findings reveal about security risks and practical lessons solo builders can apply today."
 tags: ["OpenAI", "AI agents", "AI security", "prompt injection"]
 categories: ["tools"]
 slug: "openai-gpt-red-solo-builders-automated-red-teaming"

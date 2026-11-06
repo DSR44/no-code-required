@@ -3,7 +3,7 @@ title: "Meta AI for Solo Builders: What to Know — No Code Required"
 hiddenInHomeList: true
 date: 2026-08-07
 draft: false
-description: "Meta AI now handles calendar briefings, recurring tasks, and research. Here's what that actually means if you run your business solo."
+description: "Meta AI can now handle calendar briefings, recurring tasks, and deep research for solo builders. Here's what the evidence shows—no code required."
 tags: ["AI tools", "Meta", "automation", "productivity", "no-code"]
 categories: ["tools"]
 slug: "meta-ai-chatbot-assistant-solo-builders"
