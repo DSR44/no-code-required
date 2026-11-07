@@ -3,7 +3,7 @@ title: "How Claude Thinks: Anthropic's J-Lens Reveals AI's Hidden Mind"
 hiddenInHomeList: true
 date: 2026-07-11
 draft: false
-description: "Anthropic's new J-Lens tool reveals Claude has an internal 'J-Space' where it thinks in words it never says. Here's what that means for AI users."
+description: "Discover how Anthropic's J-Lens research reveals Claude's hidden thought processes. Evidence-based insights into AI interpretability—no code required."
 tags: ["AI tools", "Anthropic", "Claude", "AI safety", "no-code"]
 categories: ["tools"]
 slug: "claude-hidden-inner-monologue-j-space"

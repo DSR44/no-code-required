@@ -1,5 +1,5 @@
 ---
-title: "How to Get Better AI Agent Results by Picking the Right Harness"
+title: "How to Get Better AI Agent Results With the Right Harness"
 date: 2026-11-07
 draft: false
 description: "Nvidia got 100% on ARC-AGI-3 with a model that scored 30% alone — the harness did it. Here's how harness thinking gets better results from AI agents."
@@ -12,6 +12,13 @@ TocOpen: false
 cover:
   image: "/images/posts/ai-agent-harness-beats-model.jpg"
   alt: "Person at a laptop watching an automation workflow run across two monitors, warm editorial photo"
+faqs:
+  - q: "What I actually did"
+    a: "I read Nvidia's AVO research writeup, their interview with TechCrunch, OpenAI's own harness-tweaking experiment, and Databricks' cost research on coding agents. Here's the picture in plain terms."
+  - q: "Do this yourself"
+    a: "You don't need Nvidia's research lab to use harness thinking. Here's what it changes for a non-coder running agents today:"
+  - q: "Who should skip this"
+    a: "Skip harness obsessing if you're a chat-only user — none of this applies to asking questions and getting answers. Skip it if you haven't automated anything yet; pick your first workflow before optimizing its wrapper. And skip it if you were hoping to just subscribe to whatever scores 100% — the whole point of this research is that no leaderboard score survives contact with a different harness."
 ---
 
 {{< audio src="/audio/ai-agent-harness-beats-model.mp3" >}}

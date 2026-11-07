@@ -3,7 +3,7 @@ title: "Anthropic's J-Space: What It Means for No-Code Builders"
 hiddenInHomeList: true
 date: 2026-07-27
 draft: false
-description: "Anthropic found hidden 'thoughts' inside Claude that never appear in output. Here's what J-space means for solo builders using AI tools daily."
+description: "Anthropic's J-Space research reveals hidden patterns in AI reasoning. Here's what it means for no-code builders — and why it matters for your next build."
 tags: ["AI tools", "no-code", "automation", "Anthropic", "Claude"]
 categories: ["tools"]
 slug: "anthropic-j-space-interpretability-solo-builders-practical-guide"

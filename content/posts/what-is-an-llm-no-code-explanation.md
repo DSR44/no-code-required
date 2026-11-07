@@ -3,7 +3,7 @@ title: "What Is an LLM? A No-Code Explanation That Makes Sense"
 hiddenInHomeList: true
 date: 2026-05-30
 draft: false
-description: "LLMs power ChatGPT, Claude, and every AI tool you use. Here's what they actually are — explained like you've never written a line of code."
+description: "LLMs power ChatGPT, Claude, and every AI tool you use. Learn what an LLM actually is—no code, no jargon—just a clear, evidence-based explanation that makes sense."
 tags: ["AI tools", "no-code", "beginner", "LLM"]
 categories: ["tools"]
 slug: "what-is-an-llm-no-code-explanation"
@@ -29,7 +29,7 @@ faqs:
 
 {{< audio src="/audio/what-is-an-llm-no-code-explanation.mp3" >}}
 
-# What Is an LLM? A No-Code Explanation That Makes Sense
+## What Is an LLM? A No-Code Explanation That Makes Sense
 
 Every AI tool you've heard of — ChatGPT, Claude, Gemini, Copilot — runs on something called an LLM. If you've seen the term and nodded along without actually knowing what it means, you're not alone. Most explanations either oversimplify to the point of being wrong or dive into neural network architecture like you're studying for a CS degree.
 

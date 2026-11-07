@@ -3,7 +3,7 @@ title: "ChatGPT Work: 3 Costly First-Workflow Mistakes — No Code Required"
 hiddenInHomeList: true
 date: 2026-07-23
 draft: false
-description: "ChatGPT Work launched July 9. Before you burn credits on your first workflow, here's what it actually costs and 3 setup mistakes to avoid."
+description: "ChatGPT Work launched July 9. Before you burn credits on your first workflow, avoid these 3 costly beginner mistakes — evidence-based fixes, no code required."
 tags: ["AI tools", "automation", "OpenAI", "ChatGPT"]
 categories: ["tools"]
 slug: "chatgpt-work-setup-guide-credits-mistakes"

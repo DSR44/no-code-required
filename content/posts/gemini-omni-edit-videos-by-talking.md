@@ -3,7 +3,7 @@ title: "Edit Videos by Talking to Google's New AI"
 hiddenInHomeList: true
 date: 2026-05-25
 draft: false
-description: "Google's Gemini Omni lets you edit videos through conversation — no timeline, no software, no experience needed. Here's how it works."
+description: "Learn how to edit videos just by talking to Google's new AI. No editing skills or code required — see what this no-code video editing tool can actually do."
 tags: ["AI tools", "no-code", "video editing", "google gemini", "ai video"]
 categories: ["tools"]
 slug: "gemini-omni-edit-videos-by-talking"

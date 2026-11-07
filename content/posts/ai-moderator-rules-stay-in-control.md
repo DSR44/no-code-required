@@ -2,7 +2,7 @@
 title: "How to Set AI Moderator Rules That Don't Ban Good Members"
 date: 2026-10-19
 draft: false
-description: "Reddit's AI moderator now enforces community rules by intent, not keywords. Here's how to configure AI moderator rules so good members never get banned."
+description: "Learn how to set AI moderator rules that protect your community without banning good members. Evidence-based tips, no code required. Start moderating smarter."
 tags: ["AI tools", "no-code", "automation", "community management"]
 categories: ["tools"]
 slug: "ai-moderator-rules-stay-in-control"
