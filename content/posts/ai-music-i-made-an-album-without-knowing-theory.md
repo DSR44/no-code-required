@@ -2,7 +2,7 @@
 title: "AI Music: How I Made an Album Without Knowing Theory | No Code"
 date: 2026-05-10
 draft: false
-description: "I don't play an instrument. I can't read sheet music. I made an album with AI in a weekend. Here's exactly how I did it, which tool I used, and what surprised me."
+description: "Discover how AI music tools let me create a full album with zero music theory or code. Evidence-based tips, real results, and the exact workflow I used."
 tags: ["AI tools", "music", "Suno", "no-code", "creative", "beginner", "tutorial"]
 categories: ["tools"]
 slug: "ai-music-i-made-an-album-without-knowing-theory"
@@ -125,3 +125,9 @@ You just made music.
 ---
 
 *Some links in this post may be affiliate links. If you sign up through them, I may earn a small commission at no extra cost to you. I only recommend tools I've actually tested.*
+
+## Related reading
+
+- [build your first automation in 15 minutes](https://www.nocoderequired.net/posts/build-your-first-automation-in-15-minutes/)
+- [making a TikTok dance video with AI](https://www.nocoderequired.net/posts/tiktok-dance-video-ai-for-39-cents/)
+- [how webhooks connect your tools](https://www.nocoderequired.net/posts/webhooks-how-tools-talk-to-each-other/)

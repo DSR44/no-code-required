@@ -3,7 +3,7 @@ title: "nano-banana: The AI Image Generator That Writes Text, No Code Needed"
 hiddenInHomeList: true
 date: 2026-06-19
 draft: false
-description: "nano-banana is Google's AI image model that can render text in images correctly. I tested it against every major alternative — here's what happened."
+description: "Discover nano-banana, the AI image generator that renders accurate text in images—no code required. See the evidence, real examples, and how it compares."
 tags: ["AI tools", "image generation", "Google", "nano-banana", "no-code"]
 categories: ["tools"]
 slug: "nano-banana-ai-image-generator-text"

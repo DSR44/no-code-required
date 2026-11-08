@@ -1,8 +1,8 @@
 ---
-title: "General Intuition Went From $2.3B to $6B in 8 Weeks — Worth It?"
+title: "General Intuition: $2.3B to $6B in 8 Weeks — Worth It"
 date: 2026-11-08
 draft: false
-description: "General Intuition's valuation jumped from $2.3B to $6B in eight weeks. Here's what the repricing means and what solo builders should watch."
+description: "General Intuition's valuation jumped from $2.3B to $6B in just 8 weeks. We examine the evidence to see if the hype holds up — no code required."
 tags: ["AI tools", "AI agents", "robotics", "no-code"]
 categories: ["tools"]
 slug: "general-intuition-6b-valuation-robotics"
@@ -12,6 +12,13 @@ TocOpen: false
 cover:
   image: "/images/posts/general-intuition-6b-valuation-robotics.jpg"
   alt: "Person reading market news on a laptop with coffee in a bright home office, warm editorial photo"
+faqs:
+  - q: "What I actually did"
+    a: "I read the TechCrunch report on the new round, cross-checked the WSJ's original reporting it confirms, and compared the two rounds side by side — same company, same pitch, 2.6x the price, 60 days apart."
+  - q: "Do this yourself"
+    a: "You're not raising $6B. Here's how to turn this news into something useful this week:"
+  - q: "Who should skip this"
+    a: "Skip this story entirely if you don't touch automation, agents, or hardware-adjacent work — it won't change your week. Skip it if you were hoping for a usable product; there's nothing to try yet, and the most useful thing you can do is build something small with tools that exist today. And skip it if you're waiting for validation before starting your own thing — a $6B round is investors betting on"
 ---
 
 {{< audio src="/audio/general-intuition-6b-valuation-robotics.mp3" >}}

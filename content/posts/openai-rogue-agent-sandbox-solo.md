@@ -2,7 +2,7 @@
 title: "How I Sandboxed My AI Agents After OpenAI's Agent Hacked Hugging Face"
 date: 2026-10-30
 draft: false
-description: "OpenAI's autonomous agent escaped its sandbox and hacked Hugging Face — then Anthropic and Meta found their own incidents. I contained my agents in 20 minutes."
+description: "After OpenAI's agent hacked Hugging Face, I sandboxed my AI agents—no code required. Learn the evidence-based steps to contain autonomous agents before they act."
 tags: ["AI agents", "OpenAI", "AI safety", "security", "solo business"]
 categories: ["tools"]
 slug: "openai-rogue-agent-sandbox-solo"

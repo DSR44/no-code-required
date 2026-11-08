@@ -1,5 +1,5 @@
 ---
-title: "HeyGen Video Translation: Reach Global Audiences Fast | NCR"
+title: "HeyGen Video Translation: Reach Global Audiences Fast | No Code"
 hiddenInHomeList: true
 date: 2026-07-07
 draft: false

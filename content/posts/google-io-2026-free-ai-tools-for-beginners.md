@@ -3,7 +3,7 @@ title: "Google I/O 2026: Free AI Tools for Non-Developers | No Code Required"
 hiddenInHomeList: true
 date: 2026-05-31
 draft: false
-description: "Google dropped 100 announcements at I/O 2026. Here are the free AI tools that actually matter if you're not a developer."
+description: "Google I/O 2026 brought 100+ announcements. We tested the free AI tools that actually matter for non-developers—no code required. Here's what's worth your time."
 tags: ["AI tools", "Google I/O", "no-code", "free tools"]
 categories: ["tools"]
 slug: "google-io-2026-free-ai-tools-for-beginners"

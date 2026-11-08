@@ -2,7 +2,7 @@
 title: "Access OpenAI, Anthropic & Gemini Models on One Cloud Bill"
 date: 2026-10-31
 draft: false
-description: "OpenAI's GPT models land in Google Cloud's Model Garden and Antigravity. How solo builders reach all three top AI labs through one spend commitment."
+description: "Access OpenAI, Anthropic, and Gemini models through one cloud bill—no code required. See how NCR simplifies AI model access, cuts vendor sprawl, and saves time."
 tags: ["OpenAI", "Google Cloud", "AI models", "cloud", "AI tools"]
 categories: ["tools"]
 slug: "openai-models-google-cloud-solo"
