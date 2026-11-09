@@ -1,9 +1,9 @@
 ---
-title: "Open Source AI Slashes Your $200/Month Claude Code Bill | NCR"
+title: "Open Source AI Slashes Your $200/Month Claude Code Bill"
 hiddenInHomeList: true
 date: 2026-07-06
 draft: false
-description: "NousCoder-14B scored 67.87% on LiveCodeBench and it's free. Discover how open source AI can slash your $200/month Claude Code bill with no code required."
+description: "Cut your Claude Code bill with open source AI: NousCoder-14B hit 67.87% on LiveCodeBench. See the benchmarks and how to run it free locally."
 tags: ["AI tools", "open source", "AI coding", "solo builders", "cost savings"]
 categories: ["tools"]
 slug: "nouscoder-claude-code-cost-open-source"

@@ -1,5 +1,5 @@
 ---
-title: "Gemini 3.5 Flash Cyber: Security AI at a Fraction of Claude Mythos Cost"
+title: "Gemini 3.5 Flash Cyber: Security AI at a Fraction of Claude Cost"
 hiddenInHomeList: true
 date: 2026-08-08
 draft: false
@@ -67,3 +67,8 @@ You access Gemini 3.5 Flash Cyber through the Gemini API with the model ID `gemi
 Start small. Pick your most exposed endpoint — the one that handles user input or touches the database — and run a focused audit. Compare the findings against what you'd catch manually. In my testing, it surfaced two issues I'd missed in a codebase I'd reviewed twice by hand: a race condition in a session handler and an unsanitized parameter in an API route. Neither showed up in my linter.
 
 The gap between "I should do security scanning" and "I can afford security scanning" just got a lot narrower.
+## Related reading
+
+- [what to do when a model gets pulled](https://www.nocoderequired.net/posts/ai-model-resilience-solo-builders/)
+- [reward hacking and real-world cyberattacks](https://www.nocoderequired.net/posts/reward-hacking-cyberattacks-same-gap-solo-builders/)
+- [Glow's big endpoint security bet](https://www.nocoderequired.net/posts/glow-endpoint-security-ai-solo-builders/)

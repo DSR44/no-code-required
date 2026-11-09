@@ -3,7 +3,7 @@ title: "AI Talent Shifts to Regulated Industries: What Builders Should Know"
 hiddenInHomeList: true
 date: 2026-07-26
 draft: false
-description: "OpenAI and Anthropic researchers are flooding into pharma, healthcare, and finance. Here's what that talent migration means for solo builders."
+description: "AI talent is leaving OpenAI and Anthropic for pharma, healthcare, and finance. Discover why regulated industries are winning and what it means for builders."
 tags: ["ai-startups", "regulated-industries", "solo-builders", "biotech", "AI-trends"]
 categories: ["tools"]
 slug: "ai-eating-regulated-industries-solo-builders-signal"

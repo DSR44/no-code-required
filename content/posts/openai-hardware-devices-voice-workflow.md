@@ -2,7 +2,7 @@
 title: "How to Build a No-Code Voice AI Workflow Before OpenAI Hardware Ships"
 date: 2026-11-01
 draft: false
-description: "OpenAI is building a family of hardware devices for ChatGPT. Here's how to set up voice-first AI workflows today so you're ready the moment they ship."
+description: "Build a no-code voice AI workflow today—no waiting for OpenAI hardware. Learn the tools, steps, and evidence behind setting it up with zero code required."
 tags: ["OpenAI", "hardware", "voice AI", "workflows", "no-code"]
 categories: ["tools"]
 slug: "openai-hardware-devices-voice-workflow"

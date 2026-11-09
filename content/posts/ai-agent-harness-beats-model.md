@@ -2,7 +2,7 @@
 title: "How to Get Better AI Agent Results With the Right Harness"
 date: 2026-11-07
 draft: false
-description: "Nvidia got 100% on ARC-AGI-3 with a model that scored 30% alone — the harness did it. Here's how harness thinking gets better results from AI agents."
+description: "Discover how the right AI agent harness took a 30%-scoring model to 100% on ARC-AGI-3 — no code required. Evidence-based tactics to boost your agent results."
 tags: ["AI tools", "AI agents", "no-code", "automation"]
 categories: ["tools"]
 slug: "ai-agent-harness-beats-model"

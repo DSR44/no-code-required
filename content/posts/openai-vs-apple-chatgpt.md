@@ -3,7 +3,7 @@ title: "OpenAI vs Apple: What Happened and What It Means | NCR | NCR"
 hiddenInHomeList: true
 date: 2026-05-23
 draft: false
-description: "OpenAI is reportedly considering suing Apple over how badly they integrated ChatGPT into Siri. Here's what actually happened, why it matters, and what it means for the tools you use every day."
+description: "OpenAI may sue Apple over ChatGPT's botched Siri integration. Here's what happened, why it matters, and what the OpenAI vs Apple feud means for AI users."
 summary: "Apple buried the ChatGPT integration. OpenAI feels burned. Now they might sue. Here's what it means for your phone."
 tags: ["AI tools", "apple", "openai", "chatgpt", "tech news"]
 categories: ["tools"]

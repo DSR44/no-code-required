@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "openai-wants-to-sell-you-hardware-what-changes"
 date: 2026-09-01
 draft: false
-description: "OpenAI is buying thousands of Macs, building custom chips, and designing consumer devices. Here's what solo builders need to understand."
+description: "OpenAI's hardware push is real: Mac clusters, custom chips, and consumer devices in the works. Learn what builders need to know before the ecosystem shifts."
 summary: "OpenAI's hardware push isn't about better servers. It's about who controls the next interface — and what that means for people who build with AI but don't code."
 tags: ["OpenAI", "hardware", "AI tools", "solo builders"]
 categories: ["tools"]

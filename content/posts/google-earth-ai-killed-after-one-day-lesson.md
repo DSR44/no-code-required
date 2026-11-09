@@ -3,7 +3,7 @@ title: "Google Killed Its Earth AI Feature in One Day: Lessons for Solo Builders
 hiddenInHomeList: true
 date: 2026-09-14
 draft: false
-description: "Google's Earth AI image tool survived 24 hours before backlash killed it. The launch-and-pray failure mode every solo builder should study before shipping."
+description: "Google killed its Earth AI feature overnight. See what solo builders can learn from the shutdown—and how to protect your no-code projects. Evidence-based tips."
 tags: ["AI tools", "Google", "AI safety", "product lessons"]
 categories: ["tools"]
 slug: "google-earth-ai-killed-after-one-day-lesson"

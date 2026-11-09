@@ -3,7 +3,7 @@ title: "Claude's Hidden Mind: What Solo Builders Need to Know"
 hiddenInHomeList: true
 date: 2026-07-22
 draft: false
-description: "Anthropic found J-Space inside Claude and world models are coming. Here's what solo builders need to know about AI that thinks in hidden layers."
+description: "Anthropic researchers found J-Space inside Claude — evidence that world models are emerging in LLMs. What solo builders need to know before this changes everything."
 tags: ["AI tools", "Claude", "Anthropic", "world models", "solo builders"]
 categories: ["tools"]
 slug: "claude-world-models-solo-builders-practical-guide"

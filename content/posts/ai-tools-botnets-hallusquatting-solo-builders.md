@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "ai-tools-botnets-hallusquatting-solo-builders"
 date: 2026-07-25
 draft: false
-description: "AI coding tools have a security flaw called HalluSquatting. Here's what solo builders need to know and how to protect yourself."
+description: "HalluSquatting is the AI coding flaw that puts your solo builds at risk. Learn how it works and the evidence-based steps to protect your projects."
 summary: "Nine popular AI tools can be exploited to build botnets through hallucinated package names—and the fix is simpler than you'd think."
 tags: ["AI security", "no-code", "AI tools", "cybersecurity", "solo builders"]
 categories: ["tools"]
