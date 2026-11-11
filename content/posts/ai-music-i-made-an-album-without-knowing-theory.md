@@ -1,5 +1,5 @@
 ---
-title: "AI Music: How I Made an Album Without Knowing Theory | No Code"
+title: "AI Music: Making an Album With No Theory or Code | NCR"
 date: 2026-05-10
 draft: false
 description: "Discover how AI music tools let me create a full album with zero music theory or code. Evidence-based tips, real results, and the exact workflow I used."

@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "general-intuition-ai-agents-video-game-data"
 date: 2026-07-01
 draft: false
-description: "General Intuition raised $300M to train AI agents using 2 billion video game clips. Here's why that matters for the future of AI."
+description: "General Intuition raised $300M to train AI agents on 2 billion video game clips—here's how gameplay data became the new frontier of AI, and why it matters."
 tags: ["AI tools", "AI agents", "startups", "gaming", "no-code"]
 categories: ["tools"]
 slug: "general-intuition-ai-agents-video-game-data"

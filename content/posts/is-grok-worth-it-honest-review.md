@@ -3,7 +3,7 @@ title: "Grok 4.5 vs ChatGPT & Claude: What Actually Surprised Me"
 hiddenInHomeList: true
 date: 2026-07-12
 draft: false
-description: "I tested Grok 4.5 against ChatGPT and Claude so you don't have to. Here's what actually surprised me—and which AI I'd pick for real work."
+description: "I tested Grok 4.5 against ChatGPT and Claude in real tasks. The results surprised me — see the honest comparison, actual benchmarks, and which AI wins."
 tags: ["AI tools", "Grok", "AI comparison", "no-code"]
 categories: ["tools"]
 slug: "is-grok-worth-it-honest-review"

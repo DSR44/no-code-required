@@ -2,7 +2,7 @@
 title: "How I Run a 30-Day AI Bake-Off: Congress' ChatGPT Budget Proves It"
 date: 2026-10-02
 draft: false
-description: "Congress spent 90% of its AI budget on ChatGPT and 7% on Claude. The House's own spending data is a free masterclass in how to pick your tools."
+description: "Congress spent 90% of its AI budget on ChatGPT and just 7% on Claude. See how a 30-day AI bake-off reveals which models actually earn your trust—and budget."
 tags: ["OpenAI", "ChatGPT", "Anthropic", "AI tools", "no-code", "solo business"]
 categories: ["tools"]
 slug: "congress-chatgpt-spending-solo-builders"

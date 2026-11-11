@@ -1,9 +1,9 @@
 ---
-title: "AI Hedge Fund Sold Stocks but Kept Its Anthropic Stake — Why"
+title: "AI Hedge Fund Sold Stocks but Kept Anthropic Stake — Here's Why"
 hiddenInHomeList: true
 date: 2026-09-10
 draft: false
-description: "I dug into why an AI hedge fund dumped its stocks but held Anthropic — here's what it tells us about betting on AI infrastructure over public markets."
+description: "An AI hedge fund sold its stocks but kept its Anthropic stake. I dug into the filings to find out why — and what it signals about where smart money sees value."
 tags: ["AI industry", "Anthropic", "AI investing", "solo builders"]
 categories: ["tools"]
 slug: "ai-hedge-fund-sold-stocks-kept-anthropic-shares"
@@ -83,3 +83,8 @@ Strip away the drama and this story is about one thing: the market separated AI'
 That's not a strategy you can copy, but it is information. When the person who made 439% in eighteen months decides the durable value is in the labs rather than the suppliers, and the person who bought his stocks decides the suppliers were just temporarily cheap, you're seeing the two live hypotheses about how the AI economy pays out. Watch which one fades first. The answer will show up in Anthropic's next funding round before it shows up in any chipmaker's earnings.
 
 And if you're building on top of these models rather than investing in them, the calculus is simpler: the labs need your use cases to justify their valuations, which means the leverage has quietly shifted toward the people shipping products. That's the position nobody in this story is selling — because they can't buy it yet.
+## Related reading
+
+- [understanding AI behavior without code](https://www.nocoderequired.net/posts/anthropic-j-space-solo-builder-made-it-practical/)
+- [what's inside Claude's hidden mind](https://www.nocoderequired.net/posts/claude-world-models-solo-builders-practical-guide/)
+- [why Anthropic trimmed Claude's prompt](https://www.nocoderequired.net/posts/anthropic-deleted-80-percent-system-prompt-what-it-means/)

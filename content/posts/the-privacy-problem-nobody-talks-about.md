@@ -3,7 +3,7 @@ title: "The privacy problem nobody talks about"
 hiddenInHomeList: true
 date: 2026-05-23
 draft: false
-description: "Everyone worries about AI storing their data. Nobody's talking about what AI learns about you that you never said out loud."
+description: "AI privacy risks go far beyond data storage. Discover the hidden ways your information is exposed and what the evidence says you can actually do about it."
 tags: ["AI tools", "privacy", "ChatGPT", "data security", "no-code"]
 categories: ["tools"]
 cover:
@@ -18,7 +18,6 @@ faqs:
     a: "Not necessarily. The inferences AI makes about you from seemingly neutral data can be just as revealing as the explicit details you choose to share, creating a hidden privacy risk."
   - q: "How can I limit what AI learns about me indirectly?"
     a: "Be mindful of the context and detail in your prompts, use privacy-focused tools that minimize data retention, and regularly review the permissions and data policies of the AI services you use."
-
 ---
 
 {{< audio src="/audio/the-privacy-problem-nobody-talks-about.mp3" >}}

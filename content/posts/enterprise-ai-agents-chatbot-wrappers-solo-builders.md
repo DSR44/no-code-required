@@ -3,7 +3,7 @@ title: "71% of Enterprise AI Agents Are Chatbot Wrappers, Survey Finds"
 hiddenInHomeList: true
 date: 2026-07-30
 draft: false
-description: "A new survey found most enterprise 'agents' are chatbot wrappers. Here's how solo builders can spot real AI orchestration from marketing hype."
+description: "A new survey reveals 71% of enterprise AI agents are just chatbot wrappers. See what the data says about real AI adoption—and how to build agents that work."
 tags: ["AI tools", "no-code", "automation", "AI agents"]
 categories: ["tools"]
 slug: "enterprise-ai-agents-chatbot-wrappers-solo-builders"

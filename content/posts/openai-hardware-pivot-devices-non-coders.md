@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "openai-hardware-pivot-devices-non-coders"
 date: 2026-08-30
 draft: false
-description: "OpenAI is building custom chips, consumer devices, and a full AI stack. Here's what that means for solo builders who use AI but don't write code."
+description: "OpenAI is building custom chips, consumer devices, and a full AI stack designed for non-coders. Here's what its hardware pivot means for the future of no-code AI."
 summary: "OpenAI spent $6.5B on Jony Ive's hardware startup and just launched its own AI chip. The endgame isn't developer tools — it's AI for everyone."
 tags: ["OpenAI", "hardware", "solo builders", "AI tools"]
 categories: ["tools"]

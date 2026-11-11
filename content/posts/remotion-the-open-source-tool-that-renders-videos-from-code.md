@@ -3,7 +3,7 @@ title: "Render Videos From Code With React Using Remotion"
 hiddenInHomeList: true
 date: 2026-06-12
 draft: false
-description: "I'll show you how Remotion works and answer if it's open source. Learn to create videos using React code with this practical, step-by-step guide."
+description: "Learn how to render videos from code with React using Remotion. This evidence-based guide shows developers how to build programmatic video workflows—no code editors required."
 tags: ["AI tools", "video", "automation", "open source"]
 categories: ["tools"]
 slug: "remotion-the-open-source-tool-that-renders-videos-from-code"

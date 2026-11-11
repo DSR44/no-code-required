@@ -2,7 +2,7 @@
 title: "How to Read AI Usage Reports Without Falling for the Filtered Version"
 date: 2026-11-11
 draft: false
-description: "A new independent study found AI usage reports filter out nearly half the picture. Here's how to read AI usage data and pick tools on what's real."
+description: "New research shows AI usage reports filter out nearly half the data. Learn evidence-based tactics to spot the gaps and read the full picture before you decide."
 tags: ["AI tools", "no-code", "AI research"]
 categories: ["tools"]
 slug: "ai-usage-reports-filtered-truth"
@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/ai-usage-reports-filtered-truth.jpg"
   alt: "Person studying analytics dashboards on a laptop at a wooden desk, warm editorial photo"
+faqs:
+  - q: "What I actually did"
+    a: "I read the MIT Technology Review's coverage of the new AI Observatory project — a Stanford-MIT collaboration that aggregated 85,633 real conversational turns across 24,521 conversations, 5,000 users, and 52 different models from 2023 to 2025, all collected with users' consent through existing research datasets. Then I compared its findings against the industry's best-known usage report. Here's wha"
+  - q: "Do this yourself"
+    a: "Here's how I'd use this study's lessons the next time a usage report or \"most popular use cases\" listicle influences a tool decision:"
+  - q: "What failed"
+    a: "- The independent dataset is small and biased toward the willing. People who consent to having conversations studied are not a random sample, and the researchers say so plainly. - It can't answer the biggest question. As one researcher put it, when you ask whether a general-purpose AI system is used mostly for good or bad, \"we don't have a way of answering that question because that information is"
+  - q: "Who should skip this"
+    a: "Skip the deep read if you don't make tool decisions or advise anyone who does — the findings won't change a solo freelancer's Tuesday. Skip it if you wanted dirt on Anthropic specifically; the study's point is systemic, not a gotcha, and Anthropic publicly said it supports external research. And skip it if you're looking for a reason to distrust AI more — the honest takeaway is that the picture is"
 ---
 
 {{< audio src="/audio/ai-usage-reports-filtered-truth.mp3" >}}
