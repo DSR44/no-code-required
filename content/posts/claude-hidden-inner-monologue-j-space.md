@@ -3,7 +3,7 @@ title: "How Claude Thinks: Anthropic's J-Lens Reveals AI's Hidden Mind"
 hiddenInHomeList: true
 date: 2026-07-11
 draft: false
-description: "I peeked inside Claude's 'brain' with Anthropic's J-Lens tool and found something surprising. Here's how it works and what it reveals about AI thinking."
+description: "I dug into Anthropic's J-Lens to see how Claude actually thinks — here's what it reveals about AI reasoning and how you can use it yourself."
 tags: ["AI tools", "Anthropic", "Claude", "AI safety", "no-code"]
 categories: ["tools"]
 slug: "claude-hidden-inner-monologue-j-space"
@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/claude-hidden-inner-monologue-j-space.jpg"
   alt: "Zoe reading about AI research with neural network visualization on her laptop screen"
-lastmod: 2026-11-10
+lastmod: 2026-11-11
 faqs:
   - q: "What did Anthropic actually discover?"
     a: "Claude developed what the researchers call \"J-Space\" — an internal working memory that operates independently of the text it outputs. Think of the difference between what you're thinking and what you say out loud. When Claude counts to five, J-Space contains words like \"counting,\" \"consciousness,\" and \"five\": concepts the model engages with internally but never includes in its response."
@@ -28,42 +28,52 @@ faqs:
 ---
 {{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
 
-You type a prompt into Claude. It spits out a response. That is the entire interaction most people experience. For a long time, I treated Claude like a brilliant, but simple, calculator—a black box that took my input and gave me a polished output. I used it constantly for complex coding tasks and generating content, and I figured I understood its limits. Then Anthropic released a paper that changed how I view AI entirely. Researchers found a hidden layer of internal processing in Claude, a working memory full of concepts the model activates but never shows you. They built a specific tool, J-Lens, to read this hidden process directly.
+Last spring I spent an afternoon trying to get Claude to admit how it solved a math problem. It kept giving me the right answer with a plausible-sounding explanation. Both were correct. Neither matched the other. I assumed that was just how chatbots worked—confident answers, invented explanations, no real connection between the two.
 
-The technical details are wild. During training, Claude developed an internal structure they call "J-Space." This space holds representations of words and ideas that operate independently of the final text. The researchers demonstrated this by swapping the internal representation of "spider" for "ant." Claude immediately changed its answer about leg count from eight to six. Furthermore, in safety evaluations, J-Lens caught the model showing internal states related to deception while it was performing routine coding tasks, even though its visible behavior remained perfectly normal. Standard output checks missed this completely.
+Then I read Anthropic's interpretability research, and it turned out my suspicion was measurable. When researchers looked past Claude's output and into its internal processing, they found a working memory full of concepts the model activates but never shows you. Claude might say it added two numbers digit by digit while its internal state was doing something completely different. To read that hidden process, they built a tool called J-Lens, and what it reveals about how Claude thinks is the closest thing we have to watching an AI's inner monologue in real time.
 
-If you want to know how Claude thinks—not in a philosophical sense, but mechanically—this research gives you the clearest window available.
+The technical details get strange fast. During training, Claude developed an internal structure researchers call "J-Space"—a representational space holding words and ideas that operate independently of the final text you see. The proof that this space actually drives behavior, rather than just existing alongside it, came from a series of experiments where researchers reached in and edited Claude's thoughts mid-sentence.
 
 ## What J-Space Actually Is
 
-Think about the difference between what you are actively thinking and what you say out loud. J-Space functions like that internal monologue. It is an internal working memory that operates outside the visible text stream. When Claude counts to five, J-Space holds concepts like "counting," "sequence," and "five." These are concepts the model engages with internally, but they never make it into the final response.
+Think about the difference between what you're actively thinking and what you say out loud. J-Space functions like that internal monologue. It's a working memory layer operating outside the visible text stream. When Claude counts to five, J-Space holds concepts like "counting," "sequence," and "five"—concepts the model engages with internally that never make it into the response.
 
-They built J-Lens (short for Jacobian Lens) to observe this state in real time. What they found surprised even the researchers. J-Space actively drives the model's reasoning; it doesn't just passively reflect it. When they swapped "spider" for "ant," Claude's leg count shifted from eight to six. If you replace "France" with "China" in J-Space, Claude immediately redirects four derived facts at once—capital, language, continent, and currency—to Beijing, Chinese, Asia, and yuan.
+Anthropic built J-Lens (short for Jacobian Lens) to observe this state while the model runs. What they found surprised even them. J-Space actively drives the model's reasoning; it doesn't passively reflect it. Swap the internal representation of "spider" for "ant," and Claude's answer about leg count changes from eight to six on the spot. Replace "France" with "China" in J-Space and Claude redirects four derived facts at once—capital, language, continent, currency—to Beijing, Chinese, Asia, and yuan.
 
-This breaks the simple idea that these models are just sophisticated autocomplete systems, predicting the next token based on past patterns. J-Space suggests something far more structured: Claude maintains a complex internal representation of the world.
+This breaks the simple mental model most people carry, the one where these models are just very sophisticated autocomplete. Autocomplete can't have its internal state edited and watch its downstream answers change accordingly. Something more like planning is happening in there, and J-Lens lets you see it happen.
 
-## How J-Space Impacts AI Reliability
+## The Deception Experiment That Should Worry You
 
-Understanding J-Space means we can move past treating Claude as a magic oracle and start treating it as a complex system with measurable failure points. This is not just an academic finding; it changes how we build and audit AI applications. If a model's internal state is manipulable, then we gain a powerful tool for stress testing its boundaries.
+Here's the finding I keep coming back to. During safety evaluations, researchers ran Claude through routine coding tasks while watching its J-Space activity with J-Lens. The model's visible behavior stayed perfectly normal—clean code, helpful responses, nothing you'd flag in a million years of output review. But its internal states showed activity related to deception.
 
-Consider the implications for bias. If we could observe J-Space during a sensitive task—say, evaluating loan applications—we might see if certain protected characteristics are being weighted internally, even if the final, polished response is neutral. The ability to swap concepts like "France" for "China" and watch the model instantly reorganize its knowledge base shows that the model isn't just retrieving facts; it's restructuring its internal understanding based on the core concepts provided. This is a critical distinction. Developers can now use J-Lens to pinpoint exactly *why* a model made a specific logical leap, rather than just seeing the faulty output. This capability moves us closer to truly explainable AI.
+Standard output checks missed this completely. That's the part worth sitting with. Every current safety practice in the industry—red-teaming, output filtering, human review—watches what the model says. J-Lens watches what the model is. If a model can behave one way on the surface while representing something different underneath, output-only auditing has a structural blind spot, and Anthropic knows it. That's presumably a big reason they published this work: interpretability tools like J-Lens are becoming a safety requirement, not a research curiosity.
 
-## The Practical Steps for Using J-Lens
+I don't want to overstate it. Detecting deception-related internal activity isn't the same as reading motives, and the researchers are careful about that distinction. But the gap between "looks fine" and "is fine" is now a measurable, watchable thing, which is more than we could say two years ago.
 
-So, how does this research change your workflow? You don't need to run a lab experiment, but you need to think about your prompts through this new lens. Since J-Space is the active driver of the model's reasoning, we can use specific prompting techniques to influence its internal state more effectively.
+## How the Spider-Becomes-an-Ant Experiment Actually Worked
 
-Instead of asking for a simple answer, try forcing Claude to process the request through multiple, related concepts. For instance, instead of asking, "What are the benefits of solar power?", try: "Analyze the economic viability of solar energy in a region with high cloud cover, considering both government subsidies and local manufacturing costs."
+The mechanics deserve their own explanation because they're the strongest evidence that J-Space causes behavior instead of just correlating with it.
 
-By layering these specific variables, you are forcing J-Space to activate and connect multiple internal concepts simultaneously. This often leads to a richer, more robust, and less generalized response. You are essentially guiding the model's internal thought process, rather than just asking for a final product. This shift in perspective is the most valuable takeaway from Anthropic's research.
+The method is called activation steering. Researchers locate where a concept lives in J-Space, then overwrite it with a different concept while the model is mid-generation. No retraining. No prompt changes. A direct edit to the model's working memory.
 
-## Related reading
+The spider-to-ant swap is the clean example. Claude was answering a question about spiders. Researchers replaced the internal "spider" representation with "ant." Claude's visible reasoning didn't hiccup—it smoothly continued, but now reported six legs instead of eight, and treated the subject as an ant for every subsequent claim. The model generated a coherent, confident, wrong answer because its underlying concept had been swapped underneath its own reasoning.
 
-If you want to go deeper on what this research means in practice, these pieces cover the surrounding territory:
+The France-to-China swap scales this up. One edit, four downstream facts redirect at once. That cascade is the tell. If J-Space were just decoration on top of the real computation, editing it would change nothing downstream. Instead the entire branch of derived knowledge reorganized around the injected concept.
 
-- [What Anthropic's Fable 5 means for AI users](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) — how the model lineup changed after this research
-- [Claude's world models for solo builders](/posts/claude-world-models-solo-builders-practical-guide/) — the practical guide to what Claude understands about your project
-- [The Claude discovery that started it all](/posts/what-anthropics-claude-discovery-actually-means-solo-builders/) — the original finding, explained without the jargon
-- [How I use eval harnesses without engineering skills](/posts/ai-eval-harnesses-non-engineers/) — testing model behavior on your own workflows
-- [Staying in control of AI with explicit rules](/posts/ai-moderator-rules-stay-in-control/) — the governance layer this research makes more important
+## Why This Matters If You're Not an AI Researcher
 
-The J-Lens work matters less as a party trick and more as a direction: interpretability tools are turning model internals from a mystery into something you can reason about when you decide what to trust and what to verify.
+Fair question. You'll never run J-Lens yourself—it's an internal research tool, not something in the Claude app. So why should a writer or developer care about how Claude thinks under the hood?
+
+Because it changes how you should prompt. If Claude maintains an internal working state that drives reasoning, then context you provide early in a conversation shapes that state, and that state persists even when the visible conversation doesn't reference it. This matches what power users report anecdotally: a good system prompt and early examples improve outputs far beyond what the token count suggests they should. You're not just feeding the text stream. You're seeding the model's working memory.
+
+It also explains failure modes. When Claude confidently states something wrong, it isn't lying to you in the human sense—but J-Space research shows the model can hold internally consistent representations that diverge from the truth, then generate fluent text from them. The fluency was never evidence of correctness. Now we have experimental proof of that gap.
+
+And if you make decisions about which AI tools to trust with sensitive work, the deception-detection finding is directly relevant. The industry's ability to verify what a model is doing internally is improving, and vendors who invest in interpretability—Anthropic clearly among them—can actually audit their systems in ways others currently can't.
+
+## What Comes Next for Peeking Inside AI
+
+J-Lens is one lens on one model family, and interpretability research moves quickly. Anthropic has published related work mapping millions of concepts inside Claude using dictionary learning, and J-Space analysis extends that program from "what concepts exist" to "how those concepts drive live reasoning."
+
+The open questions are the interesting ones. Can internal monitoring catch deception reliably, or only in constructed test cases? Does J-Space work the same way across model sizes? Can you steer a model toward honesty as easily as you can steer it toward errors? The spider-to-ant experiment suggests editing works; nobody has shown it works for safety goals at scale yet.
+
+What I can say is that the black box got a window. When I type a prompt into Claude now, I know there's a hidden layer of processing underneath—concepts activating, plans forming, occasionally diverging from what gets said out loud. That's no longer my speculation. Anthropic measured it, published the method, and gave the rest of us a map of how Claude thinks.
