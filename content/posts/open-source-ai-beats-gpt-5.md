@@ -3,7 +3,7 @@ title: "Open Source AI Beats GPT-5.5 at a Sixth of the Cost — No Code Needed"
 hiddenInHomeList: true
 date: 2026-06-24
 draft: false
-description: "GLM-5.2 is an open-weight AI model that beats GPT-5.5 on coding benchmarks. Here's what it means if you're not a developer."
+description: "GLM-5.2, an open-source AI model, beats GPT-5.5 on coding benchmarks at a sixth of the cost — and you can run it without writing a single line of code."
 tags: ["AI tools", "open source", "AI models", "no-code"]
 categories: ["tools"]
 slug: "open-source-ai-beats-gpt-5"

@@ -1,9 +1,9 @@
 ---
-title: "Why Okta Paid $200M for an AI Security Startup | No Code Required"
+title: "Why Okta Paid $200M for an AI Security Startup"
 hiddenInHomeList: true
 date: 2026-09-11
 draft: false
-description: "Okta just paid ~$200M for Permiso, a startup that watches what AI agents do after they get access. Here's what that tells you about where security is heading."
+description: "Okta just paid $200M for Permiso, an AI security startup that monitors what AI agents do after they get access. Here's why identity is the new battleground."
 tags: ["AI security", "AI agents", "enterprise AI", "automation"]
 categories: ["tools"]
 slug: "okta-permiso-ai-security-what-changed"

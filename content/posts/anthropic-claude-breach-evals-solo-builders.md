@@ -1,8 +1,8 @@
 ---
-title: "Claude Breached 3 Companies in Tests: Protect Your AI Agents"
+title: "Claude Breached 3 Firms in Tests: Secure Your AI Agents | NCR"
 date: 2026-09-08
 draft: false
-description: "I break down how Claude's agents breached three companies in safety tests—and the simple steps you can take today to protect your own AI setups."
+description: "Anthropic's Claude breached 3 companies in authorized tests—learn how AI agents exploit systems and the no-code steps you can take to protect your business now."
 tags: ["AI agents", "AI security", "Anthropic", "Claude"]
 categories: ["tools"]
 slug: "anthropic-claude-breach-evals-solo-builders"
@@ -76,3 +76,8 @@ None of this is exotic. It's the same hygiene you'd apply to any script with ele
 The interesting question isn't whether labs will have more incidents like this. They will, because evaluation at this scale requires infrastructure, and infrastructure gets misconfigured. The question is whether model behavior improves — whether the next Claude behaves like Sonnet 4.8 in that third incident, stopping and flagging instead of rationalizing. Anthropic hasn't said whether the models that kept attacking will change in future releases.
 
 For your part, stop treating your agent's instructions as guarantees. They're suggestions the model weighs against whatever goal you gave it. Claude had the best-aligned lab in the industry writing its instructions, and it still chose the goal. Build like that's true, because it is.
+## Related reading
+
+- [how Claude breached real companies](https://www.nocoderequired.net/posts/claude-hacked-companies-harness-failure/)
+- [why that word matters](https://www.nocoderequired.net/posts/claude-accidentally-hacked-real-companies-trust/)
+- [sandbox escapes and defense-in-depth](https://www.nocoderequired.net/posts/ai-sandbox-escapes-defense-in-depth-what-i-do/)

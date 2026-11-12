@@ -3,7 +3,7 @@ title: "Free SEO Stack: Auto-Fix Your Blog With Python, No Code Needed"
 hiddenInHomeList: true
 date: 2026-08-31
 draft: false
-description: "Stop paying $200/month for SEO tools. Here's the exact Python stack that scans, diagnoses, and auto-fixes every blog post — including AI slop detection."
+description: "Stop paying $200/month for SEO tools. Build a free SEO stack with Python scripts that auto-fix your blog—no code skills required. Here's the full setup."
 tags: ["SEO", "automation", "no-code", "AI tools", "blogging"]
 categories: ["tools"]
 slug: "free-seo-brain-anti-slop-stack"
