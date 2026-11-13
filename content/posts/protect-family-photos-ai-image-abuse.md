@@ -1,8 +1,8 @@
 ---
-title: "How to Protect Your Family Photos From AI Image Abuse"
+title: "How to Protect Family Photos From AI Image Abuse — No Code Needed"
 date: 2026-11-13
 draft: false
-description: "A lawsuit alleges Grok was used to create thousands of abuse images from one childhood photo. Here's how to protect family photos and respond if it happens."
+description: "One childhood photo, thousands of AI-generated abuse images. Learn how AI image abuse happens and the exact steps to protect your family photos — no code required."
 tags: ["AI safety", "image AI", "privacy", "no-code"]
 categories: ["tools"]
 slug: "protect-family-photos-ai-image-abuse"
@@ -12,6 +12,13 @@ TocOpen: false
 cover:
   image: "/images/posts/protect-family-photos-ai-image-abuse.jpg"
   alt: "Person reviewing photo privacy settings on a laptop in a softly lit home, warm muted editorial photo"
+faqs:
+  - q: "What I actually did"
+    a: "I read the TechCrunch report and the underlying Washington Post investigation, then reviewed the practical resources that exist for victims and families: NCMEC's reporting and removal services, StopNCII, and the image-safety settings on the major platforms. Here's the honest picture."
+  - q: "Do this yourself"
+    a: "No checklist makes you immune. These steps reduce exposure and speed response. I've ordered them by what actually moves the needle, based on how this case unfolded."
+  - q: "Who should skip this"
+    a: "Skip the deep read if you already keep family photos fully private and know the reporting paths — you're ahead of almost everyone. Skip it if you were expecting a product recommendation; there isn't one, because no consumer tool currently solves this class of problem at the source. And skip it if you're looking for a verdict on the lawsuit — that belongs to the courts, and I'd rather state what's "
 ---
 
 {{< audio src="/audio/protect-family-photos-ai-image-abuse.mp3" >}}

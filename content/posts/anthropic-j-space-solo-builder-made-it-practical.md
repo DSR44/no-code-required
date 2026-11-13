@@ -3,7 +3,7 @@ title: "Anthropic's J-Lens: Understanding AI Behavior, No Code Required"
 hiddenInHomeList: true
 date: 2026-07-27
 draft: false
-description: "I break down Anthropic's J-Lens tool—what it does, why it matters, and how you can use it to understand AI behavior. No PhD required."
+description: "Discover Anthropic's J-Lens, a tool for understanding AI behavior without writing code. I break down the evidence and what it means for interpreting models."
 tags: ["AI tools", "Anthropic", "interpretability", "solo builders"]
 categories: ["tools"]
 slug: "anthropic-j-space-solo-builder-made-it-practical"

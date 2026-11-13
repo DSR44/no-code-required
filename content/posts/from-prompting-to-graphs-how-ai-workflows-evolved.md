@@ -3,7 +3,7 @@ title: "From Prompting to Graphs: How AI Workflows Evolved, No Code Required"
 hiddenInHomeList: true
 date: 2026-09-04
 draft: false
-description: "AI workflows evolved from single prompts to chains, agent loops, and orchestration graphs. Here's why prompt-only systems hit a wall — and what to use instead."
+description: "AI workflows evolved from single prompts to agent graphs, and you can build them without code. See how the pieces fit and pick the right pattern for your task."
 tags: ["AI agents", "AI workflows", "automation", "no-code"]
 categories: ["tools"]
 slug: "from-prompting-to-graphs-how-ai-workflows-evolved"

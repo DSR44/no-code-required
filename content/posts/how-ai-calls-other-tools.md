@@ -163,3 +163,9 @@ Read next on No Code Required:
 - Postiz: the free open-source replacement for Buffer and Hootsuite
 - [*AiToEarn: the free scheduling tool that actually pays you to post*](/posts/aitoearn-free-scheduling-tool-pays-you-to-post/)
 - [*Google's $100/month AI plan*](/posts/google-ai-ultra-plan-100-dollars/) — is it worth it?
+
+## Related reading
+
+- [how tools talk to each other](https://www.nocoderequired.net/posts/webhooks-how-tools-talk-to-each-other/)
+- [AI tools users actually love](https://www.nocoderequired.net/posts/the-ai-tools-with-the-highest-satisfaction-rates-youve-never-heard-of/)
+- [what new AI regulations mean](https://www.nocoderequired.net/posts/ai-landscape-after-regulatory-crackdown-2026/)
