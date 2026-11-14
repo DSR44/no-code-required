@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/claude-hidden-inner-monologue-j-space.jpg"
   alt: "Zoe reading about AI research with neural network visualization on her laptop screen"
-lastmod: 2026-11-12
+lastmod: 2026-11-14
 faqs:
   - q: "What did Anthropic actually discover?"
     a: "Claude developed what the researchers call \"J-Space\" — an internal working memory that operates independently of the text it outputs. Think of the difference between what you're thinking and what you say out loud. When Claude counts to five, J-Space contains words like \"counting,\" \"consciousness,\" and \"five\": concepts the model engages with internally but never includes in its response."
@@ -26,6 +26,8 @@ faqs:
   - q: "What does this mean if you're building with AI?"
     a: "If you use Claude for business automation, content creation, or coding, nothing changes about what you do today. Claude works the same way from your side of the screen. What changes is how you should think about evaluation."
 ---
+> **Update July 2026: Anthropic's new Duet agent for Claude is drawing attention for being surprisingly helpful, though a bit quirky in its behavior. Meanwhile, TSMC plans a $1B investment in Anthropic and OpenAI — details below.**
+
 {{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
 
 Last spring I spent an afternoon trying to get Claude to explain how it solved a math problem. It gave me the right answer, then a plausible-sounding explanation. Both were fine on their own. Neither matched the other. I figured that was just how chatbots worked—confident output, invented reasoning, no connection between them.
