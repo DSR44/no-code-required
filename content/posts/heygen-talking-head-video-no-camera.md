@@ -89,3 +89,8 @@ Once you've made a few test videos, here's how I'd push the tool further:
 **Pair HeyGen with a simple editing tool.** I bring my HeyGen exports into CapCut to add captions, a branded intro, and a call-to-action screen at the end. The raw HeyGen output is solid, but 30 seconds of editing makes it feel like a real production.
 
 HeyGen won't replace a full video team for high-stakes brand work. But for the kind of content most of us need to publish weekly — quick explainers, updates, tutorials — it removes the single biggest blocker: showing up on camera. I wish I'd found it two years ago.
+## Related reading
+
+- [HeyGen Avatar V vs Avatar 3: Honest Comparison After Testing](https://www.nocoderequired.net/posts/heygen-avatar-v-vs-avatar-3/)
+- [HeyGen Batch Workflow: A Week of Videos in 30 Minutes, No Co](https://www.nocoderequired.net/posts/heygen-batch-video-content-workflow/)
+- [HeyGen Video Translation: Reach Global Audiences Fast | No C](https://www.nocoderequired.net/posts/heygen-video-translation-global-audiences/)

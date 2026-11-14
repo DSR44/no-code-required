@@ -125,3 +125,8 @@ Also, check the AI's first 20 replies manually. You'll spot patterns—maybe it'
 Pick your trigger. Connect it to Zapier. Add your AI action. Test with a real message.
 
 You'll have a working AI workflow by the end of today. No code. No developer. Just a tool that saves you time.
+## Related reading
+
+- [Build Your First Automation in 15 Minutes — No Code Required](https://www.nocoderequired.net/posts/build-your-first-automation-in-15-minutes/)
+- [Build a $60/Month Content Engine With AI — No Code Needed](https://www.nocoderequired.net/posts/i-built-an-entire-content-engine-for-60-month/)
+- [5 AI Workflows That Save Hours Weekly — No Code Needed](https://www.nocoderequired.net/posts/stop-doing-things-manually-5-ai-workflows/)
