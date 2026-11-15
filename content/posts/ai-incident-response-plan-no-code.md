@@ -12,6 +12,16 @@ TocOpen: false
 cover:
   image: "/images/posts/ai-incident-response-plan-no-code.jpg"
   alt: "Zoe at a laptop reviewing a one-page incident checklist, notebook and coffee beside an automation workflow diagram on screen"
+faqs:
+  - q: "How do I create an AI incident response plan without a security team?"
+    a: "Start by borrowing the structure big tech alliances already published — their playbooks are free and cover detection, escalation, and rollback. Adapt their templates to your tools and team size, and you can have a working plan in under 30 minutes."
+  - q: "What should be included in an AI incident response plan?"
+    a: "At minimum: how you'll detect an AI failure or misuse, who gets notified, how you contain the issue (like disabling a model or revoking access), and how you communicate with affected users. Add a post-incident review step so the plan improves over time."
+  - q: "Do small businesses need an AI incident response plan?"
+    a: "Yes — if you use AI tools for anything customer-facing or data-sensitive, a failure can cost you trust, money, or compliance trouble. A simple one-page plan is enough and takes minutes to set up."
+  - q: "How long does it take to build an AI incident response plan?"
+    a: "With a ready-made playbook as your starting point, about 20 minutes. The key is copying a proven structure rather than writing one from scratch."
+
 ---
 
 {{< audio src="/audio/ai-incident-response-plan-no-code.mp3" >}}
