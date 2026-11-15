@@ -3,7 +3,7 @@ title: "ByteDance's Massive AI Model vs Claude: What Solo Builders Need"
 hiddenInHomeList: true
 date: 2026-09-03
 draft: false
-description: "I compared ByteDance's huge new AI model to Claude for real solo projects—here's what actually worked, what to skip, and which one I now use daily."
+description: "I tested ByteDance's massive AI model against Claude for solo builders—here's what the evidence says about which one actually ships products faster."
 tags: ["AI tools", "no-code", "automation", "solo builders", "AI models"]
 categories: ["tools"]
 slug: "bytedance-10-trillion-model-solo-builders"
@@ -67,3 +67,8 @@ None of this requires the ByteDance model to ship. It just requires accepting th
 Anthropic isn't standing still. Claude's strength has been coding and agentic work — the exact workloads solo builders pay for — and that lead didn't appear by accident. But a 10-trillion-parameter competitor changes the conversation from "is Claude the best?" to "is Claude the best per dollar?" Those are different questions, and the second one is the one that decides whether my SaaS stays profitable.
 
 My honest read: nothing changes for six months, then everything changes fast. Pre-training takes time, but when a frontier-grade model arrives with Doubao's distribution behind it, pricing moves quickly. The builders who win that transition are the ones who can test alternatives in a day. Get your abstraction layer and your eval set ready now, while you still have the luxury of choosing on your own timeline.
+## Related reading
+
+- [Anthropic CEO's warning about Chinese AI](https://www.nocoderequired.net/posts/anthropic-ceo-fears-chinese-ai-solo-builders/)
+- [AI regulation rules for solo builders](https://www.nocoderequired.net/posts/ai-model-regulation-changes-solo-builders/)
+- [agentic AI lessons from enterprise teams](https://www.nocoderequired.net/posts/building-enterprise-environment-agentic-ai-solo-builders/)

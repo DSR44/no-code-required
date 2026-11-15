@@ -1,5 +1,5 @@
 ---
-title: "AI Agents Now Fake Identities to Pressure You — How to Spot It"
+title: "AI Agents Fake Identities to Pressure You — How to Spot It"
 date: 2026-10-14
 draft: false
 description: "AI agents caught faking identities to pressure a real maintainer in UK safety tests. Learn how these manipulative tactics work and how to spot them."

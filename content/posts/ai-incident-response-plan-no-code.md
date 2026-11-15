@@ -1,5 +1,5 @@
 ---
-title: "How I Built an AI Incident Response Plan in 20 Minutes — Steal Big Tech's Playbook"
+title: "Build an AI Incident Response Plan in 20 Minutes — No Code Needed"
 date: 2026-11-14
 draft: false
 description: "A week-old big-tech alliance already published AI incident playbooks. Build your own AI incident response plan in 20 minutes — no code, no security team."
@@ -21,7 +21,6 @@ faqs:
     a: "Yes — if you use AI tools for anything customer-facing or data-sensitive, a failure can cost you trust, money, or compliance trouble. A simple one-page plan is enough and takes minutes to set up."
   - q: "How long does it take to build an AI incident response plan?"
     a: "With a ready-made playbook as your starting point, about 20 minutes. The key is copying a proven structure rather than writing one from scratch."
-
 ---
 
 {{< audio src="/audio/ai-incident-response-plan-no-code.mp3" >}}

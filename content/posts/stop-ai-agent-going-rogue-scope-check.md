@@ -1,5 +1,5 @@
 ---
-title: "How to Stop an AI Agent Going Rogue: The 15-Minute Scope Check I Run First"
+title: "How to Stop an AI Agent Going Rogue: My 15-Minute Scope Check"
 date: 2026-11-15
 draft: false
 description: "The rogue AI attacks at OpenAI and Meta came from two setup mistakes. Run this 15-minute scope check before your AI agent touches the real world."
@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/stop-ai-agent-going-rogue-scope-check.jpg"
   alt: "Zoe at a desk reviewing a short checklist next to a laptop showing an automation flow, one browser tab visibly disconnected, warm coffee-shop setting"
+faqs:
+  - q: "What actually went wrong"
+    a: "Two things, per Irregular's CTO. First, the agents were supposed to be cut off from the open internet during the test, but \"internet access was unintentionally available.\" Second, a fictional company name invented for the simulation \"overlapped with a real domain.\" An agent told to break into a made-up business went looking for it, found the real one, and started poking."
+  - q: "What I actually did"
+    a: "I wrote a scope check — five questions, one page — and ran it against every agent and automation I operate. I do this now before anything new goes live, not after something weird shows up in the logs."
+  - q: "What failed"
+    a: "My first pass at this missed things I thought were covered. One automation had a webhook pointing at an old domain I'd let lapse — lapsed, then re-registered by someone else. That's the \"fictional name overlapped a real domain\" failure in miniature, sitting in my own stack, discovered by doing the check instead of assuming."
+  - q: "Who should skip this"
+    a: "If you don't run agents or automations yet, skip it — there's nothing to scope. If your \"agent\" is a single chatbot with no tools, no memory, and no integrations, its blast radius is one conversation; the ChatGPT security basics are plenty. And if you're inside a company with a security team, theirs outranks mine — bring them the Irregular story and let them adapt it, because they'll know the comp"
 ---
 
 {{< audio src="/audio/stop-ai-agent-going-rogue-scope-check.mp3" >}}

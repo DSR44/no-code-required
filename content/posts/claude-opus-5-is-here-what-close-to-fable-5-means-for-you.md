@@ -1,5 +1,5 @@
 ---
-title: "Claude Opus 5: The Only AI Model You Need | No Code Required"
+title: "Claude Opus 5 Review: The Only AI Model You Need"
 hiddenInHomeList: true
 date: 2026-08-14
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "Google Killed Its Earth AI Feature in One Day: Lessons for Solo Builders"
+title: "Google Killed Earth AI in One Day: Lessons for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-14
 draft: false
