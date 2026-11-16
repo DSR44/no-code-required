@@ -3,7 +3,7 @@ title: "Google's $100/Month AI Plan: What You Actually Get"
 hiddenInHomeList: true
 date: 2026-06-13
 draft: false
-description: "Google's new AI Ultra plan costs $100/month. Here's what's included, what's not, and whether it's worth switching from ChatGPT or Claude."
+description: "Google's $100/Month AI Plan reviewed: what's included, what's not, and whether it's worth it. Evidence-based breakdown—no hype, no code required. Read before you pay."
 tags: ["Google", "Gemini", "AI tools", "AI pricing", "Google I/O"]
 categories: ["tools"]
 slug: "google-ai-ultra-plan-100-dollars"

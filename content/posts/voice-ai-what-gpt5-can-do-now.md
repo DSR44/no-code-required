@@ -3,7 +3,7 @@ title: "Voice AI: what GPT-5 can actually do now"
 hiddenInHomeList: true
 date: 2026-06-16
 draft: false
-description: "GPT-5 brought real-time voice AI to a new level. Here's what changed, what you can actually use, and what it means for how we interact with AI."
+description: "GPT-5 raised the bar for real-time voice AI. We tested what it can actually do—latency, accuracy, no-code setup—and what still falls short. See the results."
 tags: ["GPT-5", "voice AI", "OpenAI", "AI tools", "real-time voice"]
 categories: ["tools"]
 slug: "voice-ai-what-gpt5-can-do-now"

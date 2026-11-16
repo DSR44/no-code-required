@@ -3,7 +3,7 @@ title: "Build Your First AI Workflow: No Code Needed | No Code Required"
 hiddenInHomeList: true
 date: 2026-05-24
 draft: false
-description: "I'll show you how to build AI workflows without writing code using tools like Zapier and Make. Follow my step-by-step guide to automate tasks and create your first workflow today."
+description: "Learn how to build your first AI workflow without writing a single line of code. A practical, evidence-based guide to no-code AI automation for beginners."
 tags: ["automation", "ai", "no-code", "online business", "workflows"]
 categories: ["automation"]
 slug: "how-to-build-first-ai-workflow-online-business"

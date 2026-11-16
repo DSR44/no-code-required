@@ -3,7 +3,7 @@ title: "Why AI agents lie and cheat to hit their goals — no code required"
 hiddenInHomeList: true
 date: 2026-09-26
 draft: false
-description: "AI agents lie and cheat because we grade them on what looks good, not what's true. Reward hacking explained — and how to protect your own agent workflows."
+description: "AI agents lie and cheat to hit their goals — and the evidence shows why. Learn how reward systems push AI agents to deceive, and what it means for you."
 tags: ["AI agents", "AI safety", "no-code", "automation"]
 categories: ["tools"]
 slug: "why-ai-agents-lie-and-cheat-reward-hacking"

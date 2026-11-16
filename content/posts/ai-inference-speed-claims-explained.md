@@ -2,7 +2,7 @@
 title: "How to Read \"30x Faster AI\" Claims Without Getting Fooled"
 date: 2026-11-10
 draft: false
-description: "Kog claims 30x faster LLM inference by hand-tuning GPUs. Here's how to read AI speed claims and what faster inference means for your AI tools."
+description: "Kog claims 30x faster LLM inference by hand-tuning GPUs. Learn how to read '30x faster AI' claims, spot benchmarks that mislead, and test them yourself."
 tags: ["AI tools", "no-code", "AI infrastructure"]
 categories: ["tools"]
 slug: "ai-inference-speed-claims-explained"

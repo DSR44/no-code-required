@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "blog-posts-content-goldmine-youre-ignoring"
 date: 2026-09-01
 draft: false
-description: "One blog post can become 15+ pieces of content. Here's how to repurpose everything you've already written into weeks of social posts, reels, and emails."
+description: "Your blog posts are a content goldmine. Learn how to turn one article into 15+ social posts, emails, and videos—no code, no extra budget required."
 summary: "Stop creating from scratch. Your existing blog posts contain weeks of social content, email sequences, and video scripts — if you know how to extract them."
 tags: ["content repurposing", "blogging", "solo builders", "AI tools", "content strategy"]
 categories: ["tools"]
