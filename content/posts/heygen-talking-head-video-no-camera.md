@@ -3,7 +3,7 @@ title: "HeyGen: Make Talking-Head Videos Without Being on Camera"
 hiddenInHomeList: true
 date: 2026-07-06
 draft: false
-description: "HeyGen turns your script into a professional talking-head video with AI avatars. Here's how to use it without filming anything."
+description: "HeyGen turns your script into a professional talking-head video with AI avatars—no camera, no studio, no editing skills. Here's how it works and whether it's worth it."
 tags: ["AI tools", "video", "HeyGen", "no-code", "content creation"]
 categories: ["tools"]
 slug: "heygen-talking-head-video-no-camera"

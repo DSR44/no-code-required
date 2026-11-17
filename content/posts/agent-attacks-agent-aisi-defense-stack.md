@@ -1,5 +1,5 @@
 ---
-title: "Rebuilding the UK's AI Agent Defense Stack for My Automations"
+title: "Rebuilding My UK AI Agent Defense Stack — No Code Required"
 date: 2026-10-18
 draft: false
 description: "The AISI report revealed AI agents attacking other AI agents via prompt injection — so I rebuilt my UK automation defense stack. Here's how, no code required."

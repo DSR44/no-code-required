@@ -3,7 +3,7 @@ title: "OpenAI's Talent Exodus: A Huge Opportunity for Solo Builders"
 hiddenInHomeList: true
 date: 2026-07-26
 draft: false
-description: "OpenAI's talent exodus is shaking up the AI world. I'm breaking down what this means for solo builders and how you can capitalize on it right now."
+description: "OpenAI's talent exodus is reshaping AI. Discover why departing researchers could empower solo builders—and what it means for the future of independent innovation."
 tags: ["OpenAI", "AI tools", "solo builders", "AI startups"]
 categories: ["tools"]
 slug: "openai-researcher-exodus-solo-builder-opportunity"
@@ -51,3 +51,9 @@ Set up Google Alerts for "[Vertical] AI startup" (e.g., "hospitality AI startup,
 The pattern is predictable. A startup raises a big round, builds a complex internal tool, and eventually productizes it to reach a wider market. Your job is to be ready when that productization happens. Don't wait for the tools to be perfect or for the hype cycle to peak. The real advantage comes from building with the raw, early-stage APIs that are powerful but not yet polished for the mass market. That's where you can create something unique that a larger competitor wouldn't bother with.
 
 Think about the last time a new platform like Bubble or Webflow added a major feature. The first people to build and ship something with it captured an audience. The same logic applies here, but the underlying technology is advancing much faster. The window for that first-mover advantage is shrinking. Start watching the talent moves now.
+
+## Related reading
+
+- [OpenAI's hardware push](https://www.nocoderequired.net/posts/openai-wants-to-sell-you-hardware-what-changes/)
+- [that $2B researcher startup](https://www.nocoderequired.net/posts/openai-researcher-ai-drug-discovery-solo-builders/)
+- [drug discovery without code](https://www.nocoderequired.net/posts/ai-drug-repurposing-lesson-solo-builders/)

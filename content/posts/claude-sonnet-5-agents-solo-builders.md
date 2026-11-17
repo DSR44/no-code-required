@@ -3,7 +3,7 @@ title: "Claude Sonnet 5: Affordable AI Agents for Solo Builders"
 hiddenInHomeList: true
 date: 2026-07-04
 draft: false
-description: "Claude Sonnet 5 delivers near-Opus agent performance at 60% lower cost. Here's what solo builders need to know before migrating."
+description: "Claude Sonnet 5 delivers near-Opus agent performance at 60% lower cost. See benchmarks, real agent tests, and why solo builders are switching."
 tags: ["AI tools", "Claude", "AI agents", "automation", "Anthropic"]
 categories: ["tools"]
 slug: "claude-sonnet-5-agents-solo-builders"

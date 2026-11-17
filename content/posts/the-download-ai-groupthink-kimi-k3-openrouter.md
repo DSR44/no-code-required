@@ -3,7 +3,7 @@ title: "Breaking AI Groupthink: Model Diversity as Your Edge"
 hiddenInHomeList: true
 date: 2026-07-18
 draft: false
-description: "Every major AI model is converging on the same answers. Here's what that means for your work, and how to use model diversity as a competitive edge."
+description: "AI groupthink is real: models are converging on identical answers. Learn how model diversity gives your business a measurable edge—no code required."
 tags: ["AI tools", "OpenRouter", "Kimi K3", "Moonshot", "no-code", "solo builders"]
 categories: ["tools"]
 slug: "the-download-ai-groupthink-kimi-k3-openrouter"

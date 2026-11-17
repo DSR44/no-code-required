@@ -2,7 +2,7 @@
 title: "Build your own AI chatbot in 30 minutes"
 date: 2026-05-09
 draft: false
-description: "You don't need to code to build an AI chatbot. Here are three ways to do it — one takes 5 minutes, one takes 15, and one takes 30 but gives you something real."
+description: "Learn how to build a fully functional AI chatbot in 30 minutes—no coding required. Step-by-step guide with tools, prompts, and real results."
 tags: ["AI tools", "chatbot", "no-code", "tutorial", "productivity", "beginner"]
 categories: ["tools"]
 slug: "build-your-own-ai-chatbot-in-30-minutes"
@@ -108,3 +108,9 @@ The real cost isn't the subscription. It's the time you spend refining the bot's
 ---
 
 *Some links in this post may be affiliate links. If you sign up through them, I may earn a small commission at no extra cost to you. I only recommend tools I've actually tested.*
+
+## Related reading
+
+- [build your first no-code automation](https://www.nocoderequired.net/posts/build-your-first-automation-in-15-minutes/)
+- [my automation pipeline](https://www.nocoderequired.net/posts/my-automation-pipeline/)
+- [using AI in a fitness business](https://www.nocoderequired.net/posts/how-i-use-ai-fitness-business/)
