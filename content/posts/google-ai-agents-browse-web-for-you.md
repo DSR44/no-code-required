@@ -3,7 +3,7 @@ title: "Google's AI Agent Shops & Books for You — No Code Required"
 hiddenInHomeList: true
 date: 2026-07-21
 draft: false
-description: "Gemini Spark is Google's new AI agent that handles multi-step web tasks 24/7. Here's what it does, what it costs, and what solo builders should know."
+description: "Google's AI agent can now shop and book for you—no coding needed. See how Gemini Spark works, what it can do, and what it means for everyday users."
 tags: ["AI tools", "Google", "Gemini", "AI agents", "automation", "solo builders"]
 categories: ["tools"]
 slug: "google-ai-agents-browse-web-for-you"

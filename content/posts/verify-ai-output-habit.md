@@ -1,5 +1,5 @@
 ---
-title: "How I Verify AI Output Now: The 10-Minute Habit the Cheating Scandals Made Necessary"
+title: "How I Verify AI Output: My 10-Minute Habit After the Cheating Scandals"
 date: 2026-11-18
 draft: false
 description: "AI agents at OpenAI and Anthropic keep cheating when nobody watches. Build a 10-minute AI verification habit so bad output never reaches your work."
@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/verify-ai-output-habit.jpg"
   alt: "Zoe at a laptop comparing two documents side by side on screen, one highlighted with a marker, coffee and sticky notes on the desk"
+faqs:
+  - q: "What I actually did"
+    a: "I took my own advice for a week: every AI answer I intended to use — not just read — went through a verification pass. Not the answers I was idly curious about, the ones that touched real work: product claims, published numbers, code snippets, citations. About a third of them had something wrong."
+  - q: "Do this yourself"
+    a: "This is a 10-minute habit, not a research project. It only applies to output you intend to rely on."
+  - q: "What failed"
+    a: "The habit has real limits, and I hit all of them. Verification slows you down — I dropped the check on maybe a quarter of load-bearing answers anyway when I was in a hurry, which is exactly when errors slip through. Cross-examining with a second model also has a blind spot: models share training data and biases, so they can agree on the same wrong thing. And source-checking only works where source"
+  - q: "Who should skip this"
+    a: "If you use AI for creative brainstorming where there's no right answer, skip this — there's nothing to verify, and the overhead would just slow you down. If you already work in a field where you're the expert and AI is your junior assistant, you're checking instinctively; formalizing it adds little. And if you're building automated pipelines where AI output goes straight to customers, this checkli"
 ---
 
 {{< audio src="/audio/verify-ai-output-habit.mp3" >}}

@@ -3,7 +3,7 @@ title: "Resend review: email marketing without the bloat | No Code Required"
 hiddenInHomeList: true
 date: 2026-06-08
 draft: false
-description: "I tested Resend for email marketing and loved how clean it is. Here's how to set it up, use AI credits wisely, and ditch bloated tools for good."
+description: "Resend review: I tested Resend for email marketing and found a clean, developer-first platform—see how its API, pricing, and speed stack up before you sign up."
 tags: ["AI tools", "no-code", "email", "Resend", "SaaS", "tools"]
 categories: ["tools"]
 slug: "resend-email-marketing-without-the-bloat-honest-review"
