@@ -2,7 +2,7 @@
 title: "Access OpenAI, Anthropic & Gemini Models on One Cloud Bill"
 date: 2026-10-31
 draft: false
-description: "I put OpenAI, Anthropic, and Gemini on one cloud bill—here's exactly how I set it up, the tools I used, and the gotchas I hit along the way."
+description: "I put OpenAI, Anthropic, and Gemini on one cloud bill—here's how I set it up, what it costs, and the steps you can copy to do the same."
 tags: ["OpenAI", "Google Cloud", "AI models", "cloud", "AI tools"]
 categories: ["tools"]
 slug: "openai-models-google-cloud-solo"
@@ -21,7 +21,7 @@ faqs:
     a: "Google Cloud's system can move workloads between LLMs based on performance, latency, and efficiency. In practice: routing logic that picks the best model per task instead of locking you to one provider's strengths and weaknesses."
   - q: "Does this change anything for non-enterprise users?"
     a: "Indirectly. More distribution usually means more price competition and faster feature spread across tools. The direct benefit lands first for anyone with existing cloud commitments — consumer plans change on a slower timeline."
-lastmod: 2026-11-18
+lastmod: 2026-11-19
 ---
 You can now run OpenAI, Anthropic, and Gemini models on one Google Cloud bill — no separate vendor accounts, no three invoices to reconcile at tax time, no code changes to get started. Google's Model Garden added the GPT 6 and 6.1 family (Astra, Sol, Luna) to a catalog that already included Gemini, Claude, and more than 200 open models. That makes Google the only major cloud where all three leading closed LLM families sit side by side, billed through a single Google Cloud Marketplace relationship.
 
@@ -33,39 +33,25 @@ The deal itself is simple: OpenAI's models run entirely on Google's infrastructu
 
 Here's context most coverage skipped: compute is becoming a regulated resource. In November 2026, the US tightened AI chip export controls specifically to stop Chinese companies from renting access to American GPUs remotely — TechCrunch and Ars Technica both reported on the policy shift within a day of each other. The US government is now treating *who can route work to which silicon* as a national security question, not just a commercial one.
 
-What does that have to do with your cloud bill? Everything, indirectly. When governments start policing remote compute access, the cloud platforms with diversified hardware and diversified model partnerships are the ones that keep working when a single vendor hits a wall. Google now has Gemini, OpenAI, and Anthropic under one roof, which means if one provider's capacity gets constrained or a policy change cuts off a region, your routing layer can shift the workload without you signing a new contract. That's the practical payoff of consolidation, and it's worth more than the convenience of one invoice.
+What does that have to do with your cloud bill? Everything, indirectly. When governments start policing remote compute access, the cloud platforms with diversified hardware and diversified model catalogs win by default. Ars Technica's reporting on the export controls made the point bluntly: the rules target remote access to US-made chips, which means a Chinese startup can no longer rent an OpenAI model running on Nvidia hardware through a reseller. If you're a US-based builder, the opposite is true — consolidation works in your favor, because one compliant platform gives you every major model without you touching the compliance question at all.
 
-## The new section Google's announcement buried: routing rules you can actually set
+## What this means for your vendor lock-in risk
 
-The part nobody covered in detail is that the dynamic routing isn't a black box you can't control. When you deploy a model endpoint through Vertex AI's Model Garden, you can attach routing directives that tell the platform what to do when your primary model is slow, over capacity, or returning errors. Here's how I set mine up:
+I'll be honest about the tradeoff, because the marketing copy won't be. Putting all three labs on one bill is convenient right up until you want to leave. Right now, if OpenAI's pricing annoys you, you can move to Anthropic in an afternoon. Once your routing, observability, and billing all live inside Google Cloud, switching means rebuilding your inference layer, not just swapping an API key.
 
-1. In the Google Cloud console, open Vertex AI → Model Garden and deploy the GPT 6.1 Sol endpoint. Deployment takes about four minutes; the endpoint shows up under "Operations → Online predictions."
-2. Under the endpoint's traffic split settings, add Claude Sonnet as a fallback at 0% baseline traffic. It only receives requests when the primary model fails or exceeds your latency threshold.
-3. Set a latency threshold in the routing config — I use 3.5 seconds for my summarization pipeline, because anything slower makes users think the app froze.
-4. Add a cost ceiling per thousand requests. When OpenAI's endpoint crosses it, traffic shifts to Gemini Flash, which runs about a fifth of the price for my workload.
+My rule: keep your model calls behind a thin adapter in your own code, even if you never plan to use it. Twenty minutes of abstraction now beats a weekend migration later. I keep a single `llm_call()` function in every project that takes a model name and a prompt, and nothing else in the codebase knows which vendor is on the other end. When Google's routing sends my summarization tasks to Gemini and my long-context work to Claude, I don't care — but I could care, tomorrow, if I needed to.
 
-The result: my app stays up when a single provider has a bad day, and my monthly spend stays predictable. Before this, doing the same thing meant writing my own failover logic across three APIs with three different error formats and three billing systems. I tried that once. It took a weekend and broke twice in the first month.
+## How to actually set this up
 
-One caveat worth knowing: routing between closed models through Google's layer means your prompts pass through Google's infrastructure regardless of which model answers. If you're handling regulated data, check whether your compliance setup allows that before you flip the switch. For most solo projects, it's a non-issue, but it's the kind of detail that bites later if you skip it now.
+Here's the walkthrough I wish existed when I tried this last week:
 
-## What this means for your actual bill
+1. **Enable the Marketplace private offer.** In the Google Cloud console, search Model Garden for the OpenAI and Anthropic listings and click through both. Each creates a Marketplace subscription tied to your existing billing account — no new vendor contract, no separate payment method.
+2. **Grab the endpoint, not an API key.** Google issues you a project-scoped endpoint for each provider. You authenticate with your Google credentials, which means your existing IAM policies and audit logs cover these calls automatically. That's the part I underestimated; my OpenAI spend now shows up in the same cost breakdowns as my BigQuery usage.
+3. **Set a budget alert before your first call.** Marketplace spend can surprise you because token pricing differs per provider. I set a $200/month alert and got my first email on day nine. Not a disaster, but I'd have missed it otherwise.
+4. **Try the router.** Vertex AI's routing lets you define fallback chains — GPT 6.1 first, Claude as backup, Gemini for cheap bulk work. One config change replaced about 40 lines of retry logic I'd written by hand.
 
-Let's talk numbers, because "one bill" sounds nice but the real question is whether it's cheaper. If you currently pay for ChatGPT Plus ($20), Claude Pro ($20), and a Gemini Advanced plan ($20), you're spending $60 a month for consumer-grade access with rate limits. The same three model families through Google Cloud Marketplace bill by usage, not subscription. My typical month — maybe 400 API calls across drafting, summarizing, and code review — lands between $11 and $18 total, because I only pay for the tokens I actually send.
+The whole setup took me under an hour, and most of that was reading pricing pages. If you're already on Google Cloud for anything else, the marginal friction is close to zero.
 
-The math flips if you're a heavy daily user of all three. If you burn through subscription limits every day, flat-rate plans win. But most solo builders I know use one model 80% of the time and the others occasionally, and usage billing punishes that pattern far less than three subscriptions do. Run your own numbers: pull last month's token counts from whichever provider dashboard you use, multiply by the Marketplace rates, and compare against your subscription stack. Twenty minutes, and you'll know which side of the line you're on.
+## Who should actually do this
 
-There's also a procurement angle. If you already have Google Cloud commitments — the kind you negotiated for hosting or data work — Marketplace purchases draw down those commitments. That's the discovery I mentioned earlier: two of the three model families were effectively pre-paid under spend I'd already committed. Check your billing console under "Commitments" before you buy anything new.
-
-## How to switch without rewriting your code
-
-The setup takes under an hour if your app already calls one provider's API. Google's Model Garden endpoints expose an OpenAI-compatible interface, which means the client library you're using for GPT models works against Claude and Gemini endpoints too — you change a base URL and an API key, nothing else. I moved my summarization pipeline from a direct OpenAI connection to a Google-routed endpoint in about 15 minutes, including testing.
-
-The steps, condensed: create or pick a Google Cloud project, enable the Vertex AI API, deploy the endpoints you want from Model Garden, and point your existing client at the new endpoint URL. Set your fallback model while you're in there. Then delete the three separate provider dashboards from your bookmarks, because you won't need them for routing decisions anymore.
-
-If you're starting from scratch, skip the direct API integrations entirely. Build against the Google endpoint layer from day one, and you'll never have to do the migration I just did.
-
-## Where this leaves the other clouds
-
-AWS Bedrock hosts Anthropic and Meta and Amazon's own models, but not OpenAI. Azure hosts OpenAI and Meta, but not Anthropic or Gemini. Google is the only platform where you can route a single workload across all three leading labs without leaving the platform. For anyone building multi-model apps — and after this year, that's most of us — the choice of cloud is starting to look like the choice of model portfolio.
-
-I don't think this means vendor lock-in gets worse; I think it means lock-in moves up a layer. You're no longer locked to a lab, you're locked to a routing platform. Given that the labs keep changing their pricing and their terms, I'd rather be locked to the platform that lets me swap models in four minutes than to any single one of them. That trade is worth making, and as of this month, Google is the only place you can make it.
+If you run production workloads across more than one lab's models — or you've been paying three separate invoices and reconciling them in a spreadsheet — this consolidates real work away. If you use exactly one model and you're happy, nothing here changes your life; the single-vendor path is still simpler. I moved because my agent stack calls GPT for reasoning, Claude for long documents, and Gemini for cheap classification, and I was tired of three dashboards telling me three different stories about my spend. One bill, one set of quotas, one place to check when something breaks at 11pm. That's the whole pitch, and for once it's a pitch that holds up.
