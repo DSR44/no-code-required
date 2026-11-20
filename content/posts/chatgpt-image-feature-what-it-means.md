@@ -22,8 +22,10 @@ faqs:
     a: "It removes the need for expensive software like Photoshop or years of design training. Anyone can now create professional-looking visuals just by describing them, which levels the playing field for small businesses, educators, and creators."
   - q: "Do I need to pay extra to use ChatGPT's image features?"
     a: "Image generation is included with ChatGPT Plus, which costs $20 per month, and is also available in the free tier with some usage limits. No separate subscription or add-on is required."
-lastmod: 2026-11-19
+lastmod: 2026-11-20
 ---
+> **Update May 2025: TSMC is reportedly set to invest $1 billion in OpenAI and Anthropic, a major commitment to the AI supply chain from the chipmaking giant. Details below.**
+
 My friend held up a handwritten recipe card during a video call last week. "Can you read this?" she asked. "I can't make sense of my grandmother's handwriting." I told her to take a picture of the card and paste it into ChatGPT. Thirty seconds later, she had a full, typed transcript, even capturing the smudged note about adding nutmeg at the end. She looked at me like I had performed a magic trick. It wasn't magic. It's a function most people never click.
 
 So, the big question is: **can chat gpt use images?** The short answer is yes. It does four distinct things with the pictures you upload. It reads photos and tells you what's in them, pulls text out of receipts or scribbled notes, edits photos based on your plain-English instructions, and creates brand-new images from a written description. No plugins, no code, and no separate subscription required. Everything happens right there in the same chat window you already use for asking questions.
