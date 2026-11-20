@@ -3,7 +3,7 @@ title: "Did Anthropic Talk Itself Into an AI Export Ban? | NCR"
 hiddenInHomeList: true
 date: 2026-07-05
 draft: false
-description: "Did Anthropic's lobbying help push an AI export ban? I dig into what Dario Amodei said, what changed in policy, and what it means for the AI race."
+description: "Did Anthropic talk itself into an AI export ban? We examine the evidence behind Anthropic's policy shift, what it means for AI exports, and why the debate matters now."
 tags: ["Anthropic", "Claude", "AI regulation", "export controls", "AI safety"]
 categories: ["tools"]
 slug: "how-anthropic-may-have-talked-itself-into-an-ai-export-ban"

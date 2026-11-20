@@ -1,11 +1,11 @@
 ---
-title: "My AI Tool Mistakes: Skip Them &amp; Start Right | NCR"
+title: "My AI Tool Mistakes: Skip Them & Start Right | No Code Required"
 hiddenInHomeList: true
 date: 2026-05-16
 draft: false
 tags: ["AI tools", "mistakes", "beginner", "productivity", "lessons learned"]
 categories: ["tools"]
-description: "I wasted months and money on AI tools that didn't work. Here are the biggest mistakes I made — so you can skip them and start with what actually works."
+description: "I wasted months and money on the wrong AI tools—learn from my mistakes. Skip the hype, avoid costly errors, and start right with this evidence-based guide."
 ShowToc: true
 cover:
   image: "/images/posts/the-mistakes-i-made-so-you-dont-have-to.jpg"
@@ -129,3 +129,9 @@ Never publish AI-generated content without verifying every factual claim, statis
 
 **What's the safest way to start automating with AI?**
 Automate one workflow at a time. Perform the task manually until you understand every step. Then build the automation and test it for a full week before moving to the next one. Three working automations beat ten half-broken ones.
+
+## Related reading
+
+- [which free funnel builder works](https://www.nocoderequired.net/posts/free-funnel-builders-compared/)
+- [AI tools users actually love](https://www.nocoderequired.net/posts/the-ai-tools-with-the-highest-satisfaction-rates-youve-never-heard-of/)
+- [the AI tools I use daily](https://www.nocoderequired.net/posts/the-tools-i-actually-use-every-day/)

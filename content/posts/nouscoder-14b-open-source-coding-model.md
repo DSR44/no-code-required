@@ -3,7 +3,7 @@ title: "NousCoder-14B: Free Open-Source AI Rivaling Claude Code"
 hiddenInHomeList: true
 date: 2026-07-06
 draft: false
-description: "Claude Code costs $200/month. NousCoder-14B is free, open source, and trained in 4 days. Here's how the AI coding landscape just shifted."
+description: "NousCoder-14B is a free, open-source AI coding model rivaling Claude Code—trained in just 4 days. See the benchmarks and how to run it yourself, no code required."
 tags: ["AI tools", "no-code", "open source", "AI coding", "Claude Code"]
 categories: ["tools"]
 slug: "nouscoder-14b-open-source-coding-model"

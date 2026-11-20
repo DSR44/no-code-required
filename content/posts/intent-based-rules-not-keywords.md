@@ -1,5 +1,5 @@
 ---
-title: "Reddit's AI Moderator Replaces Keyword Rules: Writing Intent-Based Rules"
+title: "Reddit's AI Moderator: Writing Intent-Based Rules, No Code Needed"
 date: 2026-10-19
 draft: false
 description: "Reddit's AI moderator replaces keyword rules with intent-based moderation. Learn how to write smarter rules—no code required. Evidence-based guide inside."

@@ -1,5 +1,5 @@
 ---
-title: "Open Source AI Beats GPT-5.5 at a Sixth of the Cost — No Code Needed"
+title: "Open Source AI Beats GPT-5.5 at a Sixth of the Cost"
 hiddenInHomeList: true
 date: 2026-06-24
 draft: false
