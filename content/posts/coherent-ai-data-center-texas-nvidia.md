@@ -2,7 +2,7 @@
 title: "Coherent's $650M AI Data Center: How to Invest, No Code Needed"
 date: 2026-06-17
 draft: false
-description: "Coherent Corp just broke ground on a $650M Texas facility backed by NVIDIA's $2B investment. Here's what it means and how to get exposure."
+description: "Coherent's $650M AI data center in Texas, backed by NVIDIA, signals a major shift. Learn what it means for investors and how to act on it—no code needed."
 tags: ["AI infrastructure", "data centers", "NVIDIA", "investing", "photonics", "semiconductors"]
 categories: ["tools", "strategy"]
 slug: "coherent-ai-data-center-texas-nvidia"

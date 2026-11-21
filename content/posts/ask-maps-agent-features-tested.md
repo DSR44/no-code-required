@@ -1,5 +1,5 @@
 ---
-title: "I Tested Google Maps' New Agent Features: Ordering, Booking & More"
+title: "I Tested Google Maps' New Agent Features: Ordering & Booking"
 date: 2026-10-21
 slug: ask-maps-agent-features-tested
 draft: false

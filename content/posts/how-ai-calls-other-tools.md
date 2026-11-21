@@ -1,5 +1,5 @@
 ---
-title: "How AI Calls Other Tools (And Why You Should Care)"
+title: "How AI Calls Other Tools (And Why You Should Care) | No Code"
 hiddenInHomeList: true
 date: 2026-05-21
 draft: false

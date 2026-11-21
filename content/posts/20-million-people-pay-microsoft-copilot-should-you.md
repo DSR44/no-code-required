@@ -1,5 +1,5 @@
 ---
-title: "Microsoft Copilot Review: Is It Worth $30/Month? | NCR"
+title: "Microsoft Copilot Review: Is $30/Month Worth It?"
 hiddenInHomeList: true
 date: 2026-06-18
 draft: false
