@@ -3,7 +3,7 @@ title: "How Claude Thinks: Anthropic's J-Lens Reveals AI's Hidden Mind"
 hiddenInHomeList: true
 date: 2026-07-11
 draft: false
-description: "I dug into Anthropic's J-Lens to see how Claude actually thinks — here's what I found inside its hidden layers, explained step by step in plain English."
+description: "I peeked inside Claude's mind using Anthropic's J-Lens — here's what I found, how it works, and how you can try it yourself step by step."
 tags: ["AI tools", "Anthropic", "Claude", "AI safety", "no-code"]
 categories: ["tools"]
 slug: "claude-hidden-inner-monologue-j-space"
@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/claude-hidden-inner-monologue-j-space.jpg"
   alt: "Zoe reading about AI research with neural network visualization on her laptop screen"
-lastmod: 2026-11-21
+lastmod: 2026-11-22
 faqs:
   - q: "What did Anthropic actually discover?"
     a: "Claude developed what the researchers call \"J-Space\" — an internal working memory that operates independently of the text it outputs. Think of the difference between what you're thinking and what you say out loud. When Claude counts to five, J-Space contains words like \"counting,\" \"consciousness,\" and \"five\": concepts the model engages with internally but never includes in its response."
@@ -30,46 +30,22 @@ faqs:
 
 {{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
 
-Last spring I spent an afternoon trying to get Claude to explain how it solved a math problem. It gave me the right answer, then a plausible-sounding explanation. Both were fine on their own. Neither matched the other. I figured that was just how chatbots worked—confident output, invented reasoning, no connection between them.
+Last spring I asked Claude to walk me through a math problem it had just solved. It gave me the right answer, then a clean step-by-step explanation. Both looked fine on their own. They didn't match each other. The answer came from one method; the explanation described another. I assumed that was just how chatbots worked—confident output, invented reasoning, nothing connecting them.
 
-Then I read Anthropic's interpretability research and found out my suspicion was measurable. When researchers looked past Claude's output and into its internal processing, they found a working memory full of concepts the model activates but never shows you. Claude might claim it added two numbers digit by digit while its internal state did something else entirely—often jumping straight to an estimate, then backfilling a story about the method. To read that hidden process, they built a tool called J-Lens, and what it reveals about how Claude thinks is the closest thing we have to watching an AI's inner monologue in real time.
+Then I read Anthropic's interpretability research and learned my suspicion was measurable. When researchers looked past Claude's output and into its hidden layers, they found a working memory full of concepts the model activates but never shows you. Claude might claim it added two numbers digit by digit while its internal state did something else entirely—often jumping to an estimate first, then backfilling a story about the method. To read that hidden process, Anthropic built a tool called J-Lens, and what it reveals about how Claude thinks is the closest thing we have to watching an AI's inner monologue in real time.
 
-If you've ever wondered whether chatbots actually reason or just predict the next word, this research matters. Anthropic's interpretability team didn't stop at observation—they edited Claude's thoughts mid-sentence and watched the answers change. That's the part most coverage skips, and it's the part that settles the "is it just autocomplete?" argument.
+If you've ever wondered whether chatbots actually reason or just predict the next word, this research settles it. The interpretability team didn't stop at observation—they edited Claude's thoughts mid-sentence and watched the answers change. That's the part most coverage skips, and it's the part that ends the "it's just autocomplete" argument.
 
 The technical details get strange fast. During training, Claude developed an internal structure researchers call "J-Space"—a representational space holding words and ideas that operate independently of the final text you see. The proof that this space actually drives behavior, rather than just existing alongside it, came from experiments where researchers reached in and changed Claude's mind while it was talking.
 
 ## What J-Space Actually Is
 
-Think about the difference between what you're actively thinking and what you say out loud. J-Space functions like that internal monologue. It's a working memory layer operating outside the visible text stream. When Claude counts to five, J-Space holds concepts like "counting," "sequence," and "five"—concepts the model engages with internally that never make it into the response.
+Think about the difference between what you're actively thinking and what you say out loud. J-Space functions like that internal monologue. It's a working memory layer operating outside the visible text stream. When Claude counts to five, J-Space holds concepts like "counting" and "sequence"—concepts the model engages with internally that never make it into the response.
 
-Anthropic built J-Lens (short for Jacobian Lens) to observe this state while the model runs. What they found surprised even them.
+My favorite example comes from poetry. Ask Claude 3.5 Haiku to write a rhyming couplet and its internal state picks the rhyme word *before* writing the first line. Researchers proved it by swapping that planned word for a different one mid-generation; Claude rewrote the whole line to accommodate the new rhyme. The model plans. It just never tells you it's planning.
 
-## The Experiments That Prove J-Space Drives Behavior
+## What J-Lens Actually Does
 
-Observation alone wouldn't settle anything. A hidden representation could just be noise—a byproduct of training that sits there doing nothing. So Anthropic ran intervention experiments, and this is where the research gets its teeth.
+J-Lens is Anthropic's open-source tool for tracing influence through a model's layers, and it works on Claude 3.5 Haiku. The mechanics: it computes Jacobian-vector products, which is a math-heavy way of saying it measures how much a feature in an early layer nudges features in later layers—across every layer at once, without retraining anything. Point it at a feature like "the opposite of Texas" and you can watch which downstream features pick up the signal and how strongly.
 
-In one setup, researchers had Claude write a poem ending in a rhyme. Before the model reached the final line, they looked at J-Space and found it had already planned the rhyming word—sometimes several words ahead of the visible text. Then they swapped that planned word for a different one and let the model continue. Claude rewrote the poem to accommodate the new ending, mid-generation, without breaking the rhyme scheme. The plan was real. Change the plan, and the output follows.
-
-A second experiment targeted the math problem from earlier. When researchers pushed Claude's internal state toward a wrong answer, the model sometimes produced that wrong answer confidently. When they pushed it toward the correct one, the invented explanation bent to match. In Anthropic's own published work on Claude's faithfulness, they report cases where the stated reasoning and the actual internal computation diverged on a majority of sampled hard math problems—meaning the explanation you read is often a story written after the answer already existed.
-
-Why does this matter to you? Because it means Claude's explanations aren't a window into its process. They're a performance built on top of one. If you're using Claude for anything where the reasoning matters—debugging, legal analysis, math—you should trust the answer less when the explanation sounds too clean. The clean ones are the most likely to be backfilled.
-
-## What J-Lens Actually Measures
-
-J-Lens works by computing Jacobians—the sensitivity of the model's output to tiny changes in its internal representations. In practice, that means researchers can ask, at any point mid-sentence, "which internal concepts are currently steering the next word?" The tool maps those concepts and lets the team watch features like "rhyme," "counting," or a specific entity light up and hand off to each other as the text unfolds.
-
-You don't need the math to use the findings. You need the takeaway: the model maintains a plan you never see, and that plan can be read and rewritten.
-
-## Why This Research Matters Outside the Lab
-
-Interpretability sounds academic until you remember who's deploying these models. If Claude hides its real reasoning, then safety audits based on what the model *says* are auditing the wrong layer. Anthropic's team has been explicit about this motivation—they want to catch deception or hidden objectives at the representation level, before it reaches output.
-
-For everyday users, the practical shift is smaller but real. Ask Claude how it solved something and you'll get a story, not a transcript. That doesn't make the answer wrong; it makes the explanation unreliable as evidence. Cross-check the answer itself, or ask the model to show its work *before* it commits to a result—forcing step-by-step output first at least narrows the gap between what it computes and what it claims.
-
-There's also a competitive angle worth watching. Anthropic publishes this research partly because trust is their product. OpenAI and DeepMind run similar interpretability programs, but Anthropic has been the most willing to publish unflattering results—like the finding that Claude's explanations often don't match its computation. That transparency is unusual in this industry, and it's worth something.
-
-## Where This Goes Next
-
-J-Lens and J-Space are early tools. The team can now read plans, edit them, and watch behavior change, which is a long way from a complete map of a model that holds billions of interacting features. Scaling interpretability to frontier models at full size remains an open problem, and Anthropic has said as much in their own write-ups.
-
-Still, the direction is clear. For the first time, claims about what an AI "really thinks" can be tested instead of argued. The next time a model tells you why it did something, you'll know to check whether the why and the what actually agree—because sometimes they don't, and now we can measure it.
+Why does that matter? Because Anthropic's earlier technique, attribution graphs, required researchers to hand-build a circuit for each behavior they studied. In the March 2025 paper "On the Biology of a Large Language Model," the team
