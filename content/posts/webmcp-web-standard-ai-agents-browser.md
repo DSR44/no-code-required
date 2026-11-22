@@ -3,7 +3,7 @@ title: "WebMCP: How AI Agents Use Your Browser — No Code Required"
 hiddenInHomeList: true
 date: 2026-06-04
 draft: false
-description: "Google just announced WebMCP — a new standard that lets websites talk directly to AI agents. Here's what it means for you."
+description: "WebMCP is Google's new standard that lets websites talk directly to AI agents. Learn how it works, why it matters, and what it means for your browser—no code required."
 tags: ["AI tools", "automation", "Chrome", "Google", "browser automation", "WebMCP"]
 categories: ["tools"]
 slug: "webmcp-web-standard-ai-agents-browser"

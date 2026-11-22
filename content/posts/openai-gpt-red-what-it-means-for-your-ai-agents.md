@@ -3,7 +3,7 @@ title: "OpenAI's GPT-Red: The AI Super-Hacker and What It Means for You"
 hiddenInHomeList: true
 date: 2026-09-05
 draft: false
-description: "OpenAI's GPT-Red is an LLM trained to hack other LLMs — and it found attacks humans missed. Here's what the AI security arms race means for your automations."
+description: "OpenAI's GPT-Red AI super-hacker can find and exploit vulnerabilities in minutes. Here's what the evidence says—and what it means for your security."
 tags: ["AI agents", "AI security", "OpenAI", "prompt injection"]
 categories: ["tools"]
 slug: "openai-gpt-red-what-it-means-for-your-ai-agents"
