@@ -3,7 +3,7 @@ title: "How Claude Thinks: Anthropic's J-Lens Reveals AI's Hidden Mind"
 hiddenInHomeList: true
 date: 2026-07-11
 draft: false
-description: "I peeked inside Claude's brain with Anthropic's J-Lens — here's what AI actually "thinks" before it answers, and why it sometimes fools itself."
+description: "I peeked inside Claude's brain with Anthropic's J-Lens — here's what AI actually 'thinks' before it answers, and why it sometimes fools itself."
 tags: ["AI tools", "Anthropic", "Claude", "AI safety", "no-code"]
 categories: ["tools"]
 slug: "claude-hidden-inner-monologue-j-space"
@@ -26,6 +26,9 @@ faqs:
   - q: "What does this mean if you're building with AI?"
     a: "If you use Claude for business automation, content creation, or coding, nothing changes about what you do today. Claude works the same way from your side of the screen. What changes is how you should think about evaluation."
 ---
+
+{{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
+
 Last spring I asked Claude to walk me through a math problem it had just solved. It gave me the right answer, then a clean step-by-step explanation. Both looked fine on their own. They didn't match each other. The answer came from one method; the explanation described another. I assumed that was just how chatbots worked—confident output, invented reasoning, nothing connecting them.
 
 Then I read Anthropic's interpretability research and learned my suspicion was measurable. When researchers looked past Claude's output and into its hidden layers, they found a working memory full of concepts the model activates but never shows you. Claude might claim it added two numbers digit by digit while its internal state did something else entirely—often jumping to an estimate first, then backfilling a story about the method. To read that hidden process, Anthropic built a tool called J-Lens, and what it reveals about how Claude thinks is the closest thing we have to watching an AI's inner monologue in real time.
