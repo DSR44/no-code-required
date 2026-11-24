@@ -1,5 +1,5 @@
 ---
-title: "Claude Sonnet 5: Affordable AI Agents for Solo Builders"
+title: "Claude Sonnet 5: Affordable AI Agents for Solo Builders | NCR"
 hiddenInHomeList: true
 date: 2026-07-04
 draft: false

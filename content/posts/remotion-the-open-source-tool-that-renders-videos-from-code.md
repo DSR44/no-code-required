@@ -1,5 +1,5 @@
 ---
-title: "Render Videos From Code With React Using Remotion"
+title: "Render Videos From Code With React Using Remotion | NCR"
 hiddenInHomeList: true
 date: 2026-06-12
 draft: false

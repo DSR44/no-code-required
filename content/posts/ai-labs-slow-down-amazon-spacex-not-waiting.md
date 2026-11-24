@@ -1,5 +1,5 @@
 ---
-title: "AI Labs Want to Slow Down. Amazon and SpaceX Won't Wait"
+title: "AI Labs Want to Slow Down. Amazon and SpaceX Won't Wait | NCR"
 hiddenInHomeList: true
 date: 2026-09-21
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "Even Sam Altman Wants to Slow Down AI Now"
+title: "Even Sam Altman Wants to Slow Down AI Now | NCR"
 hiddenInHomeList: true
 date: 2026-09-22
 draft: false
