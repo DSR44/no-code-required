@@ -1,5 +1,5 @@
 ---
-title: "How to Plan for the AI Model That Never Arrives"
+title: "How to Plan for the AI Model That Never Arrives | NCR"
 date: 2026-11-25
 draft: false
 description: "OpenAI paused frontier training and staff fear some models are too unsafe to ship. Here's how to plan your workflow for the AI model that never arrives."

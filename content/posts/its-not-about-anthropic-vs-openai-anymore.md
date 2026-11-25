@@ -1,5 +1,5 @@
 ---
-title: "Anthropic vs OpenAI: How to Choose the Right AI Model | NCR"
+title: "Anthropic vs OpenAI: How to Choose the Right AI Model | NCR | NCR"
 date: 2026-07-09
 draft: false
 description: "Anthropic vs OpenAI: an evidence-based comparison of Claude and GPT to help you choose the right AI model for your needs—no hype, just the facts that matter."
