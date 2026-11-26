@@ -1,5 +1,5 @@
 ---
-title: "AI Groupthink: A Warning for Solo Builders | No Code Required"
+title: "AI Groupthink: A Warning for Solo Builders"
 hiddenInHomeList: true
 date: 2026-07-18
 draft: false

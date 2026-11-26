@@ -1,5 +1,5 @@
 ---
-title: "AI's Groupthink Problem: A Startup Fix for Solo Builders"
+title: "AI's Groupthink Problem: A Startup Fix for Solo Builders | NCR"
 hiddenInHomeList: true
 slug: "ai-groupthink-startup-solution-solo-builders-2026"
 date: 2026-07-18

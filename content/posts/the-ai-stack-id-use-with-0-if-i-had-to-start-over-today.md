@@ -1,5 +1,5 @@
 ---
-title: "Free AI Stack for Solopreneurs 2026: Start From $0, No Code"
+title: "Free AI Stack for Solopreneurs 2026: Start From $0, No Code | NCR"
 hiddenInHomeList: true
 date: 2026-06-01
 draft: false

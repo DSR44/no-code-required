@@ -99,3 +99,8 @@ If you want in, the standard retail play is to wait for the public S-1, read the
 ## Where this goes next
 
 The SEC review is the clock everything runs on. When the public S-1 drops, we'll see the real numbers — revenue, losses, user counts, and the full Microsoft agreement — and I'll break down what they mean for your subscription and your wallet in a follow-up. Until then, ignore the AI summaries, check EDGAR, and don't confuse ChatGPT the app with OpenAI the company you might soon be able to own a slice of.
+## Related reading
+
+- [Claude Memory & OpenAI's Super App: What It Means for You](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)
+- [OpenAI vs Apple: What Happened and What It Means | NCR | NCR](https://www.nocoderequired.net/posts/openai-vs-apple-chatgpt/)
+- [ChatGPT Absorbs Codex: What Non-Coders Need to Know](https://www.nocoderequired.net/posts/chatgpt-work-codex-merger-what-changes/)

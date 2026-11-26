@@ -1,5 +1,5 @@
 ---
-title: "Meta's AI Tools for Solo Builders: What to Know | No Code Required"
+title: "Meta's AI Tools for Solo Builders: What to Know"
 hiddenInHomeList: true
 date: 2026-08-28
 draft: false
