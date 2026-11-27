@@ -1,5 +1,5 @@
 ---
-title: "Chrome's AI Agent Can Browse for You — Should You Let It?"
+title: "Chrome's AI Agent Can Browse for You — Should You Let It? | NCR"
 hiddenInHomeList: true
 date: 2026-05-31
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "Why AI agents lie and cheat to hit their goals — no code required"
+title: "Why AI agents lie and cheat to hit their goals"
 hiddenInHomeList: true
 date: 2026-09-26
 draft: false

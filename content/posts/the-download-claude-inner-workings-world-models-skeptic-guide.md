@@ -1,5 +1,5 @@
 ---
-title: "Claude's Inner Workings: A Solo Builder's Guide | No Code Required"
+title: "Claude's Inner Workings: A Solo Builder's Guide"
 hiddenInHomeList: true
 date: 2026-07-22
 draft: false

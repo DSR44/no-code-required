@@ -1,5 +1,5 @@
 ---
-title: "Goose: The Free Open-Source Alternative to Claude Code"
+title: "Goose: The Free Open-Source Alternative to Claude Code | NCR"
 hiddenInHomeList: true
 date: 2026-06-26
 draft: false
@@ -63,3 +63,9 @@ Governance sounds abstract until you've lived through the alternative. I've watc
 Grab it from the Goose GitHub repository, install it, and run `goose` in your terminal. On first run you pick a provider: paste an API key for Claude, GPT, or Gemini if you want frontier models, or point it at Ollama if you want to run everything locally at zero cost. Then add the MCP extensions that match your stack, like GitHub and Postgres, and hand it a real task.
 
 Two things to expect. Setup is quick, but figuring out
+
+## Related reading
+
+- [NousCoder-14B: Free Open-Source AI Rivaling Claude Code](https://www.nocoderequired.net/posts/nouscoder-14b-open-source-coding-model/)
+- [Open Source AI Slashes Your $200/Month Claude Code Bill](https://www.nocoderequired.net/posts/nouscoder-claude-code-cost-open-source/)
+- [NousCoder-14B: Free Open-Source AI for Solo Builders](https://www.nocoderequired.net/posts/nouscoder-14b-open-source-coding-for-solo-builders/)
