@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Work: 3 Costly First-Workflow Mistakes — No Code Required"
+title: "ChatGPT Work: 3 Costly First-Workflow Mistakes"
 hiddenInHomeList: true
 date: 2026-07-23
 draft: false
