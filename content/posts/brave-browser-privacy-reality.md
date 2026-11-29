@@ -1,5 +1,5 @@
 ---
-title: "Is Brave Still Private? What AI Users Need to Know"
+title: "Is Brave Still Private? What AI Users Need to Know | NCR"
 hiddenInHomeList: true
 date: 2026-05-25
 draft: false

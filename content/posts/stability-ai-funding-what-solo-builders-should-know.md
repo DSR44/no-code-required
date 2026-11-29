@@ -1,5 +1,5 @@
 ---
-title: "Stability AI's $76M Round: What Solo Builders Should Know"
+title: "Stability AI's $76M Round: What Solo Builders Should Know | NCR"
 hiddenInHomeList: true
 date: 2026-08-27
 draft: false

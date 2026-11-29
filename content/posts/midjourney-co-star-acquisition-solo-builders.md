@@ -1,5 +1,5 @@
 ---
-title: "Midjourney Bought Co-Star: What It Means for Solo Builders"
+title: "Midjourney Bought Co-Star: What It Means for Solo Builders | NCR"
 hiddenInHomeList: true
 date: 2026-09-28
 draft: false

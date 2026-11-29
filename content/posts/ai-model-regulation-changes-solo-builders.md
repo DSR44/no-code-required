@@ -1,5 +1,5 @@
 ---
-title: "AI Model Regulation: What Solo Builders Must Do Now"
+title: "AI Model Regulation: What Solo Builders Must Do Now | NCR"
 hiddenInHomeList: true
 slug: "ai-model-regulation-changes-solo-builders"
 date: 2026-07-09

@@ -1,5 +1,5 @@
 ---
-title: "Make.com Pricing 2026: Is the Free Plan Enough?"
+title: "Make.com Pricing 2026: Is the Free Plan Enough? | NCR"
 hiddenInHomeList: true
 date: 2026-07-08
 draft: false
@@ -64,3 +64,8 @@ I'll give you my rule instead of a vague "it depends." Upgrade when either of th
 One more thing worth saying: Make charges for failed operations too. If a scenario errors out mid-run, those operations are gone. On the free plan, a badly built scenario with a broken filter can eat a third of your quota in an afternoon. Test with the "run once" button before you schedule anything, and put a filter as early in the flow as possible so junk data never reaches the expensive modules.
 
 The free plan earned its place in my stack for two years before I upgraded, and I still keep lightweight automations on it today. Start there, watch your operation count in the dashboard weekly for the first month, and you'll know within 30 days whether you're a free-plan user or a Core-plan user. Most people, honestly, are the first kind.
+## Related reading
+
+- [Zapier vs Make 2026: Which Automation Tool Wins? | No Code R](https://www.nocoderequired.net/posts/zapier-vs-make-2026-which-one/)
+- [Zapier vs Make 2026: Changes & Costs Compared](https://www.nocoderequired.net/posts/zapier-vs-make-2026-updated-comparison/)
+- [Zapier vs Make: What Matters for Automation in 2026 | NCR](https://www.nocoderequired.net/posts/forget-zapier-vs-make-what-actually-matters-2026/)
