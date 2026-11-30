@@ -1,5 +1,5 @@
 ---
-title: "Cursor's Free Model Rivals Claude: What It Means for You"
+title: "Cursor's Free Model Rivals Claude: What It Means for You | NCR"
 hiddenInHomeList: true
 date: 2026-05-25
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "NousCoder-14B: Free Open-Source AI for Solo Builders"
+title: "NousCoder-14B: Free Open-Source AI for Solo Builders | NCR"
 hiddenInHomeList: true
 date: 2026-06-21
 draft: false
@@ -74,3 +74,8 @@ Here's my read. The interesting shift isn't that one 14B model beat a benchmark.
 For you, that means two things. First, don't lock yourself into one tool's workflow; the model underneath your favorite app can be swapped in six months, and the apps that survive will be the ones that let you choose. Second, the skills that matter are shifting from writing code to specifying it clearly — describing what you want, breaking problems into small pieces, checking the output. That's learnable, and it's the part no model replaces.
 
 Try NousCoder-14B this week. Worst case, you lose an evening. Best case, your next project costs you nothing but time.
+## Related reading
+
+- [NousCoder-14B: Free Open-Source AI Rivaling Claude Code](https://www.nocoderequired.net/posts/nouscoder-14b-open-source-coding-model/)
+- [Meta's Free Muse Spark AI Codes Like GPT-5 for Solo Builders](https://www.nocoderequired.net/posts/meta-muse-spark-1-1-coding-ai-solo-builders/)
+- [Open Source AI Slashes Your $200/Month Claude Code Bill](https://www.nocoderequired.net/posts/nouscoder-claude-code-cost-open-source/)
