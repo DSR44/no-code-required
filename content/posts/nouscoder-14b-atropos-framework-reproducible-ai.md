@@ -1,5 +1,5 @@
 ---
-title: "NousCoder-14B & Atropos: Fully Reproducible AI | No Code Required"
+title: "NousCoder-14B & Atropos: Fully Reproducible AI"
 hiddenInHomeList: true
 date: 2026-07-05
 draft: false

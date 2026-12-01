@@ -88,3 +88,8 @@ Second, third-party apps can now send your prompts to Gemini's image tools. Canv
 I keep using it. That's the review. The personalization saves me from prompt engineering, the price is right, and the output quality sits comfortably in the top three of every tool I've tested this year.
 
 But I'd be careful recommending it to anyone with a Google account full of sensitive email. The tool is only as good as the data it can see, and the same access that makes it clever made enough people angry that schools are debating bans. Try it with Activity Controls dialed to your comfort level, not wide open. That's the version of this tool I'd actually trust — and honestly, it's still better than typing "coffee and baking" into Midjourney and hoping for the best.
+## Related reading
+
+- [Gemini's Free AI Image Generation: When It's Useful](https://www.nocoderequired.net/posts/gemini-free-personalized-images-google-data-practical/)
+- [Gemini's Free AI Image Generation: What It Means for You](https://www.nocoderequired.net/posts/gemini-personalized-ai-image-generation-free/)
+- [Gemini Free AI Images: A Solopreneur's Guide | No Code Requi](https://www.nocoderequired.net/posts/gemini-free-ai-images-solopreneurs-2026/)

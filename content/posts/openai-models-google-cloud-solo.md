@@ -1,5 +1,5 @@
 ---
-title: "Access OpenAI, Anthropic & Gemini Models on One Cloud Bill"
+title: "Access OpenAI, Anthropic & Gemini Models on One Cloud Bill | NCR"
 date: 2026-10-31
 draft: false
 description: "Here's how I access OpenAI, Anthropic, and Gemini models on a single cloud bill—no separate accounts, no juggling invoices. My step-by-step setup, explained simply."

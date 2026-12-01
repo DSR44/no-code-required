@@ -1,5 +1,5 @@
 ---
-title: "AI Agents & Tool Calling Explained — No Code Required"
+title: "AI Agents & Tool Calling Explained"
 hiddenInHomeList: true
 date: 2026-06-08
 draft: false
