@@ -1,5 +1,5 @@
 ---
-title: "How to Pick an AI Agent Platform Without Getting Locked In"
+title: "How to Pick an AI Agent Platform Without Getting Locked In | NCR"
 date: 2026-12-02
 draft: false
 description: "OpenAI's rumored Aeon agent is chasing Meta's Muse and OpenClaw. Here's how to pick an AI agent platform without getting locked in when the leader shifts."
