@@ -3,7 +3,7 @@ title: "Why Solo Builders Should Rethink Trusting Claude"
 hiddenInHomeList: true
 date: 2026-07-27
 draft: false
-description: "Anthropic's J-space research and government model bans reveal a pattern solo builders need to understand before trusting Claude with real work."
+description: "Solo builders: before trusting Claude with critical work, examine the evidence. Here’s why you should rethink AI reliance and build safer workflows."
 tags: ["Anthropic", "Claude", "AI tools", "solo builders", "AI safety"]
 categories: ["tools", "industry"]
 slug: "anthropic-ai-discovery-vs-pr-what-to-trust"

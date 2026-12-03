@@ -1,5 +1,5 @@
 ---
-title: "Should I Keep Building on Google's AI Tools After the DeepMind Shake-Up?"
+title: "Keep Building on Google AI"
 date: 2026-10-26
 draft: false
 description: "Wondering if Google's AI tools are still worth building on after the DeepMind shake-up? We weigh the evidence so you can decide with confidence.

@@ -1,5 +1,5 @@
 ---
-title: "Gemini's Free AI Image Generation: What It Means for You"
+title: "Gemini's Free AI Image Generation: What It Means for You | NCR"
 hiddenInHomeList: true
 date: 2026-07-28
 draft: false
