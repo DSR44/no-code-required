@@ -1,5 +1,5 @@
 ---
-title: "How I Logged What My AI Agent Actually Did for a Week"
+title: "How I Logged What My AI Agent Actually Did for a Week | NCR"
 date: 2026-12-03
 draft: false
 description: "An MIT Tech Review brief on AI detection and response made me ask: can I see what my own agents did? Here's my 20-minute setup."

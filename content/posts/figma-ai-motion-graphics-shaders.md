@@ -1,5 +1,5 @@
 ---
-title: "Figma AI Motion Graphics & Shaders: A No-Code Guide"
+title: "Figma AI Motion Graphics & Shaders: A No-Code Guide | NCR"
 hiddenInHomeList: true
 date: 2026-07-08
 draft: false

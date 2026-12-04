@@ -1,5 +1,5 @@
 ---
-title: "How to Use AI Graphs for 5 Real Workflows — No Code Required"
+title: "How to Use AI Graphs for 5 Real Workflows"
 date: 2026-10-04
 draft: false
 description: "Discover how AI graphs power 5 real workflows with no code required. Evidence-based guide showing exactly where graph intelligence delivers measurable results."
