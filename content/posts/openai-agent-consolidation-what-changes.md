@@ -1,5 +1,5 @@
 ---
-title: "OpenAI's Browser Shutdown: Impact on No-Code Workers"
+title: "OpenAI&#39;s Browser Shutdown: Impact on No-Code Workers | NCR"
 hiddenInHomeList: true
 date: 2026-07-23
 draft: false
