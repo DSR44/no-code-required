@@ -1,5 +1,5 @@
 ---
-title: "Best No-Code AI Agent Frameworks 2026 Comparison | No Code Required"
+title: "Best No-Code AI Agent Frameworks 2026 Comparison"
 hiddenInHomeList: true
 date: 2026-07-07
 draft: false
