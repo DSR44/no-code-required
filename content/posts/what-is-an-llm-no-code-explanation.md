@@ -1,5 +1,5 @@
 ---
-title: "What Is an LLM? A No-Code Explanation That Makes Sense"
+title: "What Is an LLM? A No-Code Explanation That Makes Sense | NCR"
 hiddenInHomeList: true
 date: 2026-05-30
 draft: false

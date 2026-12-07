@@ -1,5 +1,5 @@
 ---
-title: "What Solo Builders Should Build With Spatial AI Now — No Code Required"
+title: "What Solo Builders Should Build With Spatial AI Now"
 hiddenInHomeList: true
 date: 2026-07-07
 draft: false
