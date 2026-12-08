@@ -1,5 +1,5 @@
 ---
-title: "General Intuition: $2.3B to $6B in 8 Weeks — Worth It"
+title: "General Intuition: $2.3B to $6B in 8 Weeks — Worth It | NCR"
 date: 2026-11-08
 draft: false
 description: "General Intuition's valuation jumped from $2.3B to $6B in just 8 weeks. We examine the evidence to see if the hype holds up — no code required."
