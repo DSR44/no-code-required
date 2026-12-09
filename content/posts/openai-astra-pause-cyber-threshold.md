@@ -1,5 +1,5 @@
 ---
-title: "How to Read OpenAI's Astra Pause: What It Really Shows"
+title: "How to Read OpenAI&#39;s Astra Pause: What It Really Shows | NCR"
 date: 2026-11-09
 draft: false
 description: "OpenAI's Astra pause reveals how AI safety pause decisions really work. We break down the evidence behind the move and what it signals for the industry."
