@@ -12,7 +12,7 @@ TocOpen: false
 cover:
   image: "/images/posts/grok-bot-ai-teammate-handoff-test.jpg"
   alt: "Young woman at a laptop handing off tasks to AI agent teammates, chat threads and task board on screen, cozy workspace"
-lastmod: 2026-10-10
+lastmod: 2026-12-09
 faqs:
   - q: "What is Grok Bot and how is it different from other AI agents?"
     a: "Grok Bot is SpaceXAI's beta service (for SuperGrok and Cursor subscribers on desktop and iOS) that gives you cloud-based agents which sign into your real tools and complete tasks there, instead of drafting outputs for you to paste. Each bot runs on a shared cloud computer with its own usage separate from your main plan, so handing work off doesn't eat your chat quota. The real unlock is sign-in ac"
@@ -25,6 +25,8 @@ faqs:
   - q: "Who should skip Grok Bot?"
     a: "Skip it if you're not already paying for SuperGrok or Cursor — the beta is gated to those subscriptions, and buying a plan just to test an agent is backwards. Skip it if your work is mostly creating rather than coordinating: writing, designing, and building are tasks you should keep, not hand to a teammate that learned your voice yesterday."
 ---
+> **Update December 2026: recent developments in grok may affect the information in this post — see details below.**
+
 
 
 {{< audio src="/audio/grok-bot-ai-teammate-handoff-test.mp3" >}}
