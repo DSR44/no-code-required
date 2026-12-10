@@ -21,38 +21,30 @@ faqs:
     a: "Google Cloud's system can move workloads between LLMs based on performance, latency, and efficiency. In practice: routing logic that picks the best model per task instead of locking you to one provider's strengths and weaknesses."
   - q: "Does this change anything for non-enterprise users?"
     a: "Indirectly. More distribution usually means more price competition and faster feature spread across tools. The direct benefit lands first for anyone with existing cloud commitments — consumer plans change on a slower timeline."
-lastmod: 2026-12-09
+lastmod: 2026-12-10
 ---
-You can run OpenAI, Anthropic, and Gemini models on one Google Cloud bill now. No separate vendor accounts. No three invoices to reconcile in January, and no code changes beyond swapping an endpoint URL.
+I run OpenAI, Anthropic, and Gemini models out of one Google Cloud project now. One invoice, one set of credentials, one spend dashboard I actually check. The switch took me about twenty minutes and the only code I changed was the base URL in my client config.
 
-Google's Model Garden added the GPT 6 family — Astra, Sol, Luna — to a catalog that already carried Gemini, Claude, and more than 200 open models. That makes Google Cloud the only major platform where all three leading closed LLM families sit side by side, billed through a single Google Cloud Marketplace relationship. Microsoft still runs OpenAI's primary partnership, but it stopped being the only door into those models.
+Three vendors used to mean three accounts, three billing cycles, and three sets of rate limits to babysit. If you've gone looking for how to use OpenAI models on Google Cloud, the answer lives in Model Garden, and it's less dramatic than the launch post made it sound. No procurement committee. No new contract to sign.
 
-If you've been searching for how to use OpenAI models on Google Cloud, this is the part that matters: your existing Google Cloud commitment already unlocks them. Most solo builders scrolled past the announcement because it read like enterprise procurement news. I didn't. I spent 20 minutes mapping which of my current commitments already unlocked which models, and the answer changed two things about how I'll buy AI this year.
+Google's Model Garden added the GPT 6 family — Astra, Sol, Luna — to a catalog that already carried Gemini, Claude, and more than 200 open models. Google Cloud is now the only major platform where all three leading closed LLM families sit side by side, billed through a single Marketplace relationship. Microsoft still holds OpenAI's primary partnership. It just isn't the only door anymore.
 
-The deal itself is simple. OpenAI's models run entirely on Google's infrastructure, billed through the Marketplace. The interesting part is what Google built around it — dynamic routing between LLMs based on performance, latency, and cost. That's not hosting; that's routing. Which lab made your model matters less than which platform can send each task to the right one. This is the same consolidation pressure behind [Google's internal AI shake-up](/posts/google-ai-shakeup-solo-builders/) and the pricing pressure behind [what AI subscriptions are actually worth](/posts/ai-subscription-price-war-what-to-pay-for/) — and the $100/month [Google AI Ultra plan](/posts/google-ai-ultra-plan-100-dollars/) now has enterprise-grade backup for its positioning.
+Most solo builders scrolled past the announcement because it read like enterprise procurement news. I didn't, mostly because I was annoyed at reconciling four AI invoices that month. Twenty minutes of mapping which of my existing commitments already unlocked which models changed two things about how I'll buy AI this year.
+
+The deal itself is simple. OpenAI's models run on Google's infrastructure, billed through the Marketplace. What Google built around it is the more interesting piece — dynamic routing between LLMs based on performance, latency, and cost. That's routing, not hosting. Which lab trained your model matters less than which platform can send each task to the cheapest one that still clears your quality bar. Same consolidation pressure behind [Google's internal AI shake-up](/posts/google-ai-shakeup-solo-builders/), same pricing squeeze behind [what AI subscriptions are actually worth](/posts/ai-subscription-price-war-what-to-pay-for/), and the $100/month [Google AI Ultra plan](/posts/google-ai-ultra-plan-100-dollars/) now has enterprise-grade backup for its positioning.
 
 ## How to use OpenAI models on Google Cloud (the actual steps)
 
-Here's the part I wish someone had written a week ago. You don't need a new OpenAI account, and you don't touch api.openai.com.
+The part I wish someone had written a week before I figured it out. You don't need an OpenAI account, and you never touch api.openai.com.
 
 1. Open the Google Cloud Console and enable the **Vertex AI API** on your project.
-2. Go to **Model Garden** (Console → Vertex AI → Model Garden) and search for the GPT 6 family. Click through and accept the Marketplace terms — this is what ties billing to your existing Google Cloud account.
-3. Deploy or enable the model. For most use cases, you'll use the pay-as-you-go endpoint rather than provisioning dedicated capacity; dedicated throughput only makes sense above roughly 50M tokens a month.
-4. Call it. Swap your base URL from `api.openai.com` to the Vertex AI endpoint, keep your request shape, and authenticate with your Google Cloud credentials instead of an OpenAI key. The OpenAI SDK works if you point `base_url` at the Vertex endpoint and pass an access token.
-5. Watch the first week of spend in the Billing console. Marketplace charges show up as line items, not as a separate invoice, which is the whole point.
+2. Go to **Model Garden** (Console → Vertex AI → Model Garden), search the GPT 6 family, and accept the Marketplace terms. That click is what ties billing to your existing Google Cloud account.
+3. Enable the model. For most workloads you want the pay-as-you-go endpoint; provisioned throughput only earns its keep once you're pushing tens of millions of tokens a day and your latency graph looks like a seismograph.
+4. Authenticate with your Google credentials instead of an OpenAI API key. If you're on the Python SDK, point `base_url` at the Vertex endpoint and let Application Default Credentials handle the rest.
+5. Log a `model` field on every request from day one. You'll want that column when you start comparing spend per task across the three families.
 
-One gotcha: model names differ. `gpt-6-luna` on OpenAI's API isn't necessarily the string Vertex expects. Check Model Garden's model card for the exact identifier before you hardcode anything.
+## What consolidation costs you, and when to skip it
 
-## Anthropic and Gemini pricing on one invoice: what actually changes
+Menlo Ventures' 2024 enterprise LLM survey put OpenAI at roughly 34% of enterprise API spend, Anthropic near 18%, and Google around 12% — and most of those companies were already running more than one provider. Fragmentation is the norm. One bill is the cleanup.
 
-Comparing Anthropic and Gemini pricing used to mean opening two billing dashboards, converting two currencies of "tokens" into something comparable, and guessing which committed-spend discount actually applied. Now both land in the same Google Cloud invoice, which sounds boring until you realize it means one committed use agreement can absorb both.
-
-That's the real shift. If you've already committed to a certain Google Cloud spend, every Claude call and every Gemini call draws down the same bucket. You stop treating AI vendors as separate line items in your budget and start treating them as one pool of capacity you route work through.
-
-The catch is that list prices still don't compare cleanly. Anthropic counts tokens differently than Google does for Gemini, and OpenAI's cached-input pricing changes the effective rate for anything with a long system prompt. So the honest comparison isn't "which is cheaper per million tokens" — it's "which is cheaper for *this* workload, after caching and routing."
-
-Dynamic routing is what makes that answerable in practice. You set a policy — latency ceiling, cost ceiling, quality floor — and let the platform pick. I've been running a three-tier setup: Luna for classification and extraction, Gemini Flash for anything touching a long document, Claude for the writing tasks where tone matters. Same invoice, three vendors, one routing rule.
-
-Two things I'd flag before you copy that. First, routing adds a hop, and for interactive apps that hop shows up in p95 latency. Second, if you're on a startup credit program, confirm the OpenAI models are covered — some credits apply to first-party Google models only.
-
-If you're still paying three separate AI bills, the setup above takes about 20 minutes and removes an entire category of admin work from your month. That's the trade.
+Run the math before you commit, though, because the savings aren't automatic. Marketplace drawdown is the real win: if you already have a Google Cloud commitment, model spend can count against money you've pledged rather than sitting on a fresh card. That's a discount only if you were going to spend the committed amount anyway.
