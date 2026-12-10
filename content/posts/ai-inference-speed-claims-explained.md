@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/ai-inference-speed-claims-explained.jpg"
   alt: "Person comparing performance charts on a laptop in a bright workspace, warm editorial photo"
+faqs:
+  - q: "What I actually did"
+    a: "I read TechCrunch's interview with Kog's CEO Clément Delalleau, looked at the open-sourced model behind their demo, and compared their claims with what competitors like ZML are doing. Here's the honest breakdown."
+  - q: "Do this yourself"
+    a: "You don't need to evaluate Kog specifically. You need a filter for every \"X times faster/cheaper\" claim coming at you this year — and believe me, they're coming. I ran the checklist below on Kog before writing a single word of praise, and I reuse it on my own daily tools stack whenever a vendor emails me about a speed upgrade:"
+  - q: "What failed"
+    a: "- The demo model isn't the product. 2 billion parameters is a specialist's toy — great for proving an inference technique, useless for the general chatbot work you do daily. The 30x headline and the relevant claim live in different paragraphs. - The approach doesn't scale cheaply. Weeks of engineering per GPU model, with 11 people, means Kog can support only a handful of chips. If your workload ru"
+  - q: "Who should skip this"
+    a: "Skip the whole story if you don't pay for AI tools or run anything latency-sensitive — chip-level optimization is invisible to you until a vendor passes it through as pricing. Skip it if you were hoping to use Kog's engine yourself; there's no product yet, just a methodology and a demo. And skip it if you want a rooting interest — whether Kog succeeds or ZML's CUDA-bypass approach wins, the outcom"
 ---
 
 {{< audio src="/audio/ai-inference-speed-claims-explained.mp3" >}}
