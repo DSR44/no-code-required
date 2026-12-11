@@ -1,5 +1,5 @@
 ---
-title: "Build Tools That Work While You Sleep — No Code Required"
+title: "Build Tools That Work While You Sleep"
 hiddenInHomeList: true
 date: 2026-05-11
 draft: false

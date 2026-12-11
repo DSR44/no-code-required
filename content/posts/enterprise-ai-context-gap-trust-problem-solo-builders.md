@@ -1,5 +1,5 @@
 ---
-title: "When Enterprise AI Lies: Trust Lessons for No-Code Builders"
+title: "When Enterprise AI Lies: Trust Lessons for No-Code Builders | NCR"
 hiddenInHomeList: true
 date: 2026-07-20
 draft: false
