@@ -25,17 +25,31 @@ faqs:
     a: "The most practical outcome is a training method called Counterfactual Reflection Training. They trained Claude Haiku to give honest self-reflections when interrupted mid-task, and never directly trained the model on task behavior itself."
   - q: "What does this mean if you're building with AI?"
     a: "If you use Claude for business automation, content creation, or coding, nothing changes about what you do today. Claude works the same way from your side of the screen. What changes is how you should think about evaluation."
----
+---{{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
+
+
 > **Update December 2026: recent developments in anthropic may affect the information in this post — see details below.**
 
-Last spring I asked Claude to walk me through a math problem it had just solved. Right answer. Clean step-by-step explanation. The two didn't match. The answer came from one method; the writeup described another. I assumed that was just how chatbots worked — confident output, invented reasoning, no real connection between the two.
+Last spring I asked Claude to walk me through a math problem it had just solved. Right answer. Clean step-by-step explanation. The two didn't match. The answer came from one method; the writeup described another. I assumed that was just how chatbots worked: confident output with invented reasoning, no real connection between the two.
 
-Anthropic's interpretability team put numbers on that hunch. They stopped reading Claude's output and started reading its hidden layers, and what they found was a working memory stuffed with concepts the model switches on and never shows you. Claude might claim it added two numbers digit by digit while its internal state jumped to an estimate first, then backfilled a story about the method. To read that process, Anthropic built a tool called J-Lens. How Claude thinks, it turns out, is far more legible than the "it's just autocomplete" crowd wants to admit.
+Anthropic's interpretability team put numbers on that hunch. They stopped reading Claude's output and started reading its hidden layers. What they found was a working memory stuffed with concepts the model switches on and never shows you. Claude might claim it added two numbers digit by digit while its internal state jumped to an estimate first, then backfilled a story about the method. To read that process, Anthropic built a tool called J-Lens.
 
-If you've wondered whether AI actually reasons or just predicts the next word, this research settles it. The team didn't stop at observation — they edited Claude's thoughts mid-sentence and watched the answers change. Most coverage skips that part. It's also the part that ends the argument.
+**The short version, if you're citing this:** J-Lens is Anthropic's interpretability tool for reading a language model's internal activations rather than its text output. J-Space is the representational layer it exposes, a working memory where Claude holds words and ideas that never surface in the final answer. Researchers used J-Lens to identify those internal states and then edit them mid-generation; the edits changed Claude's answers, which is how we know the states drive behavior instead of just riding along.
 
-The technical details get strange fast. During training, Claude developed an internal structure researchers call J-Space: a representational space holding words and ideas that operate independently of the final text you see. Proof that this space drives behavior, rather than sitting alongside it, came from experiments where researchers reached in and changed Claude's mind while it was talking.
+How Claude thinks, it turns out, is far more legible than the "it's just autocomplete" crowd wants to admit. If you've wondered whether AI actually reasons or just predicts the next word, this research settles it. The team didn't stop at observation; they edited Claude's thoughts mid-sentence and watched the answers change. Most coverage skips that part. It's also the part that ends the argument.
 
-## What J-Space Actually Is
+## What is J-Space, and why does it matter?
 
-Think about the gap between what you're actively thinking and what you say out loud. J-Space works like that internal monologue — a working memory layer running outside
+J-Space is the internal representational space where Claude holds concepts that don't make it into the text you read. Think about the gap between what you're actively thinking and what you say out loud. J-Space works like that internal monologue: a working memory layer running outside the final output, holding words and ideas in an active state while the model decides what to actually write.
+
+The technical details get strange fast. During training, Claude developed this structure on its own. Nobody coded a J-Space module into the architecture; it came out of the training process, and the researchers found it by looking. Proof that this space drives behavior, rather than sitting alongside it, came from experiments where researchers reached in and changed Claude's mind while it was talking.
+
+That distinction matters more than it sounds. If J-Space were just a byproduct, editing it wouldn't change anything. But when the team flipped a concept in that space, the output shifted to match. The internal state wasn't a shadow of the text; the text was following the internal state.
+
+## How does J-Lens read Claude's hidden thoughts?
+
+J-Lens is the instrument. It's a lens pointed at the model's activations, translating patterns of numbers into concepts a human can name. Instead of asking Claude to explain itself, which is where the invented-reasoning problem lives, J-Lens reads what's actually active in the layers.
+
+Here's the practical difference. Ask Claude "how did you solve this?" and you get a story, possibly a true one, possibly a plausible reconstruction. Point J-Lens at the same moment and you see the concepts that were live in the model's state. The two can disagree, and when they do, the activations are the honest source.
+
+I've used this distinction in my own work. When I'm debugging a prompt that produces wrong answers, the model's self-report is often useless. It'll tell me it followed my instructions. The output says otherwise. J-Lens-style interpretability is the first tool I've seen that could close that gap,

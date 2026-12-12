@@ -1,5 +1,5 @@
 ---
-title: "How to Tell When a Task Needs an App Instead of a Chat"
+title: "How to Tell When a Task Needs an App Instead of a Chat | NCR"
 date: 2026-12-12
 draft: false
 description: "Wabi's pivot says chat-only agents get worse the more you use them. Here's the 20-minute rule for deciding what needs an interface, not a chat."
