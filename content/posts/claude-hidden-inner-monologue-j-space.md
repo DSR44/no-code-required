@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/claude-hidden-inner-monologue-j-space.jpg"
   alt: "Zoe reading about AI research with neural network visualization on her laptop screen"
-lastmod: 2026-12-09
+lastmod: 2026-12-12
 faqs:
   - q: "What did Anthropic actually discover?"
     a: "Claude developed what the researchers call \"J-Space\" — an internal working memory that operates independently of the text it outputs. Think of the difference between what you're thinking and what you say out loud. When Claude counts to five, J-Space contains words like \"counting,\" \"consciousness,\" and \"five\": concepts the model engages with internally but never includes in its response."
@@ -26,6 +26,8 @@ faqs:
   - q: "What does this mean if you're building with AI?"
     a: "If you use Claude for business automation, content creation, or coding, nothing changes about what you do today. Claude works the same way from your side of the screen. What changes is how you should think about evaluation."
 ---
+> **Update December 2026: recent developments in anthropic may affect the information in this post — see details below.**
+
 Last spring I asked Claude to walk me through a math problem it had just solved. Right answer. Clean step-by-step explanation. The two didn't match. The answer came from one method; the writeup described another. I assumed that was just how chatbots worked — confident output, invented reasoning, no real connection between the two.
 
 Anthropic's interpretability team put numbers on that hunch. They stopped reading Claude's output and started reading its hidden layers, and what they found was a working memory stuffed with concepts the model switches on and never shows you. Claude might claim it added two numbers digit by digit while its internal state jumped to an estimate first, then backfilled a story about the method. To read that process, Anthropic built a tool called J-Lens. How Claude thinks, it turns out, is far more legible than the "it's just autocomplete" crowd wants to admit.
