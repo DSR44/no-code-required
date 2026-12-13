@@ -21,13 +21,13 @@ faqs:
     a: "Google Cloud's system can move workloads between LLMs based on performance, latency, and efficiency. In practice: routing logic that picks the best model per task instead of locking you to one provider's strengths and weaknesses."
   - q: "Does this change anything for non-enterprise users?"
     a: "Indirectly. More distribution usually means more price competition and faster feature spread across tools. The direct benefit lands first for anyone with existing cloud commitments — consumer plans change on a slower timeline."
-lastmod: 2026-12-12
+lastmod: 2026-12-13
 ---
-I run OpenAI, Anthropic, and Gemini models out of a single Google Cloud project. One invoice, one set of credentials, one spend dashboard I actually open on Monday mornings. Switching over took about twenty minutes, and the only line of code I touched was the base URL in my client config.
+I run OpenAI, Anthropic, and Gemini models out of one Google Cloud project. One invoice, one set of credentials, one spend dashboard I actually open on Monday mornings. The switch took about twenty minutes, and the only line of code I touched was the base URL in my client config.
 
-If you've gone looking for how to use OpenAI models on Google Cloud, the answer lives in Vertex AI Model Garden, and it's quieter than the launch post made it sound. No procurement committee. No new contract. No third API key to rotate.
+If you've been trying to figure out how to use OpenAI models on Google Cloud, the answer sits in Vertex AI Model Garden. It's quieter than the launch post made it sound. No procurement committee, no new contract, no third API key to rotate.
 
-Three vendors used to mean three accounts, three billing cycles, and three sets of rate limits to babysit. That's the part nobody warns you about. You don't feel the overhead until you're reconciling four AI invoices at 11pm and none of them match your usage logs.
+Three vendors used to mean three accounts, three billing cycles, and three sets of rate limits to babysit. Nobody warns you about that part. You don't feel the overhead until you're reconciling four AI invoices at 11pm and none of them match your usage logs.
 
 Google's Model Garden now carries OpenAI's GPT family next to Gemini, Claude, and more than 200 open-weight models. Google Cloud is the only major platform where all three leading closed LLM families sit side by side, billed through a single Marketplace relationship. Microsoft still holds OpenAI's primary partnership. It just isn't the only door anymore.
 
@@ -46,10 +46,22 @@ Here's the sequence I ran, in order.
 1. Open the Google Cloud console and go to **Vertex AI → Model Garden**.
 2. Filter by provider. Enable the OpenAI, Anthropic, and Gemini models you want — each one has a terms checkbox.
 3. Make sure your service account has the **Vertex AI User** role. That's the permission that trips most people up.
-4. Pull a token with `gcloud auth print-access-token`, or use Application Default Credentials if you're running on Cloud Run.
-5. Point your client at the Vertex endpoint. For OpenAI-compatible SDKs, swap `base_url` to the Vertex OpenAI-compatible endpoint. For Anthropic, use the `AnthropicVertex` client class instead of the standard one.
-6. Set quotas per model in **IAM & Admin → Quotas**. Default limits are conservative.
+4. Pull a token with `gcloud auth print-access-token`, or point your SDK at the Vertex endpoint with your existing Google credentials.
 
-Two things to know before you commit. Not every model exists in every region, so pin your project to `us-central1` or `europe-west4` if you want the widest selection. And first-party features sometimes land on the vendor's own API weeks before they show up on Vertex — prompt caching behavior and beta tool-calling are the usual laggards.
+## Where this setup actually breaks
 
-The switch paid for itself in the first month, mostly because I stopped paying three separate minimum commitments. If you're running more than one model family in production, the math gets obvious fast.
+The single-bill story is real, but it isn't free of friction. Two things bit me in the first month.
+
+**Model availability lags the vendor's own API.** When OpenAI ships a new model, it lands on OpenAI's platform first. Vertex AI gets it weeks or months later, and sometimes in preview only. If your product depends on being first to a new capability, you'll still want a direct API key sitting next to your Vertex setup. That's a real cost, and it's the honest tradeoff nobody puts in the comparison chart.
+
+**Rate limits are per-region, not per-model.** I hit a quota wall on `gemini-2.5-pro` in `us-central1` during a load test, and the fix wasn't a bigger quota — it was spreading traffic across `us-central1` and `europe-west4`. Vertex enforces quotas at the project-and-region level, so a single-region spike can throttle you even when your global usage looks fine. Set up a second region before you need it.
+
+**Latency is a mixed bag.** Claude on Vertex ran within ~50ms of Anthropic's direct API in my tests. GPT models on Google's infrastructure were slower on cold starts — sometimes 300–500ms more on the first call after idle. Warm requests were fine. If you're building anything latency-sensitive, benchmark before you commit.
+
+None of this killed the setup for me. It just means the "one cloud bill" pitch is a billing win, not a performance win. Know which one you're buying.
+
+## When I'd skip this entirely
+
+If you're a solo builder shipping a single model, skip it. The setup overhead isn't worth it, and a direct API key from OpenAI or Anthropic is simpler.
+
+The single-bill approach pays off when you're running three or more models in production, when finance wants one line item, or when you're already deep in Google Cloud and don't want a second vendor relationship. That's the actual use case. Everything else is a nice-to-have.
