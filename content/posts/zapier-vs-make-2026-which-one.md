@@ -1,5 +1,5 @@
 ---
-title: "Zapier vs Make 2026: Which Automation Tool Wins? | No Code Required"
+title: "Zapier vs Make 2026: Which Automation Tool Wins?"
 hiddenInHomeList: true
 date: 2026-07-21
 draft: false
