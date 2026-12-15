@@ -1,5 +1,5 @@
 ---
-title: "Automate Client Follow-Ups in an Afternoon — No Code Required"
+title: "Automate Client Follow-Ups in an Afternoon"
 hiddenInHomeList: true
 date: 2026-05-23
 draft: false

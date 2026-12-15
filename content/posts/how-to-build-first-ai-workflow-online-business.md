@@ -1,5 +1,5 @@
 ---
-title: "Build Your First AI Workflow: No Code Needed | No Code Required"
+title: "Build Your First AI Workflow: No Code Needed"
 hiddenInHomeList: true
 date: 2026-05-24
 draft: false
