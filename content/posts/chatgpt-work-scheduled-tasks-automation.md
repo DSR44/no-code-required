@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Scheduled Tasks: Automate Workflows With No Code"
+title: "ChatGPT Scheduled Tasks: Automate Workflows With No Code | NCR"
 hiddenInHomeList: true
 date: 2026-07-23
 draft: false
