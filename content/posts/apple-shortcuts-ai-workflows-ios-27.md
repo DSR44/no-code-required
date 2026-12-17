@@ -1,5 +1,5 @@
 ---
-title: "Apple Shortcuts AI: Build Workflows in Plain Language, No Code"
+title: "Apple Shortcuts AI: Build Workflows in Plain Language, No Code Needed"
 hiddenInHomeList: true
 date: 2026-06-28
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "How I Run a 30-Day AI Bake-Off: Congress' ChatGPT Budget Proves It"
+title: "Congress’ ChatGPT Budget Sparks 30-Day AI Bake-Off Insights"
 date: 2026-10-02
 draft: false
 description: "Congress spent 90% of its AI budget on ChatGPT and just 7% on Claude. See how a 30-day AI bake-off reveals which models actually earn your trust—and budget."

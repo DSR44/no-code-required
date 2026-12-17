@@ -1,5 +1,5 @@
 ---
-title: "Build an AI Incident Response Plan in 20 Minutes — No Code Needed"
+title: "Create Your AI Incident Response Plan Fast — No Code Required"
 date: 2026-11-14
 draft: false
 description: "A week-old big-tech alliance already published AI incident playbooks. Build your own AI incident response plan in 20 minutes — no code, no security team."

@@ -1,5 +1,5 @@
 ---
-title: "AI Model Border Holds: What Gov Approval Means for Your Tools"
+title: "AI Model Border Holds: Gov Approval Impact on Your Tools | NCR"
 hiddenInHomeList: true
 date: 2026-07-10
 draft: false

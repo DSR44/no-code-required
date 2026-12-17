@@ -1,5 +1,5 @@
 ---
-title: "How to Find the Catch in a Free AI Tool Before You Rely on It"
+title: "Find the Catch in Free AI Tools Before You Use Them | NCR"
 date: 2026-12-16
 draft: false
 description: "Freebuff raised $15M betting ads can pay for free AI tools. Before you lean on any free tool, here's the 20-minute check for what you're really paying."

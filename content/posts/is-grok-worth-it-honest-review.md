@@ -1,5 +1,5 @@
 ---
-title: "Grok 4.5 vs ChatGPT & Claude: What Actually Surprised Me"
+title: "Grok 4.5 vs ChatGPT & Claude: Surprising Results | NCR"
 hiddenInHomeList: true
 date: 2026-07-12
 draft: false

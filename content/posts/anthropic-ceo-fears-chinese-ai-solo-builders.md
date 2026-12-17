@@ -1,5 +1,5 @@
 ---
-title: "Anthropic CEO's Chinese AI Warning: What Builders Need to Know"
+title: "Anthropic CEO’s Chinese AI Warning for Builders | NCR"
 hiddenInHomeList: true
 date: 2026-08-20
 draft: false

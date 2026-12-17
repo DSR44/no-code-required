@@ -1,5 +1,5 @@
 ---
-title: "Graphs vs Loops: When Your AI Agent Needs a Map, Not a Retry"
+title: "Graphs vs Loops: Choosing the Right AI Workflow Map | NCR"
 hiddenInHomeList: true
 date: 2026-09-27
 draft: false

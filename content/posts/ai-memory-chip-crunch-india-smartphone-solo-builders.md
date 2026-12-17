@@ -1,5 +1,5 @@
 ---
-title: "AI Memory Chip Crunch: Cloud Costs & No-Code Impact | NCR"
+title: "AI Memory Chip Shortage: Cloud Costs & No-Code Effects | NCR"
 hiddenInHomeList: true
 date: 2026-07-19
 draft: false

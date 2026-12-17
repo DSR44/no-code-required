@@ -1,5 +1,5 @@
 ---
-title: "AI Talent Shifts to Regulated Industries: What Builders Should Know"
+title: "AI Talent Moves to Regulated Industries: Key Insights"
 hiddenInHomeList: true
 date: 2026-07-26
 draft: false

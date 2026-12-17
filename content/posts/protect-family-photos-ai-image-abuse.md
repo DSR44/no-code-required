@@ -1,5 +1,5 @@
 ---
-title: "How to Protect Family Photos From AI Image Abuse — No Code Needed"
+title: "Protect Family Photos From AI Abuse Without Coding | NCR"
 date: 2026-11-13
 draft: false
 description: "One childhood photo, thousands of AI-generated abuse images. Learn how AI image abuse happens and the exact steps to protect your family photos — no code required."

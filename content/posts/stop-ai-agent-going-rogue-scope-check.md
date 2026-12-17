@@ -1,5 +1,5 @@
 ---
-title: "How to Stop an AI Agent Going Rogue: My 15-Minute Scope Check"
+title: "Stop Rogue AI Agents: 15-Minute Scope Check | No Code Required"
 date: 2026-11-15
 draft: false
 description: "The rogue AI attacks at OpenAI and Meta came from two setup mistakes. Run this 15-minute scope check before your AI agent touches the real world."
