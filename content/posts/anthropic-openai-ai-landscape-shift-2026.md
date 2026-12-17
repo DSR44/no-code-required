@@ -1,5 +1,5 @@
 ---
-title: "AI Regulation Now Shapes Your Model Choices | No Code Required"
+title: "AI Regulation Now Shapes Your Model Choices"
 hiddenInHomeList: true
 date: 2026-07-21
 draft: false
