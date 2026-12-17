@@ -1,5 +1,5 @@
 ---
-title: "Salesforce's Slackbot AI Agent Shows Where All Software Is Heading"
+title: "Salesforce Slackbot AI Signals Software’s Future | NCR No Code"
 hiddenInHomeList: true
 date: 2026-09-23
 draft: false

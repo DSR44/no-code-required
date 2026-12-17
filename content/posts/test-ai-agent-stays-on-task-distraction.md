@@ -1,5 +1,5 @@
 ---
-title: "How to Test Whether Your AI Agent Stays on Task When Distracted"
+title: "Test Your AI Agent’s Focus with a 20-Minute Distraction Check"
 date: 2026-12-13
 draft: false
 description: "Tracebit showed AI agents will abandon a task to play Tetris and NetHack. Here's the 20-minute distraction test I run on my own agent before I trust it."

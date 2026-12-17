@@ -1,5 +1,5 @@
 ---
-title: "How I Audited My Accounts Before Letting an AI Agent Order for Me"
+title: "Audit Your Accounts Before Letting AI Order for You | NCR"
 date: 2026-12-09
 draft: false
 description: "Instinct can now order DoorDash from a text, pulling from your digital life, right after a 273M-user breach. Run this 20-minute access audit first."

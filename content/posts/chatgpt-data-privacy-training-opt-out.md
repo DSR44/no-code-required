@@ -1,5 +1,5 @@
 ---
-title: "How to Lock Down ChatGPT Data Privacy After OpenAI's 53-Image Leak"
+title: "Secure ChatGPT Data Privacy After OpenAI’s 53-Image Leak | NCR"
 date: 2026-11-17
 draft: false
 description: "Discover how OpenAI's 53-image leak exposed ChatGPT privacy risks—and the no-code steps you can take today to lock down your data before it happens again."

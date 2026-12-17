@@ -1,5 +1,5 @@
 ---
-title: "How to Score AI Platform Risk Before You Build Your Workflow on It"
+title: "Score AI Platform Risk Before Building Workflows | NCR No Code"
 date: 2026-11-24
 draft: false
 description: "Meta's Muse sent employees other people's bank balances. Run this five-factor AI platform risk scorecard before you build a workflow on any tool."

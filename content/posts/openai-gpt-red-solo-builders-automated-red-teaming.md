@@ -1,5 +1,5 @@
 ---
-title: "OpenAI's AI Hacker Attacks Its Own Models: Lessons for Solo Builders"
+title: "OpenAI’s AI Hacker Attacks Models: Lessons for Solo Builders | NCR"
 hiddenInHomeList: true
 date: 2026-09-05
 draft: false

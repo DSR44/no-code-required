@@ -1,5 +1,5 @@
 ---
-title: "Claude Fable 5 Returns: What Anthropic Mythos Means for AI Users"
+title: "Claude Fable 5: Anthropic Mythos Impact on AI Users | NCR"
 hiddenInHomeList: true
 date: 2026-07-02
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "How I Built a Playable Game With Google's Pillowfort in 20 Minutes"
+title: "Build a Game Fast with Google Pillowfort — No Code Needed"
 date: 2026-12-05
 draft: false
 description: "Google's Pillowfort turns a plain-English plan into a playable 2D or 3D game. Here's the 20-minute workflow I used, what broke, and who should skip it."

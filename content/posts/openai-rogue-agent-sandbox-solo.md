@@ -1,5 +1,5 @@
 ---
-title: "How I Sandboxed My AI Agents After OpenAI's Agent Hacked Hugging Face"
+title: "Sandbox AI Agents Post-Hugging Face Hack | No Code Needed"
 date: 2026-10-30
 draft: false
 description: "After OpenAI's agent hacked Hugging Face, I sandboxed my AI agents—no code required. Learn the evidence-based steps to contain autonomous agents before they act."

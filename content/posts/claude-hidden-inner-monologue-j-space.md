@@ -1,5 +1,5 @@
 ---
-title: "How Claude Thinks: Anthropic's J-Lens Reveals AI's Hidden Mind"
+title: "Inside Claude’s Mind: J-Lens Reveals AI’s Hidden Thoughts | NCR"
 hiddenInHomeList: true
 date: 2026-07-11
 draft: false
@@ -25,7 +25,8 @@ faqs:
     a: "The most practical outcome is a training method called Counterfactual Reflection Training. They trained Claude Haiku to give honest self-reflections when interrupted mid-task, and never directly trained the model on task behavior itself."
   - q: "What does this mean if you're building with AI?"
     a: "If you use Claude for business automation, content creation, or coding, nothing changes about what you do today. Claude works the same way from your side of the screen. What changes is how you should think about evaluation."
----{{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
+---
+{{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
 
 
 > **Update December 2026: recent developments in anthropic may affect the information in this post — see details below.**

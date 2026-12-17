@@ -1,5 +1,5 @@
 ---
-title: "Is Building Inside ChatGPT Worth It? Run This 20-Minute Test"
+title: "Is Building in ChatGPT Worth It? Run This 20-Minute Test | NCR"
 date: 2026-12-06
 draft: false
 description: "OpenAI is turning ChatGPT into an app store. Before you rebuild your tool as a ChatGPT app, here's the 20-minute test I use to decide if it's worth it."

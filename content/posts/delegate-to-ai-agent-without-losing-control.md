@@ -1,5 +1,5 @@
 ---
-title: "How to Delegate to an AI Agent Without Handing Over Your Identity"
+title: "Delegate Tasks to AI Agents Without Losing Identity | No Code Required"
 date: 2026-12-01
 draft: false
 description: "Instinct hit a $10B valuation on agents that act as you. Here's how to delegate tasks to an AI agent without handing over your identity, spend, or accounts."
