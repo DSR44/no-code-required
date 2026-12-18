@@ -1,5 +1,5 @@
 ---
-title: "5 AI Workflows That Save Hours Weekly — No Code Needed | NCR"
+title: "5 AI Workflows That Save Hours Weekly — No Code Needed"
 hiddenInHomeList: true
 date: 2026-06-18
 draft: false

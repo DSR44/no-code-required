@@ -1,5 +1,5 @@
 ---
-title: "AI Agents Book Appointments and Pentagon Uses ChatGPT | NCR"
+title: "AI Agents Book Appointments and Pentagon Uses ChatGPT"
 hiddenInHomeList: true
 slug: "ai-agents-booking-appointments-pentagon-chatgpt"
 date: 2026-09-01

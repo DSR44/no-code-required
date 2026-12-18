@@ -1,5 +1,5 @@
 ---
-title: "Video-First AI Hiring: What Solo Builders Need to Know | NCR"
+title: "Video-First AI Hiring: What Solo Builders Need to Know"
 hiddenInHomeList: true
 date: 2026-07-06
 draft: false

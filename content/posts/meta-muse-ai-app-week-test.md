@@ -1,5 +1,5 @@
 ---
-title: "Meta’s Muse App: Can It Out-ChatGPT ChatGPT? | NCR"
+title: "Meta’s Muse App: Can It Out-ChatGPT ChatGPT?"
 date: 2026-11-16
 draft: false
 description: "I tested Meta's Muse app for a week to see if this AI companion can out-chat ChatGPT. Here's what the evidence says about its strengths, flaws, and real value."

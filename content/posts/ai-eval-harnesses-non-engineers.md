@@ -1,5 +1,5 @@
 ---
-title: "AI Eval Harnesses: The Hidden Layer Behind Your AI Tools | NCR"
+title: "AI Eval Harnesses: The Hidden Layer Behind Your AI Tools"
 hiddenInHomeList: true
 date: 2026-08-25
 draft: false

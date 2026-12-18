@@ -1,5 +1,5 @@
 ---
-title: "ByteDance AI vs Claude: Best Tool for Solo Builders | NCR"
+title: "ByteDance AI vs Claude: Best Tool for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-03
 draft: false

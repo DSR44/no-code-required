@@ -28,6 +28,10 @@ src="https://www.facebook.com/tr?id=928008257024433&ev=PageView&noscript=1"
 {{- $seoTitle := site.Title }}
 {{- if .IsHome }}
   {{- $seoTitle = site.Params.homeTitle | default site.Title }}
+{{- else if and .IsPage (eq .Section "posts") }}
+  {{- /* Blog posts: title alone, no site-name suffix. The suffix ate 25 of Google's
+       ~65 display chars and made every long title re-flag (see seo_fixer SITE_TITLE_SUFFIX). */}}
+  {{- $seoTitle = .Title }}
 {{- else if .Title }}
   {{- $seoTitle = printf "%s | %s" .Title site.Title }}
 {{- end }}

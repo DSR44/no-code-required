@@ -1,5 +1,5 @@
 ---
-title: "Lazy-Genius AI Workflows for Solo Creators | No Code Required"
+title: "Lazy-Genius AI Workflows for Solo Creators"
 hiddenInHomeList: true
 date: 2026-06-06
 draft: false

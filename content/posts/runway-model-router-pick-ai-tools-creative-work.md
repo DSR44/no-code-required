@@ -1,5 +1,5 @@
 ---
-title: "Runway's Model Router Picks the Best AI Tool for You | No Code Required"
+title: "Runway's Model Router Picks the Best AI Tool for You"
 hiddenInHomeList: true
 date: 2026-08-10
 draft: false

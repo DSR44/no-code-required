@@ -1,5 +1,5 @@
 ---
-title: "Breaking AI Groupthink: Model Diversity as Your Edge | NCR"
+title: "Breaking AI Groupthink: Model Diversity as Your Edge"
 hiddenInHomeList: true
 date: 2026-07-18
 draft: false

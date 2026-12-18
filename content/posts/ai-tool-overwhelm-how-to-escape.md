@@ -1,5 +1,5 @@
 ---
-title: "Escape AI Tool Overwhelm with This No-Code Framework | NCR"
+title: "Escape AI Tool Overwhelm with This No-Code Framework"
 hiddenInHomeList: true
 date: 2026-06-05
 draft: false

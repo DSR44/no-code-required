@@ -1,5 +1,5 @@
 ---
-title: "Anthropic's J-Space: What It Means for No-Code Builders | NCR"
+title: "Anthropic's J-Space: What It Means for No-Code Builders"
 hiddenInHomeList: true
 date: 2026-07-27
 draft: false

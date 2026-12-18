@@ -1,5 +1,5 @@
 ---
-title: "Google Rich Results Test: Free SEO Tool for Blogs | NCR"
+title: "Google Rich Results Test: Free SEO Tool for Blogs"
 hiddenInHomeList: true
 date: 2026-07-04
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "US Government Approves AI Models Per User | NCR — No Code Needed"
+title: "US Government Approves AI Models Per User"
 hiddenInHomeList: true
 date: 2026-07-09
 draft: false

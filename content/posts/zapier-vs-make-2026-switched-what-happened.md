@@ -1,5 +1,5 @@
 ---
-title: "Zapier vs Make 2026: My Honest Switch Review — No Code Required"
+title: "Zapier vs Make 2026: My Honest Switch Review"
 hiddenInHomeList: true
 date: 2026-07-14
 draft: false

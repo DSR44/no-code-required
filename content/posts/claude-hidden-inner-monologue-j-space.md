@@ -1,5 +1,5 @@
 ---
-title: "Inside Claude’s Mind: J-Lens Reveals AI’s Hidden Thoughts | NCR"
+title: "Inside Claude’s Mind: J-Lens Reveals AI’s Hidden Thoughts"
 hiddenInHomeList: true
 date: 2026-07-11
 draft: false

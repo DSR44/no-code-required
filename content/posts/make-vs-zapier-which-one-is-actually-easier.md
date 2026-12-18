@@ -1,5 +1,5 @@
 ---
-title: "Make.com vs Zapier: Which Is Easier for Beginners? | NCR"
+title: "Make.com vs Zapier: Which Is Easier for Beginners?"
 hiddenInHomeList: true
 date: 2026-05-26
 draft: false

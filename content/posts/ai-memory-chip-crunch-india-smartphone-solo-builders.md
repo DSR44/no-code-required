@@ -1,5 +1,5 @@
 ---
-title: "AI Memory Chip Shortage: Cloud Costs & No-Code Effects | NCR"
+title: "AI Memory Chip Shortage: Cloud Costs & No-Code Effects"
 hiddenInHomeList: true
 date: 2026-07-19
 draft: false

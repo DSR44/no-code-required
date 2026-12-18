@@ -1,5 +1,5 @@
 ---
-title: "Agentforce vs Copilot vs Google: Best AI for Solo Builders | NCR"
+title: "Agentforce vs Copilot vs Google: Best AI for Solo Builders"
 hiddenInHomeList: true
 slug: "salesforce-slackbot-vs-microsoft-google-ai-agents"
 date: 2026-06-30

@@ -1,5 +1,5 @@
 ---
-title: "Read AI Usage Reports Accurately Without Filters | NCR — No Code Required"
+title: "Read AI Usage Reports Accurately Without Filters"
 date: 2026-11-11
 draft: false
 description: "New research shows AI usage reports filter out nearly half the data. Learn evidence-based tactics to spot the gaps and read the full picture before you decide."

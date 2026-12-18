@@ -1,5 +1,5 @@
 ---
-title: "Amazon's AI Mandate: Tokenmaxxing vs Real Work | No Code Required"
+title: "Amazon's AI Mandate: Tokenmaxxing vs Real Work"
 hiddenInHomeList: true
 date: 2026-05-27
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "AI HalluSquatting Flaw: Protect Your Solo Builds | NCR | NCR"
+title: "AI HalluSquatting Flaw: Protect Your Solo Builds"
 hiddenInHomeList: true
 slug: "ai-tools-botnets-hallusquatting-solo-builders"
 date: 2026-07-25

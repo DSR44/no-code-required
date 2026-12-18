@@ -1,5 +1,5 @@
 ---
-title: "Local LLMs in 2026: Laptop AI Without Code | NCR — No Code Required"
+title: "Local LLMs in 2026: Laptop AI Without Code"
 hiddenInHomeList: true
 date: 2026-08-22
 draft: false

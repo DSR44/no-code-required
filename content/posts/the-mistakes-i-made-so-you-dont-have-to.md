@@ -1,5 +1,5 @@
 ---
-title: "My AI Tool Mistakes: Skip Them & Start Right | No Code Required"
+title: "My AI Tool Mistakes: Skip Them & Start Right"
 hiddenInHomeList: true
 date: 2026-05-16
 draft: false

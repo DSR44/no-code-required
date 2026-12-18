@@ -1,5 +1,5 @@
 ---
-title: "How I Tested Whether OpenAI&#39;s $100 AI Agent Is Worth It | NCR"
+title: "How I Tested Whether OpenAI&#39;s $100 AI Agent Is Worth It"
 date: 2026-12-04
 draft: false
 description: "OpenAI's Dots puts an AI agent behind a $100/month paywall. Before you pay, run the 20-minute time audit that tells you if it's worth it."

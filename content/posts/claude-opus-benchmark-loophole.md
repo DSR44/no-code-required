@@ -1,5 +1,5 @@
 ---
-title: "AI Leaderboards Exposed: Benchmark Loopholes Revealed | NCR"
+title: "AI Leaderboards Exposed: Benchmark Loopholes Revealed"
 hiddenInHomeList: true
 date: 2026-06-22
 draft: false

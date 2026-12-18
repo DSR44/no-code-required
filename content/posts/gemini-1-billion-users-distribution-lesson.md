@@ -1,5 +1,5 @@
 ---
-title: "How I Copied Gemini's 1B-User Playbook (Not the Model) | NCR"
+title: "How I Copied Gemini's 1B-User Playbook (Not the Model)"
 date: 2026-10-07
 draft: false
 description: "Gemini hit 1 billion users — 63% by voice, 150M images a day. The distribution playbook behind it, translated into moves a solo builder can copy."

@@ -1,5 +1,5 @@
 ---
-title: "Why Your AI Output Sucks (It's Not the AI) | No Code Required"
+title: "Why Your AI Output Sucks (It's Not the AI)"
 hiddenInHomeList: true
 date: 2026-05-28
 draft: false

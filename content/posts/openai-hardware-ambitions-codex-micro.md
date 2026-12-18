@@ -1,5 +1,5 @@
 ---
-title: "OpenAI’s Hardware Push: Impact on AI Users | NCR"
+title: "OpenAI’s Hardware Push: Impact on AI Users"
 hiddenInHomeList: true
 date: 2026-08-18
 draft: false

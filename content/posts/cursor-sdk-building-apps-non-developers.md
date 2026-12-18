@@ -1,5 +1,5 @@
 ---
-title: "Cursor’s AI SDK Simplifies App Building for Non-Coders | NCR"
+title: "Cursor’s AI SDK Simplifies App Building for Non-Coders"
 hiddenInHomeList: true
 date: 2026-05-25
 draft: false

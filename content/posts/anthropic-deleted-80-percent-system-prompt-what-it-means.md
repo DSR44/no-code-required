@@ -1,5 +1,5 @@
 ---
-title: "Anthropic Cut 80% of Claude’s Prompt — What It Means | NCR"
+title: "Anthropic Cut 80% of Claude’s Prompt — What It Means"
 hiddenInHomeList: true
 date: 2026-07-27
 draft: false

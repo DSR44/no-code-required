@@ -1,5 +1,5 @@
 ---
-title: "AI Agents Now Run in Loops: What It Means for You | NCR"
+title: "AI Agents Now Run in Loops: What It Means for You"
 hiddenInHomeList: true
 date: 2026-07-05
 draft: false

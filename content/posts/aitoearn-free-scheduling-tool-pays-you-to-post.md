@@ -1,5 +1,5 @@
 ---
-title: "AiToEarn: Free Scheduler That Pays You to Post | NCR"
+title: "AiToEarn: Free Scheduler That Pays You to Post"
 hiddenInHomeList: true
 date: 2026-06-06
 draft: false

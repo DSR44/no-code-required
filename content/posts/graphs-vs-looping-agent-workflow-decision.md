@@ -1,5 +1,5 @@
 ---
-title: "Graphs vs Loops: Choosing the Right AI Workflow Map | NCR"
+title: "Graphs vs Loops: Choosing the Right AI Workflow Map"
 hiddenInHomeList: true
 date: 2026-09-27
 draft: false

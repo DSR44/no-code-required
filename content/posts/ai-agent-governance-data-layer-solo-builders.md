@@ -1,5 +1,5 @@
 ---
-title: "AI Agent Governance: Data Layer, Not the Prompt — No Code Required"
+title: "AI Agent Governance: Data Layer, Not the Prompt"
 hiddenInHomeList: true
 date: 2026-09-06
 draft: false

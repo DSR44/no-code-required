@@ -1,5 +1,5 @@
 ---
-title: "Edit Videos by Talking to Google&#39;s New AI | NCR"
+title: "Edit Videos by Talking to Google&#39;s New AI"
 hiddenInHomeList: true
 date: 2026-05-25
 draft: false

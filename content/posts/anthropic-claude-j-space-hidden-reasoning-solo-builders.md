@@ -1,5 +1,5 @@
 ---
-title: "Claude’s J-Space: Essential Insights for Solo AI Builders | NCR"
+title: "Claude’s J-Space: Essential Insights for Solo AI Builders"
 hiddenInHomeList: true
 date: 2026-07-22
 draft: false

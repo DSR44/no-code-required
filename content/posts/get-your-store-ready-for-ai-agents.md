@@ -1,5 +1,5 @@
 ---
-title: "How to Get Your Store Ready for AI Agents That Buy For You | NCR"
+title: "How to Get Your Store Ready for AI Agents That Buy For You"
 date: 2026-11-30
 draft: false
 description: "Shopify now lets browser AI agents complete checkout on merchant stores. Here's how to get your store ready for agentic commerce, and what can go wrong."

@@ -1,5 +1,5 @@
 ---
-title: "White-Label Cal.com & Sell It for $200/Month — No Code Required"
+title: "White-Label Cal.com & Sell It for $200/Month"
 hiddenInHomeList: true
 date: 2026-05-22
 draft: false

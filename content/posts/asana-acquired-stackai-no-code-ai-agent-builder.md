@@ -1,5 +1,5 @@
 ---
-title: "Asana Acquires No-Code AI Agent Builder StackAI | NCR"
+title: "Asana Acquires No-Code AI Agent Builder StackAI"
 hiddenInHomeList: true
 date: 2026-06-21
 draft: false

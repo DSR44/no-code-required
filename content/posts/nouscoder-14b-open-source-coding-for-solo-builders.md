@@ -1,5 +1,5 @@
 ---
-title: "NousCoder-14B: Free Open-Source AI for Solo Builders | NCR"
+title: "NousCoder-14B: Free Open-Source AI for Solo Builders"
 hiddenInHomeList: true
 date: 2026-06-21
 draft: false

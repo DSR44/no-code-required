@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT Automation While You Sleep: No Code Required | NCR"
+title: "ChatGPT Automation While You Sleep: No Code Required"
 hiddenInHomeList: true
 date: 2026-07-23
 draft: false

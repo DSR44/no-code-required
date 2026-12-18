@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Codex Micro: What It Does & If You Need One | No Code Required"
+title: "OpenAI Codex Micro: What It Does & If You Need One"
 hiddenInHomeList: true
 date: 2026-08-04
 draft: false

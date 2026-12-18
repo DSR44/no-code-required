@@ -1,5 +1,5 @@
 ---
-title: "7 ChatGPT Alternatives Worth Switching To in 2026 — No Code Required"
+title: "7 ChatGPT Alternatives Worth Switching To in 2026"
 hiddenInHomeList: true
 date: 2026-07-24
 draft: false

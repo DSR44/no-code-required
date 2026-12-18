@@ -1,5 +1,5 @@
 ---
-title: "How I Protect My Files From Overeager AI Agents | No Code Required"
+title: "How I Protect My Files From Overeager AI Agents"
 date: 2026-10-05
 draft: false
 description: "Discover simple, no-code ways to safeguard your files from AI agents acting without permission. Evidence-based tips to keep your data safe—no code required."

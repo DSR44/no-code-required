@@ -1,5 +1,5 @@
 ---
-title: "Make $10K/Month With AI Automations? What's Realistic | NCR"
+title: "Make $10K/Month With AI Automations? What's Realistic"
 hiddenInHomeList: true
 date: 2026-06-02
 draft: false

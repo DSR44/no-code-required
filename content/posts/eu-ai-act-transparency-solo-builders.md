@@ -1,5 +1,5 @@
 ---
-title: "EU AI Act Labeling Rules for Solo Builders | NCR No Code Required"
+title: "EU AI Act Labeling Rules for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-30
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "Goose: The Free Open-Source Alternative to Claude Code | NCR"
+title: "Goose: The Free Open-Source Alternative to Claude Code"
 hiddenInHomeList: true
 date: 2026-06-26
 draft: false

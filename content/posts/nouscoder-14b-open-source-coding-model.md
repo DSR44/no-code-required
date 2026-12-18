@@ -1,5 +1,5 @@
 ---
-title: "NousCoder-14B: Free Open-Source AI Rivaling Claude Code | NCR"
+title: "NousCoder-14B: Free Open-Source AI Rivaling Claude Code"
 hiddenInHomeList: true
 date: 2026-07-06
 draft: false

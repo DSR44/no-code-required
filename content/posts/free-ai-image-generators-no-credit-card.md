@@ -1,5 +1,5 @@
 ---
-title: "Free AI Image Generators That Actually Work — No Code Required"
+title: "Free AI Image Generators That Actually Work"
 hiddenInHomeList: true
 date: 2026-06-02
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "Gemini Free AI Images: A Solopreneur's Guide | No Code Required"
+title: "Gemini Free AI Images: A Solopreneur's Guide"
 hiddenInHomeList: true
 date: 2026-07-14
 draft: false

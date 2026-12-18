@@ -1,5 +1,5 @@
 ---
-title: "Optimize Your Business for Voice-First AI Searches | NCR"
+title: "Optimize Your Business for Voice-First AI Searches"
 date: 2026-11-28
 draft: false
 description: "OpenAI is building devices where you talk, not type. Here's how to make your business findable and useful when customers speak to AI instead of scrolling."

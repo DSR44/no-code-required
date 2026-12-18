@@ -1,5 +1,5 @@
 ---
-title: "Top ChatGPT Alternatives 2026: Which Are Worth It? | NCR"
+title: "Top ChatGPT Alternatives 2026: Which Are Worth It?"
 date: 2026-05-26
 draft: false
 description: "Discover the top ChatGPT alternatives for 2026, tested and ranked by real users. Find out which AI tools deliver better results for your workflow."

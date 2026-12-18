@@ -1,5 +1,5 @@
 ---
-title: "HeyGen's Video Agent: AI Video Creation Without Code | NCR"
+title: "HeyGen's Video Agent: AI Video Creation Without Code"
 date: 2026-07-06
 draft: false
 description: "See how I built a HeyGen Video Agent to create AI videos with zero code—step-by-step results, real testing, and what this no-code AI tool can actually do."

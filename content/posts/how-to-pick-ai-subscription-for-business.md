@@ -1,5 +1,5 @@
 ---
-title: "Choose the Right AI Subscription for Your Business — NCR Guide"
+title: "Choose the Right AI Subscription for Your Business"
 date: 2026-11-06
 draft: false
 description: "Stop wasting money on AI tools. Learn exactly how to pick the right AI subscription for your business and when it's time to switch to a better platform."

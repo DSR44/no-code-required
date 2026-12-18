@@ -1,5 +1,5 @@
 ---
-title: "Make.com Pricing 2026: Is the Free Plan Enough? | NCR"
+title: "Make.com Pricing 2026: Is the Free Plan Enough?"
 hiddenInHomeList: true
 date: 2026-07-08
 draft: false

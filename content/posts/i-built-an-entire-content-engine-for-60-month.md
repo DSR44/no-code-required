@@ -1,5 +1,5 @@
 ---
-title: "Build a $60/Month AI Content Engine — No Code Needed | NCR"
+title: "Build a $60/Month AI Content Engine — No Code Needed"
 hiddenInHomeList: true
 date: 2026-06-09
 draft: false

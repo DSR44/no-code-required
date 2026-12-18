@@ -1,5 +1,5 @@
 ---
-title: "Zapier Costs 2026 & Cheaper Alternatives | No Code Required"
+title: "Zapier Costs 2026 & Cheaper Alternatives"
 date: 2026-07-07
 draft: false
 description: "I break down Zapier costs for 2026, including free plan limits, then compare cheaper alternatives so you can stop overpaying for automation."

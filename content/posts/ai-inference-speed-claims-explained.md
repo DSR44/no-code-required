@@ -1,5 +1,5 @@
 ---
-title: "How to Spot Misleading 30x Faster AI Claims | No Code Required"
+title: "How to Spot Misleading 30x Faster AI Claims"
 date: 2026-11-10
 draft: false
 description: "Kog claims 30x faster LLM inference by hand-tuning GPUs. Learn how to read '30x faster AI' claims, spot benchmarks that mislead, and test them yourself."

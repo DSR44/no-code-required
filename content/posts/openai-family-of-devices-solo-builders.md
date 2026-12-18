@@ -1,5 +1,5 @@
 ---
-title: "OpenAI's Device Family: A Practical Take for Solo Builders | NCR"
+title: "OpenAI's Device Family: A Practical Take for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-07
 draft: false

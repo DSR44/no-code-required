@@ -1,5 +1,5 @@
 ---
-title: "How to Read the New AI Doom Warnings Without Panicking | NCR"
+title: "How to Read the New AI Doom Warnings Without Panicking"
 date: 2026-12-10
 draft: false
 description: "A dozen AI researchers just said superintelligence could end humanity. Here's the 20-minute method I use to read a scary AI warning without panicking."

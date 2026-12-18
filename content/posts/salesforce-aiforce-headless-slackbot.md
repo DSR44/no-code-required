@@ -1,5 +1,5 @@
 ---
-title: "Salesforce Slackbot AI Signals Software’s Future | NCR No Code"
+title: "Salesforce Slackbot AI Signals Software’s Future"
 hiddenInHomeList: true
 date: 2026-09-23
 draft: false

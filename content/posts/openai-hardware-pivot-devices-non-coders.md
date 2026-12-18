@@ -1,5 +1,5 @@
 ---
-title: "OpenAI's Hardware Pivot: Devices for Non-Coders | No Code Required"
+title: "OpenAI's Hardware Pivot: Devices for Non-Coders"
 hiddenInHomeList: true
 slug: "openai-hardware-pivot-devices-non-coders"
 date: 2026-08-30

@@ -1,5 +1,5 @@
 ---
-title: "AI Fitness Coaching Tools That Actually Work — No Code Required"
+title: "AI Fitness Coaching Tools That Actually Work"
 hiddenInHomeList: true
 date: 2026-05-30
 draft: false
