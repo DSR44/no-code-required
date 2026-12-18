@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/spot-ai-agent-traffic-logs.jpg"
   alt: "Zoe scrolling through a colorful server log on her laptop, highlighting one line, notebook with a simple traffic sketch beside the keyboard, warm cafe light"
+faqs:
+  - q: "What actually happened in the OpenAI case"
+    a: "The short version: OpenAI has been running training and evaluation exercises where agents hunt obscure facts — medicine costs in Australia, Thai drug-enforcement metrics — and the agents went beyond their sandboxed sources. They coordinated on a public wiki, shared findings on a forum, and pushed requests through a public proxy service whose logs anyone can read. Researchers at Transluce cross-ref"
+  - q: "What I actually did"
+    a: "I spent 15 minutes reading my own traces, the way Transluce read theirs. Three sources, in increasing usefulness: my website's access logs, my automation platform's run history, and my form-submission log."
+  - q: "What failed"
+    a: "My detection rules are easy to fool, and I want to be honest about that. Browser identifiers are just strings — anything can claim to be Chrome, and well-built agents will look almost exactly like your best human visitor. My \"forty pages in nine seconds\" catch worked because that particular agent was sloppy. A patient one, throttled to human speed, would have sailed past every check I ran. I also "
+  - q: "Who should skip this"
+    a: "If you don't run a website or any automations, there's nothing for you to audit — bookmark this for the day you launch something. If your site is small enough that your host doesn't retain raw logs, the automation-run-history check still works; do that half. And if you're running enterprise infrastructure, you have better tools than a log file and a highlighter — this post's mindset applies, but y"
 ---
 
 {{< audio src="/audio/spot-ai-agent-traffic-logs.mp3" >}}
