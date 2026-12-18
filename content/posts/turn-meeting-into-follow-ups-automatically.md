@@ -1,5 +1,5 @@
 ---
-title: "How to Turn a Meeting Into Finished Follow-Ups Automatically"
+title: "Automate Meeting Follow-Ups Easily with No Code Required"
 date: 2026-12-18
 draft: false
 description: "Pocket sold 600K notetaker pucks and is launching an agent that acts on your notes. Here's the 20-minute meeting-to-follow-ups pipeline that needs no hardware."
