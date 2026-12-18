@@ -1,5 +1,5 @@
 ---
-title: "Anthropic's Cowork: A No-Code Claude Agent for Your Files"
+title: "Anthropic’s Cowork: No-Code Claude Agent for File Management"
 hiddenInHomeList: true
 date: 2026-06-27
 draft: false

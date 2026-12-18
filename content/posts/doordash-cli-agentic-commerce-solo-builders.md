@@ -1,5 +1,5 @@
 ---
-title: "DoorDash CLI: What Solo Builders Need to Know About Agentic Commerce"
+title: "DoorDash CLI: Agentic Commerce for Solo Builders | No Code"
 hiddenInHomeList: true
 slug: "doordash-cli-agentic-commerce-solo-builders"
 date: 2026-08-03

@@ -1,5 +1,5 @@
 ---
-title: "Resend review: email marketing without the bloat | No Code Required"
+title: "Resend Review: Streamlined Email Marketing Without the Bloat"
 hiddenInHomeList: true
 date: 2026-06-08
 draft: false

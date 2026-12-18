@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Codex Macro Pad: AI Hardware for Non-Coders | No Code Required"
+title: "OpenAI Codex Macro Pad: AI Hardware for Non-Coders | No Code Needed"
 hiddenInHomeList: true
 date: 2026-08-04
 draft: false

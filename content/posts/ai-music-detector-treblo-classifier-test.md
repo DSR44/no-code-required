@@ -1,5 +1,5 @@
 ---
-title: "I Tested the AI Music Detector Behind a Billboard Hot 100 Scandal"
+title: "I Tested the AI Music Detector in Billboard Hot 100 Scandal"
 date: 2026-10-17
 draft: false
 description: "I tested the AI music detector at the center of a Billboard Hot 100 scandal. Here's what it caught, what it missed, and what it means for music's future."

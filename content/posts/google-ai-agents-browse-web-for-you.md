@@ -1,5 +1,5 @@
 ---
-title: "Google's AI Agent Shops & Books for You — No Code Required"
+title: "Google’s AI Shops & Books for You — No Code Needed"
 hiddenInHomeList: true
 date: 2026-07-21
 draft: false

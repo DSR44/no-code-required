@@ -1,5 +1,5 @@
 ---
-title: "Protect Your ChatGPT Account With Hardware Security Keys"
+title: "Secure Your ChatGPT Account Using Hardware Security Keys | NCR"
 hiddenInHomeList: true
 date: 2026-05-25
 draft: false

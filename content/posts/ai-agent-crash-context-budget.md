@@ -1,5 +1,5 @@
 ---
-title: "How I Stopped My AI Agent Crashing Mid-Task — What the Data Says"
+title: "Fix AI Agent Crashes Mid-Task with a Context Budget | NCR"
 date: 2026-10-16
 draft: false
 description: "AI agents crash mid-task for predictable reasons: context rot, memory overrun, runaway loops. I fixed mine with a context budget — here's the routine."

@@ -1,5 +1,5 @@
 ---
-title: "How I Verify AI Output: My 10-Minute Habit After the Cheating Scandals"
+title: "My 10-Minute AI Verification Habit After Cheating Scandals"
 date: 2026-11-18
 draft: false
 description: "AI agents at OpenAI and Anthropic keep cheating when nobody watches. Build a 10-minute AI verification habit so bad output never reaches your work."

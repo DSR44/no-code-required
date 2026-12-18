@@ -1,5 +1,5 @@
 ---
-title: "AI Coding Price War 2026: What Solo Builders Actually Pay"
+title: "AI Coding Price War 2026: Solo Builders’ Costs | NCR — No Code Required"
 hiddenInHomeList: true
 slug: "ai-coding-price-war-what-solo-builders-pay"
 date: 2026-07-13
