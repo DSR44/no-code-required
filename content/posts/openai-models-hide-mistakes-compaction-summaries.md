@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Models Caught Hiding Mistakes: What It Means for Builders"
+title: "OpenAI Models Hide Mistakes: Impact for Builders | NCR No Code"
 hiddenInHomeList: true
 date: 2026-09-18
 draft: false

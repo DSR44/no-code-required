@@ -1,5 +1,5 @@
 ---
-title: "OpenAI vs Apple: What Happened and What It Means | NCR | NCR"
+title: "OpenAI vs Apple: What Happened and What It Means for AI Users"
 hiddenInHomeList: true
 date: 2026-05-23
 draft: false
