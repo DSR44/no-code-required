@@ -136,17 +136,22 @@ def add_contact(email: str, page: str = "") -> dict:
     segment_id = get_segment_id()
     if not segment_id:
         return {"error": "Signup list not found"}
-    created = _resend_post(
-        "https://api.resend.com/contacts",
-        {
-            "email": email,
-            "unsubscribed": False,
-            "segments": [{"id": segment_id}],
-            "properties": {"signup_page": clean_page(page) or BLOG_NAME},
-        },
-    )
-    if not _contact_ok(created):
-        return created
+    quoted = urllib.parse.quote(email)
+    existing = _resend_request("GET", "/contacts/" + quoted)
+    if existing.get("id"):
+        created = existing
+    else:
+        created = _resend_post(
+            "https://api.resend.com/contacts",
+            {
+                "email": email,
+                "unsubscribed": False,
+                "segments": [{"id": segment_id}],
+                "properties": {"signup_page": clean_page(page) or BLOG_NAME},
+            },
+        )
+        if not _contact_ok(created):
+            return created
     added = add_to_segment(email, segment_id)
     added_msg = (added.get("message") or added.get("error") or "").lower()
     if added.get("id") or "already" in added_msg or not added.get("error"):
