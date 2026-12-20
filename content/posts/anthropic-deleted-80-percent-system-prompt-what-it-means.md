@@ -59,7 +59,7 @@ Here's why this matters even if you're not a developer. Every AI model has a pra
 
 A 200-line CLAUDE.md doesn't give Claude 200 instructions. It overloads a constrained instruction set and generates conflicts. The model starts prioritizing your rules over its own capabilities, and you get worse results than if you'd written nothing at all.
 
-If you're using [AI for customer messages](/posts/ai-handle-customer-messages-solopreneur/), building [automation workflows](/posts/build-your-first-automation-in-15-minutes/), or running an [AI-powered business](/posts/ai-agents-becoming-employees-solo-business/), your system prompts are almost certainly bloated. The instinct to add more rules when something goes wrong is exactly backwards for these models.
+If you're using [AI for customer messages](/posts/ai-handle-customer-messages-solopreneur/), building [automation workflows](/posts/build-your-first-automation-in-15-minutes/), or running an [AI-powered business](/posts/ai-agents-are-becoming-employees/), your system prompts are almost certainly bloated. The instinct to add more rules when something goes wrong is exactly backwards for these models.
 
 ## What actually stays in a good system prompt
 

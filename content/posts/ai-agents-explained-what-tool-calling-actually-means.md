@@ -82,7 +82,7 @@ You have three options, from easiest to most powerful:
 
 **Option 1: Use built-in agents.** ChatGPT, Claude, and Gemini all have [tool calling built in](/posts/the-tools-i-actually-use-every-day/). Go to settings, connect your apps, and start asking. This is the fastest way to see what agents can do.
 
-**Option 2: Use an agent platform.** Tools like [n8n](/posts/zapier-vs-make-vs-n8n-which-automation-tool/), Relevance AI, or Voiceflow let you build custom agents without code. You pick the tools, set the rules, and the agent runs on its own.
+**Option 2: Use an agent platform.** Tools like [n8n](/posts/make-vs-zapier-which-one-is-actually-easier/), Relevance AI, or Voiceflow let you build custom agents without code. You pick the tools, set the rules, and the agent runs on its own.
 
 **Option 3: Build your own.** If you want full control, frameworks like LangGraph or CrewAI let you design agents from scratch. This is the most powerful option but requires more patience.
 

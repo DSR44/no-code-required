@@ -2,7 +2,7 @@
 title: "OpenAI Codex Micro: AI Tools Follow This No-Code Pattern"
 hiddenInHomeList: true
 date: 2026-08-11
-draft: false
+draft: true
 description: "OpenAI's Codex Micro follows a pattern every major technology has repeated — physical interfaces make tools accessible. Here's what that means for you."
 summary: "OpenAI is launching a physical macro pad for Codex, and it follows the same pattern that made calculators, mice, and touchscreens mainstream."
 tags: ["OpenAI", "Codex", "hardware", "AI tools", "no-code", "physical interfaces"]

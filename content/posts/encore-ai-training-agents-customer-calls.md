@@ -37,11 +37,11 @@ The funding round is notable because several of the investors started as custome
 
 ## Why this matters beyond enterprise
 
-The "AI as revenue engine" framing is what makes this interesting. Most [AI agent platforms](/posts/ai-agents-becoming-employees-solo-business/) sell cost reduction: fewer support tickets, shorter handle times, lower headcount. Encore is selling the opposite: more conversions, higher customer lifetime value, better close rates.
+The "AI as revenue engine" framing is what makes this interesting. Most [AI agent platforms](/posts/ai-agents-are-becoming-employees/) sell cost reduction: fewer support tickets, shorter handle times, lower headcount. Encore is selling the opposite: more conversions, higher customer lifetime value, better close rates.
 
 For solo builders, the distinction matters. If you're running a [coaching business](/posts/automate-coaching-business-free-ai-tools/) or selling a service, you don't have a call center to optimize. But you do have interactions — DMs, emails, discovery calls, support requests. The pattern Encore exploits isn't about volume. It's about extracting the signal from your best interactions and replicating it.
 
-I covered a similar principle in my post on [AI agents becoming employees](/posts/ai-agents-becoming-employees-solo-business/) — the shift from AI as a tool you prompt to AI as a teammate that operates independently. Encore takes that further by saying: don't just give the agent a task, give it your institutional memory.
+I covered a similar principle in my post on [AI agents becoming employees](/posts/ai-agents-are-becoming-employees/) — the shift from AI as a tool you prompt to AI as a teammate that operates independently. Encore takes that further by saying: don't just give the agent a task, give it your institutional memory.
 
 ## The solo builder version
 

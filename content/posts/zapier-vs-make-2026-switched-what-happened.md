@@ -2,7 +2,7 @@
 title: "Zapier vs Make 2026: My Honest Switch Review"
 hiddenInHomeList: true
 date: 2026-07-14
-draft: false
+draft: true
 description: "Zapier vs Make in 2026 — real comparison after switching both tools. Pricing, features, and which automation platform actually fits your workflow."
 tags: ["Zapier", "Make", "automation", "no-code tools", "comparison"]
 categories: ["tools"]
@@ -74,7 +74,7 @@ The honest part: switching costs time. But the [savings from Make's pricing](/po
 
 ## Is n8n a better option than Zapier or Make?
 
-For technical users, maybe. [N8n](/posts/n8n-vs-zapier-2026-honest-comparison/) is open-source and self-hostable — no per-operation pricing at all. You pay for server costs and your own time managing infrastructure. The long-term price is the lowest of the three tools by a wide margin.
+For technical users, maybe. [N8n](/posts/make-vs-zapier-which-one-is-actually-easier/) is open-source and self-hostable — no per-operation pricing at all. You pay for server costs and your own time managing infrastructure. The long-term price is the lowest of the three tools by a wide margin.
 
 I didn't go that route because I don't want to manage servers. But if you're comfortable with DevOps work, n8n eliminates the pricing problem entirely.
 

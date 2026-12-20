@@ -84,7 +84,7 @@ This is also how you handle edge cases. If the agent's default choice of tool is
 
 ## Who should (and shouldn't) use this yet
 
-ChatGPT Work is [genuinely useful for solopreneurs](/posts/ai-agents-becoming-employees-solo-business/) who do repetitive knowledge work — research, document analysis, competitive intel, content planning. If you spend more than 3 hours a week on tasks that follow the same general pattern each time, this tool can probably cut that in half.
+ChatGPT Work is [genuinely useful for solopreneurs](/posts/ai-agents-are-becoming-employees/) who do repetitive knowledge work — research, document analysis, competitive intel, content planning. If you spend more than 3 hours a week on tasks that follow the same general pattern each time, this tool can probably cut that in half.
 
 But it's not ready for everyone. If you're on Free or Go, access is limited enough that one complex workflow can exhaust what you have. If you're not comfortable writing specific, detailed prompts, you'll waste money on agent retries. And if you need the agent to handle sensitive data — financial records, client PII, medical information — the [enterprise controls](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers) exist but require setup most small teams won't do.
 

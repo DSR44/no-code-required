@@ -31,7 +31,7 @@ faqs:
 
 Stability AI raised $76 million in October 2025, and the investor list surprised almost everyone: Universal Music Group, Sony Music Group, Warner Music Group, Electronic Arts, and AMD Ventures. Not a single traditional AI VC led the round. The entertainment industry wrote the checks, which means they'll shape what Stability builds next.
 
-If you're a solo builder using AI image or video tools, this round matters more than the headline suggests. I've covered [AI image generators](/posts/best-ai-image-generators/) for months, and Stability's move tells you who these tools are increasingly built for: professionals with budgets, not hobbyists on free tiers.
+If you're a solo builder using AI image or video tools, this round matters more than the headline suggests. I've covered [AI image generators](/posts/ai-images-which-tool-actually-works/) for months, and Stability's move tells you who these tools are increasingly built for: professionals with budgets, not hobbyists on free tiers.
 
 ## Why did music labels and game studios invest in an AI company?
 

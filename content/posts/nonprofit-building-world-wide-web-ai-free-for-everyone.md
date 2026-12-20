@@ -30,7 +30,7 @@ faqs:
 
 {{< audio src="/audio/nonprofit-building-world-wide-web-ai-free-for-everyone.mp3" >}}
 
-Every AI tool you use today — ChatGPT, Claude, Gemini — belongs to a company. They set the prices, they control the data, and they can change the rules whenever they want. I've been thinking about this a lot lately, especially after writing about [how AI agents are becoming employees](/posts/ai-agents-becoming-employees-solo-business/) — the more we depend on these systems, the more power their owners have.
+Every AI tool you use today — ChatGPT, Claude, Gemini — belongs to a company. They set the prices, they control the data, and they can change the rules whenever they want. I've been thinking about this a lot lately, especially after writing about [how AI agents are becoming employees](/posts/ai-agents-are-becoming-employees/) — the more we depend on these systems, the more power their owners have.
 
 A nonprofit called [Current AI](https://www.currentai.org/) is trying to change that. And they've got $400 million to back it up.
 

@@ -49,7 +49,7 @@ nano-banana Pro was trained with a focus on text fidelity, so it can render word
 
 ## How does nano-banana compare to other AI image tools?
 
-Short version: Midjourney is prettier, Flux is more customizable, DALL-E is more tightly integrated with ChatGPT, and none of them render text as reliably as nano-banana Pro. I've used [most of the major AI image tools](/posts/best-ai-image-generators/) and covered [which ones actually work for different jobs](/posts/ai-images-which-tool-actually-works/) before. The longer version:
+Short version: Midjourney is prettier, Flux is more customizable, DALL-E is more tightly integrated with ChatGPT, and none of them render text as reliably as nano-banana Pro. I've used [most of the major AI image tools](/posts/ai-images-which-tool-actually-works/) and covered [which ones actually work for different jobs](/posts/ai-images-which-tool-actually-works/) before. The longer version:
 
 **vs. DALL-E 3 (ChatGPT):** Great for creative, artistic images, but unreliable with text. For marketing content, where you almost always need text, nano-banana Pro is far more consistent. DALL-E also tends toward a slightly generic "digital art" look, while nano-banana handles a wider range of styles. I covered the broader [ChatGPT image feature rollout](/posts/chatgpt-image-feature-what-it-means/) in another post.
 

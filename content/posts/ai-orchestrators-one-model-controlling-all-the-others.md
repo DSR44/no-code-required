@@ -46,7 +46,7 @@ A team at Sakana AI just showed this in action. They trained a 7-billion paramet
 
 ## Why this matters if you're building with AI tools
 
-If you're using [Zapier, n8n, or Make](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) to build automations, you're already routing work between tools. AI orchestrators do the same thing, but between models.
+If you're using [Zapier, n8n, or Make](/posts/make-vs-zapier-which-one-is-actually-easier/) to build automations, you're already routing work between tools. AI orchestrators do the same thing, but between models.
 
 Here's the practical impact:
 
@@ -76,7 +76,7 @@ You don't need to build your own. Here's where to start:
 
 **Microsoft Copilot** — if you're in the Microsoft ecosystem, Copilot is already orchestrating across five models. You don't configure anything — it just works. Though you should know it's routing your data across different cloud providers ([OpenAI on Azure, Claude on AWS, Gemini on Google Cloud](https://www.copilotconsulting.com/insights/microsoft-copilot-claude-gemini-perplexity-enterprise-multi-ai-strategy)).
 
-**For no-code builders:** tools like [n8n and Make](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) will eventually add orchestrator nodes — one block that routes to different AI models based on the task. It's not fully there yet, but the A2A protocol is specifically designed for this use case.
+**For no-code builders:** tools like [n8n and Make](/posts/make-vs-zapier-which-one-is-actually-easier/) will eventually add orchestrator nodes — one block that routes to different AI models based on the task. It's not fully there yet, but the A2A protocol is specifically designed for this use case.
 
 ## What to stop doing
 

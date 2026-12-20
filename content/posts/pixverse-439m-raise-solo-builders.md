@@ -102,7 +102,7 @@ Watch the [PixVerse blog](https://pixverse.ai/en/blog) for updates. Their resear
 ### Related reads
 - [I Tested 10 AI Writing Tools — Here's What Actually Works](/posts/i-tested-10-ai-writing-tools/)
 - [HeyGen Batch Video Content Workflow](/posts/heygen-batch-video-content-workflow/)
-- [Video-First AI Hiring: What Solo Builders Need to Know](/posts/video-first-ai-hiring-what-solo-builders-need-to-know/)
+- [Video-First AI Hiring: What Solo Builders Need to Know](/posts/fika-jobs-ai-video-hiring-solo-builders/)
 - [The Tools I Actually Use Every Day](/posts/the-tools-i-actually-use-every-day/)
 - [Build Your First Automation in 15 Minutes](/posts/build-your-first-automation-in-15-minutes/)
 

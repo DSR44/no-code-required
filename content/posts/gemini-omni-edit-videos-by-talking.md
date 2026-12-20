@@ -51,7 +51,7 @@ Every video gets a SynthID watermark, which matters as [deepfake concerns](https
 
 ## Why does this matter if you don't code?
 
-If you're already using [AI image generators](/posts/best-ai-image-generators/) or [making TikTok videos on a budget](/posts/tiktok-dance-video-ai-for-39-cents/), you know the problem: video is hard. Images are one frame. Video is 30 frames per second, every second, and keeping things right across all those frames is what separates a 10-second clip from a 2-hour editing session.
+If you're already using [AI image generators](/posts/ai-images-which-tool-actually-works/) or [making TikTok videos on a budget](/posts/tiktok-dance-video-ai-for-39-cents/), you know the problem: video is hard. Images are one frame. Video is 30 frames per second, every second, and keeping things right across all those frames is what separates a 10-second clip from a 2-hour editing session.
 
 Gemini Omni removes the editing interface entirely. There's no timeline to drag clips around on, no keyframes to set, no rendering queue to wait through. You talk, it adjusts. You iterate, it remembers.
 
@@ -107,7 +107,7 @@ One more thing worth knowing: Omni replaces Google's previous video tool, Veo, i
 
 If you've been intimidated by video production, yes. The conversational interface is the actual breakthrough here — describe what you want, get it, refine it, done. You don't need to learn [editing software](https://www.adobe.com/products/premiere.html) or understand [video formats](https://en.wikipedia.org/wiki/Video_file_format). You need to be able to describe what you want. That's it.
 
-Whether you're building [automations](/posts/build-your-first-automation-in-15-minutes/) with [Zapier, Make, or n8n](/posts/zapier-vs-make-vs-n8n-which-automation-tool/), or just getting started with [the tools I actually use every day](/posts/the-tools-i-actually-use-every-day/), video production just got added to the "things AI can handle" list.
+Whether you're building [automations](/posts/build-your-first-automation-in-15-minutes/) with [Zapier, Make, or n8n](/posts/make-vs-zapier-which-one-is-actually-easier/), or just getting started with [the tools I actually use every day](/posts/the-tools-i-actually-use-every-day/), video production just got added to the "things AI can handle" list.
 
 I made [the mistakes](/posts/the-mistakes-i-made-so-you-dont-have-to/) learning video editing the hard way. You don't have to anymore.
 

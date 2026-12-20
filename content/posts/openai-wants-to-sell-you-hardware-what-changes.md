@@ -3,7 +3,7 @@ title: "OpenAI's Hardware Push: What Builders Need to Know"
 hiddenInHomeList: true
 slug: "openai-wants-to-sell-you-hardware-what-changes"
 date: 2026-09-01
-draft: false
+draft: true
 description: "OpenAI's hardware push is real: Mac clusters, custom chips, and consumer devices in the works. Learn what builders need to know before the ecosystem shifts."
 summary: "OpenAI's hardware push isn't about better servers. It's about who controls the next interface — and what that means for people who build with AI but don't code."
 tags: ["OpenAI", "hardware", "AI tools", "solo builders"]
@@ -36,7 +36,7 @@ The Jalapeño chip, announced in August, is OpenAI's first custom inference sili
 
 The Mac purchases serve a different purpose. Apple's M-series chips have become surprisingly popular in AI labs for reinforcement learning workloads. They're energy-efficient, the unified memory architecture handles certain training tasks well, and — unlike Nvidia GPUs — you can actually buy them. OpenAI buying thousands of them signals that the company is diversifying away from Nvidia dependency, which is a smart move given that Nvidia's pricing power is essentially a tax on every AI company in the world.
 
-Then there's the io device. Jony Ive's team is designing a consumer AI product that nobody outside OpenAI has seen. [The Codex Micro](/posts/openai-codex-micro-what-it-does/) was the proof of concept — physical buttons that trigger AI actions. The io device is the main event. We don't know what it looks like, but we know it's not for developers. It's for teachers, coaches, small business owners, and parents.
+Then there's the io device. Jony Ive's team is designing a consumer AI product that nobody outside OpenAI has seen. [The Codex Micro](/posts/openai-codex-hardware-what-it-means/) was the proof of concept — physical buttons that trigger AI actions. The io device is the main event. We don't know what it looks like, but we know it's not for developers. It's for teachers, coaches, small business owners, and parents.
 
 ## Why this matters if you don't write code
 

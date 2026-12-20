@@ -2,7 +2,7 @@
 title: "US Government Approves AI Models Per User"
 hiddenInHomeList: true
 date: 2026-07-09
-draft: false
+draft: true
 description: "The U.S. government is now approving AI models customer by customer. What happened to Anthropic and OpenAI, and what it means for you."
 tags: ["AI regulation", "OpenAI", "Anthropic", "AI policy"]
 categories: ["tools"]
@@ -75,7 +75,7 @@ A few signals will tell us whether this is a speed bump or a structural shift.
 
 **GPT 5.6's actual release timeline.** If the "couple of weeks" Altman reportedly projected holds, this is manageable. If it stretches to months like Mythos, the industry has a real problem.
 
-**Whether other countries follow.** If the EU or UK adopt similar pre-release approval processes, the global AI market fragments overnight. [What that means for solo creators](/posts/ai-tools-government-approval-what-changes-for-you/) could be significant.
+**Whether other countries follow.** If the EU or UK adopt similar pre-release approval processes, the global AI market fragments overnight. [What that means for solo creators](/posts/ai-model-regulation-changes-solo-builders/) could be significant.
 
 **Startup response.** If new model releases slow, do startups pivot to building on existing models instead of training new ones? That would reshape competition in ways that benefit [no-code users](/posts/build-a-tool-that-actually-does-something/): more tools built on stable foundations, fewer breakneck model upgrades.
 

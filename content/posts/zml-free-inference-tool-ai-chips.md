@@ -69,7 +69,7 @@ ZML is one of several startups chasing the same problem: making AI inference fas
 
 What separates ZML is the hardware-agnostic angle. Most competitors optimize for NVIDIA because that's where the market is today. ZML bets the market fragments as more chip makers enter — European companies like Axelera, Fractile, Kalray, and SiPearl are all building AI-specific chips. If you can run inference on any of them at peak speed, you're ready for a future where hardware choice matters.
 
-This connects to our breakdown of [OpenAI's hardware ambitions](/posts/openai-hardware-ambitions-codex-micro/): the companies building AI models increasingly think about hardware too, because the inference layer is where the money flows.
+This connects to our breakdown of [OpenAI's hardware ambitions](/posts/openai-codex-hardware-what-it-means/): the companies building AI models increasingly think about hardware too, because the inference layer is where the money flows.
 
 ## What should you actually do with your stack right now?
 

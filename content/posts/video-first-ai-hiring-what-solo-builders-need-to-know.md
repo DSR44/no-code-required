@@ -2,7 +2,7 @@
 title: "Video-First AI Hiring: What Solo Builders Need to Know"
 hiddenInHomeList: true
 date: 2026-07-06
-draft: false
+draft: true
 description: "AI hiring platforms like Fika Jobs use video interviews to match candidates. Here's what solo builders should know before switching."
 tags: ["AI tools", "hiring", "no-code", "solo builders"]
 categories: ["tools"]
@@ -41,7 +41,7 @@ Candidates connect their LinkedIn profile, and the platform's AI reviews their b
 
 You're not reading cover letters or guessing whether a resume gap is a red flag. You're watching someone explain their experience in their own words, and the AI has already asked structured questions so the format stays consistent across every candidate.
 
-Fika isn't the only player here. [Alex](https://www.alex.com/) raised $17 million to automate initial interviews, and [Mercor](https://mercor.com/) hit a $2 billion valuation with AI-powered recruiting. The difference is that most competitors focus on helping employers screen faster. Fika flips it — candidates maintain persistent video profiles that employers can browse anytime, not just when a role opens up. If you've been following [how AI agents are becoming employees](/posts/ai-agents-becoming-employees-solo-business/), this is the logical extension. AI isn't just doing the work; it's doing the hiring too.
+Fika isn't the only player here. [Alex](https://www.alex.com/) raised $17 million to automate initial interviews, and [Mercor](https://mercor.com/) hit a $2 billion valuation with AI-powered recruiting. The difference is that most competitors focus on helping employers screen faster. Fika flips it — candidates maintain persistent video profiles that employers can browse anytime, not just when a role opens up. If you've been following [how AI agents are becoming employees](/posts/ai-agents-are-becoming-employees/), this is the logical extension. AI isn't just doing the work; it's doing the hiring too.
 
 ## Why should solo builders care about AI video hiring?
 
@@ -61,7 +61,7 @@ Fika and similar platforms know this. Some are experimenting with AI-generated s
 
 If you're using these platforms, be deliberate. Watch videos with a scoring rubric in mind. Focus on what they say, not how they look. For roles where communication genuinely matters — sales, customer support, client-facing work — video profiles add real signal. For a backend developer? Stick with a technical assessment.
 
-I covered some of this in [what happens when AI agents run your business](/posts/ai-agents-becoming-employees-solo-business/). AI can reduce friction, but it can also amplify existing biases if you're not paying attention.
+I covered some of this in [what happens when AI agents run your business](/posts/ai-agents-are-becoming-employees/). AI can reduce friction, but it can also amplify existing biases if you're not paying attention.
 
 ## What should you look for in an AI hiring platform?
 

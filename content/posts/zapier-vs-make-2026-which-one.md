@@ -2,7 +2,7 @@
 title: "Zapier vs Make 2026: Which Automation Tool Wins?"
 hiddenInHomeList: true
 date: 2026-07-21
-draft: false
+draft: true
 description: "Zapier vs Make: we tested both automation tools on pricing, features, and scale for 2026. See which one actually wins for your workflows before you commit."
 tags: ["automation", "no-code", "Zapier", "Make", "AI tools", "comparison"]
 categories: ["tools"]

@@ -2,7 +2,7 @@
 title: "OpenAI’s Hardware Push: Impact on AI Users"
 hiddenInHomeList: true
 date: 2026-08-18
-draft: false
+draft: true
 description: "OpenAI is launching physical hardware while Apple sues over stolen trade secrets. Here's what it means for AI tool users."
 summary: "OpenAI's Codex Micro is just the beginning — Apple's lawsuit reveals how seriously OpenAI is betting on physical AI hardware."
 tags: ["OpenAI", "Codex", "hardware", "AI tools", "Apple", "no-code"]
@@ -30,7 +30,7 @@ faqs:
 
 {{< audio src="/audio/openai-hardware-ambitions-codex-micro.mp3" >}}
 
-Two things happened in the same week, and together they say a lot about where AI is heading. OpenAI teased a physical macro pad for its coding tool Codex, launching July 15th. Days later, Apple sued OpenAI over allegedly stolen hardware trade secrets. I've covered the [Codex hardware news](/posts/openai-codex-hardware-what-it-means/) and the [Work Louder macro pad](/posts/openai-codex-work-louder-macro-pad/) before, but the lawsuit changes how you should read both stories.
+Two things happened in the same week, and together they say a lot about where AI is heading. OpenAI teased a physical macro pad for its coding tool Codex, launching July 15th. Days later, Apple sued OpenAI over allegedly stolen hardware trade secrets. I've covered the [Codex hardware news](/posts/openai-codex-hardware-what-it-means/) and the [Work Louder macro pad](/posts/openai-codex-hardware-what-it-means/) before, but the lawsuit changes how you should read both stories.
 
 Here's the citable version: the device, called the Codex Micro, is a 13-key macro pad built with Work Louder, based on their Creator Micro 2, launching July 15th. On July 10th, Apple sued OpenAI and its hardware subsidiary io Products, targeting two former Apple engineers (Liu and Tan) for allegedly bringing trade secrets into OpenAI's hardware program. One is a $199-ish accessory; the other is a courtroom fight between the world's most valuable company and the company behind ChatGPT.
 
@@ -38,7 +38,7 @@ Here's the citable version: the device, called the Codex Micro, is a 13-key macr
 
 It's a small box with physical buttons that trigger AI actions in Codex, OpenAI's coding tool. OpenAI posted a 15-second video on X showing the square device with buttons, dials, and a touch sensor, captioned "Your favorite Codex shortcuts are getting an upgrade." It's made with [Work Louder](https://worklouder.cc/), a company that builds mechanical keyboards and macro pads with mappable keys.
 
-Under the hood, it's Work Louder's [Creator Micro 2](https://worklouder.cc/creator-micro-2): 13 mechanical switches, a joystick, and a touch sensor. In practice, you press "Build" and the AI writes your code. Press "Fix" and it debugs your error. No typing, no terminal. I broke down [what the Codex Micro does day to day](/posts/openai-codex-micro-what-it-does/) and [why physical hardware matters for accessibility](/posts/openai-codex-micro-physical-ai-pattern/) in earlier posts.
+Under the hood, it's Work Louder's [Creator Micro 2](https://worklouder.cc/creator-micro-2): 13 mechanical switches, a joystick, and a touch sensor. In practice, you press "Build" and the AI writes your code. Press "Fix" and it debugs your error. No typing, no terminal. I broke down [what the Codex Micro does day to day](/posts/openai-codex-hardware-what-it-means/) and [why physical hardware matters for accessibility](/posts/openai-codex-hardware-what-it-means/) in earlier posts.
 
 ## Why did Apple sue OpenAI?
 

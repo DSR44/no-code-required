@@ -27,7 +27,7 @@ faqs:
 
 I've been paying for AI image generation tools for over a year. Midjourney, [DALL-E](/posts/ai-images-which-tool-actually-works/), various free alternatives — I've tried them all. So when Google announced that Gemini's personalized AI image generation is now free for all US users, my first thought wasn't "cool, another free tool." It was "how does this actually compare to what I'm already using for my business?"
 
-We covered [the feature itself](/posts/gemini-personalized-ai-image-generation-free/) earlier — how it works, what "personalized" means, the privacy opt-in. This post is about what to actually do with it if you're running a business solo.
+We covered [the feature itself](/posts/gemini-personalized-ai-images-free-what-it-means/) earlier — how it works, what "personalized" means, the privacy opt-in. This post is about what to actually do with it if you're running a business solo.
 
 ## What makes this different from other AI image tools
 

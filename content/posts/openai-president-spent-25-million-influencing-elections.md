@@ -28,7 +28,7 @@ faqs:
 
 Greg Brockman — OpenAI's president, co-founder, and Sam Altman's second-in-command — just donated $25 million to a super PAC that's running pro-data-center ads in Kansas, Ohio, and Wisconsin ahead of the midterms. His wife Anna matched the donation. The super PAC, called Leading the Future (LTF), has raised over $50 million total from Silicon Valley VCs Marc Andreessen and Ben Horowitz, who are also the biggest disclosed donors to the 2026 midterm elections at $115 million and counting.
 
-I covered [OpenAI's hardware pivot](/posts/openai-hardware-pivot-devices-non-coders/) and the [company's IPO filing](/posts/openai-wants-to-sell-you-hardware-what-changes/). But the political spending adds a dimension that tech coverage keeps missing: OpenAI isn't just building a product. It's building a political machine. And if you use AI tools for your business, the outcome of these elections affects whether your tools stay available, affordable, and legal.
+I covered [OpenAI's hardware pivot](/posts/openai-hardware-pivot-devices-non-coders/) and the [company's IPO filing](/posts/openai-hardware-pivot-devices-non-coders/). But the political spending adds a dimension that tech coverage keeps missing: OpenAI isn't just building a product. It's building a political machine. And if you use AI tools for your business, the outcome of these elections affects whether your tools stay available, affordable, and legal.
 
 ## What LTF is actually doing
 
@@ -68,7 +68,7 @@ This isn't conspiracy. It's documented, disclosed campaign finance. The [New Yor
 
 **Stay informed, not alarmed.** Political spending by tech companies isn't new. What's new is the scale and the speed. The AI industry is trying to lock in favorable regulation before the public fully understands what's being regulated. That's not inherently good or bad — it's just what's happening.
 
-**Diversify your AI providers.** I've said this before in the context of [platform risk](/posts/openai-wants-to-sell-you-hardware-what-changes/) and [subscription pricing](/posts/ai-subscription-price-war-what-to-pay-for/). The political angle makes it even more important. If one company's political fortunes change — favorable regulation gets rolled back, or unfavorable rules get imposed — you don't want your entire business tied to that one provider.
+**Diversify your AI providers.** I've said this before in the context of [platform risk](/posts/openai-hardware-pivot-devices-non-coders/) and [subscription pricing](/posts/ai-subscription-price-war-what-to-pay-for/). The political angle makes it even more important. If one company's political fortunes change — favorable regulation gets rolled back, or unfavorable rules get imposed — you don't want your entire business tied to that one provider.
 
 **Watch the midterms.** The outcomes in Kansas, Ohio, and Wisconsin will tell you a lot about whether the AI industry's political spending is working. If pro-AI candidates win in those battleground states, expect more data centers, faster buildouts, and continued cheap AI. If they lose, expect regulatory friction. Either way, it affects your tools.
 

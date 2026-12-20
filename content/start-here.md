@@ -67,7 +67,7 @@ Coming soon:
 
 **Write content faster**
 Start here:
-- [I tested 10 AI writing tools so you don't have to](/posts/tested-10-ai-writing-tools/) — which ones are worth paying for
+- [I tested 10 AI writing tools so you don't have to](/posts/i-tested-10-ai-writing-tools/) — which ones are worth paying for
 - [The one prompt that changed everything](/posts/the-one-prompt-that-changed-everything/) — the meta-prompt that saves hours
 
 Next steps:

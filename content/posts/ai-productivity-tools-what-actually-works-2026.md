@@ -53,7 +53,7 @@ Five, in my case: Claude, Perplexity, Make.com, Notion AI, and ElevenLabs. Each 
 
 The recurring offenders: dedicated AI writing generators, image generators used for everyday content, and "all-in-one" AI platforms. All three share the same flaw — the time they demand exceeds the time they return.
 
-**AI writing generators (Jasper, Writesonic, etc.)** — I know this is controversial. These tools generate text fast, but the output almost always needs heavy editing, often more editing than writing from scratch with a good Claude or ChatGPT prompt. A well-structured prompt to Claude with your brand guidelines uploaded beats any dedicated AI writing tool. The $49-99/month price tags don't justify the marginal improvement over a $20/month Claude Pro subscription. We covered this in [I tested 10 AI writing tools](/posts/tested-10-ai-writing-tools/), and the conclusion hasn't changed.
+**AI writing generators (Jasper, Writesonic, etc.)** — I know this is controversial. These tools generate text fast, but the output almost always needs heavy editing, often more editing than writing from scratch with a good Claude or ChatGPT prompt. A well-structured prompt to Claude with your brand guidelines uploaded beats any dedicated AI writing tool. The $49-99/month price tags don't justify the marginal improvement over a $20/month Claude Pro subscription. We covered this in [I tested 10 AI writing tools](/posts/i-tested-10-ai-writing-tools/), and the conclusion hasn't changed.
 
 **AI image generators for daily content** — [Midjourney](/posts/ai-images-which-tool-actually-works/) produces remarkable images. For daily production, though — blog covers, social posts, thumbnails — the time spent crafting prompts, iterating on variations, and upscaling often exceeds the time saved. Canva's AI features handle 90% of daily design needs faster. Midjourney is for when you need something extraordinary, not your Tuesday blog post.
 
@@ -82,7 +82,7 @@ The compounding one, where each tool hands off to the next. Individually, each s
 3. **Automate** distribution in Make.com → schedule across platforms
 4. **Track** in Notion → update project status automatically
 
-If you're building an [AI agent workflow](/posts/ai-agents-becoming-employees-solo-business/), this is the foundation. The tools don't replace your judgment; they handle the mechanical parts so you can focus on the decisions that matter.
+If you're building an [AI agent workflow](/posts/ai-agents-are-becoming-employees/), this is the foundation. The tools don't replace your judgment; they handle the mechanical parts so you can focus on the decisions that matter.
 
 ## What AI tools did I stop using in 2026?
 

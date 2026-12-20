@@ -71,7 +71,7 @@ If you've ever used [ChatGPT](https://chat.openai.com/), [Claude](https://claude
 
 The AI tools you use every day ([and there are a lot of them](/posts/the-tools-i-actually-use-every-day/)) are only as good as the infrastructure underneath them. When that infrastructure scales, AI gets faster, cheaper, and more capable. When it bottlenecks, everything slows down.
 
-This is the picks-and-shovels play of the AI gold rush. While everyone's debating which [AI chatbot is best](/posts/chatgpt-alternatives-2026-actually-worth-switching/) or whether [AI agents will take their job](/posts/ai-agents-becoming-employees-solo-business/), the companies building the physical backbone of AI are quietly locking in billions in contracts.
+This is the picks-and-shovels play of the AI gold rush. While everyone's debating which [AI chatbot is best](/posts/chatgpt-alternatives-2026-actually-worth-switching/) or whether [AI agents will take their job](/posts/ai-agents-are-becoming-employees/), the companies building the physical backbone of AI are quietly locking in billions in contracts.
 
 ## The Bigger Picture: AI's Supply Chain Is Being Rebuilt in America
 

@@ -41,7 +41,7 @@ So Cyera is betting that the biggest security gap in the AI era isn't the models
 
 ## Why should solo builders care about non-human identities?
 
-If you run agents through [Make or Zapier](/posts/zapier-vs-make-vs-n8n-which-automation-tool/), use [Claude with MCP integrations](/posts/anthropic-cowork-claude-agent/), or build [autonomous workflows](/posts/can-you-make-10k-month-ai-automations/), you're already dealing with non-human identities. You just might not be thinking of them as security problems.
+If you run agents through [Make or Zapier](/posts/make-vs-zapier-which-one-is-actually-easier/), use [Claude with MCP integrations](/posts/anthropic-cowork-claude-agent/), or build [autonomous workflows](/posts/can-you-make-10k-month-ai-automations/), you're already dealing with non-human identities. You just might not be thinking of them as security problems.
 
 Three things go wrong in practice.
 

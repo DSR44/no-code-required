@@ -51,7 +51,7 @@ That said, safeguards and guarantees are different things. If you handle [sensit
 
 ## Who should actually pay for it?
 
-Solo builders drowning in admin work are the obvious fit. If you burn hours every week on formatting, data entry, file organization, and research compilation, the agent can reclaim real time, and the [automation potential](/posts/can-you-make-10k-month-ai-automations/) for repetitive office tasks is legitimate. It also fits the NCR philosophy: no APIs, no [automation platforms](/posts/zapier-vs-make-vs-n8n-which-automation-tool/), no scripting. You describe the outcome; it figures out the steps.
+Solo builders drowning in admin work are the obvious fit. If you burn hours every week on formatting, data entry, file organization, and research compilation, the agent can reclaim real time, and the [automation potential](/posts/can-you-make-10k-month-ai-automations/) for repetitive office tasks is legitimate. It also fits the NCR philosophy: no APIs, no [automation platforms](/posts/make-vs-zapier-which-one-is-actually-easier/), no scripting. You describe the outcome; it figures out the steps.
 
 Teams already living in Microsoft 365 are the second group, since the Word, Excel, PowerPoint, and Outlook integrations are tight.
 

@@ -2,7 +2,7 @@
 title: "AI Model Border Holds: Gov Approval Impact on Your Tools"
 hiddenInHomeList: true
 date: 2026-07-10
-draft: false
+draft: true
 description: "GPT5.6 and Anthropic's Mythos are stuck in US government review. Here's what the new AI model approval process means for your tools."
 tags: ["AI regulation", "government approval", "AI tools", "OpenAI", "Anthropic"]
 categories: ["tools"]
@@ -49,7 +49,7 @@ If you're using [ChatGPT](/posts/chatgpt-alternatives-2026-actually-worth-switch
 
 **The model you rely on could disappear overnight.** Anthropic's Mythos users learned this the hard way. One day you have access, the next day it's pulled into review. If your business depends on a specific model's capabilities, that's a real risk.
 
-**Pricing gets unpredictable.** When models are available only through limited preview with government approval on a per-customer basis, the economics change. [Free-tier access](/posts/gemini-personalized-ai-image-generation-free/) might disappear. Pro-tier features might get restricted. The AI [subscription price war](/posts/ai-subscription-price-war-what-to-pay-for/) that was driving prices down could stall.
+**Pricing gets unpredictable.** When models are available only through limited preview with government approval on a per-customer basis, the economics change. [Free-tier access](/posts/gemini-personalized-ai-images-free-what-it-means/) might disappear. Pro-tier features might get restricted. The AI [subscription price war](/posts/ai-subscription-price-war-what-to-pay-for/) that was driving prices down could stall.
 
 **Smaller players get squeezed hardest.** OpenAI and Anthropic have the resources to navigate a government review process. Smaller AI companies and open-source projects don't. If you were hoping [open-source alternatives](/posts/chatgpt-alternatives-2026-actually-worth-switching/) would keep pressure on pricing, a government approval bottleneck works against that.
 

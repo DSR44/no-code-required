@@ -180,5 +180,5 @@ Superwhisper, VoiceInk, and Whisper all support offline use. Wispr Flow and Otte
 ## Related reading
 
 - [a single prompt that changed everything](https://www.nocoderequired.net/posts/the-one-prompt-that-changed-everything/)
-- [best AI image generators I tested](https://www.nocoderequired.net/posts/best-ai-image-generators/)
+- [best AI image generators I tested](https://www.nocoderequired.net/posts/ai-images-which-tool-actually-works/)
 - [my automation pipeline setup](https://www.nocoderequired.net/posts/my-automation-pipeline/)

@@ -50,7 +50,7 @@ It's boring to explain and exciting to use, which is usually a good sign.
 
 ## Has AI video gotten good enough to actually use?
 
-For social media, yes — it crossed that threshold in late 2025. [Image generation](/posts/best-ai-image-generators/) went through this same jump in 2024, and video tools like Runway, Pika, and Kling are going through it now. Six months ago their output was fun-toy territory; today it's genuinely usable for social posts, ads, and creative work.
+For social media, yes — it crossed that threshold in late 2025. [Image generation](/posts/ai-images-which-tool-actually-works/) went through this same jump in 2024, and video tools like Runway, Pika, and Kling are going through it now. Six months ago their output was fun-toy territory; today it's genuinely usable for social posts, ads, and creative work.
 
 Last week I generated an AI influencer video: AI image, AI animation, AI voice, AI script. The whole thing took five minutes and looked good enough to post. That wasn't possible three months earlier.
 

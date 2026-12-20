@@ -51,7 +51,7 @@ The $10K/month number is real — but it's the top of the intermediate range, no
 
 The marketing says you just need to learn Zapier or Make. That's like saying you just need to learn Word to be a writer. Here's what you actually need:
 
-**Technical skills (the easy part):** Learn one automation platform well. [Make](/posts/make-vs-zapier-which-one-is-actually-easier/) is more powerful than Zapier for complex workflows. [n8n](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) is free if you self-host and the most flexible. You also need to understand APIs — not coding them, but knowing how they work, what a webhook is, and how to troubleshoot when something breaks. My [APIs explained simply](/posts/apis-explained-like-youre-5/) guide covers the basics.
+**Technical skills (the easy part):** Learn one automation platform well. [Make](/posts/make-vs-zapier-which-one-is-actually-easier/) is more powerful than Zapier for complex workflows. [n8n](/posts/make-vs-zapier-which-one-is-actually-easier/) is free if you self-host and the most flexible. You also need to understand APIs — not coding them, but knowing how they work, what a webhook is, and how to troubleshoot when something breaks. My [APIs explained simply](/posts/apis-explained-like-youre-5/) guide covers the basics.
 
 **Business analysis (the hard part):** You need to understand what a business actually needs automated. A client will say "I want my emails automated." What they mean is "I'm losing leads because I don't follow up fast enough." The gap between what they say and what they need is where the value lives. If you've ever [automated a coaching business](/posts/automate-coaching-business-free-ai-tools/), you know the automation is simple — understanding the workflow is the work.
 

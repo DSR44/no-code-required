@@ -1,7 +1,7 @@
 ---
 title: "I Tested 10 AI Writing Tools So You Don't Have To"
 date: 2026-05-05
-draft: false
+draft: true
 description: "I gave 10 AI writing tools the same task. Some sounded robotic. Some sounded human. Here's the honest comparison — with real output samples."
 tags: ["AI tools", "writing", "ChatGPT", "Claude", "Jasper", "comparison"]
 categories: ["tools"]
@@ -312,7 +312,7 @@ I gave each tool the same task: write a 200-word introduction for a blog post ab
 ## Related reading
 
 - [The AI Tools I Actually Use Every Day](/posts/the-tools-i-actually-use-every-day/) — my honest list of what I kept after testing dozens of tools
-- [Best AI Image Generators — Which One to Actually Use](/posts/best-ai-image-generators/) — same approach, different category
+- [Best AI Image Generators — Which One to Actually Use](/posts/ai-images-which-tool-actually-works/) — same approach, different category
 
 ## Read next
 

@@ -66,7 +66,7 @@ Pick ONE. I'll use a contact form as the example since every business has one.
 
 This is the tool that moves data between your trigger and your AI. You have two real options:
 
-**[Zapier](https://zapier.com)** — easiest to set up. If you've never done automation before, start here. I wrote a full [Zapier vs Make vs n8n comparison](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) if you want to see how they stack up.
+**[Zapier](https://zapier.com)** — easiest to set up. If you've never done automation before, start here. I wrote a full [Zapier vs Make vs n8n comparison](/posts/make-vs-zapier-which-one-is-actually-easier/) if you want to see how they stack up.
 
 **[Make](https://www.make.com)** — more powerful and cheaper per operation. Better if you want to build more complex workflows later.
 

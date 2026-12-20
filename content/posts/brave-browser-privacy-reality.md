@@ -31,7 +31,7 @@ faqs:
 
 Here's something nobody in the no-code space talks about: your browser sees everything. Every API key you paste, every dashboard you log into, every extension you install runs through one layer most people never think about.
 
-I've been building [AI workflows](/posts/how-to-build-first-ai-workflow-online-business/) and testing [automation tools](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) for over a year now, and the one thing I never questioned was my browser. I just used whatever came with my computer. Then I started paying attention, and what I found changed how I think about my entire stack.
+I've been building [AI workflows](/posts/how-to-build-first-ai-workflow-online-business/) and testing [automation tools](/posts/make-vs-zapier-which-one-is-actually-easier/) for over a year now, and the one thing I never questioned was my browser. I just used whatever came with my computer. Then I started paying attention, and what I found changed how I think about my entire stack.
 
 Quick summary if you're skimming: Brave shipped three privacy failures between 2020 and 2021, including auto-inserting its own referral links into typed URLs like binance.com and a DNS leak in its Tor private window. I switched to LibreWolf (Firefox with telemetry stripped and uBlock Origin pre-installed) and haven't looked back.
 

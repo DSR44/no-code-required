@@ -54,6 +54,6 @@ Think about the last time a new platform like Bubble or Webflow added a major fe
 
 ## Related reading
 
-- [OpenAI's hardware push](https://www.nocoderequired.net/posts/openai-wants-to-sell-you-hardware-what-changes/)
+- [OpenAI's hardware push](https://www.nocoderequired.net/posts/openai-hardware-pivot-devices-non-coders/)
 - [that $2B researcher startup](https://www.nocoderequired.net/posts/openai-researcher-ai-drug-discovery-solo-builders/)
 - [drug discovery without code](https://www.nocoderequired.net/posts/ai-drug-repurposing-lesson-solo-builders/)

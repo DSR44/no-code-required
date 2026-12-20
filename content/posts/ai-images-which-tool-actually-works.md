@@ -109,7 +109,7 @@ I view it more as a hobbyist’s toolkit than a production tool. If you enjoy ti
 
 For most blog work, I start with [Midjourney](https://midjourney.com) as the default. When I need readable text in the graphic, I switch to [Ideogram](https://ideogram.ai). For bulk realistic images tied to a publishing schedule, the [Flux API via Replicate](https://replicate.com/black-forest-labs/flux-1.1-pro) keeps costs down under automation. If the image is just for an internal doc or a quick social post, I’ll describe it to [DALL-E](https://chat.openai.com) inside ChatGPT and move on.
 
-For a deeper dive with the same test prompts, see [Best AI image generators in 2026](/posts/best-ai-image-generators/).
+For a deeper dive with the same test prompts, see [Best AI image generators in 2026](/posts/ai-images-which-tool-actually-works/).
 
 ---
 

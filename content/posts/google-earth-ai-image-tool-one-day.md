@@ -1,7 +1,7 @@
 ---
 title: "Google Earth's AI Image Tool Lasted One Day — How to Spot AI Images"
 date: 2026-09-19
-draft: false
+draft: true
 description: "Google Earth's AI image tool lasted one day. Here's how to tell AI-generated images from real ones before you share the next screenshot."
 tags: ["AI tools", "Google", "AI images", "misinformation"]
 categories: ["tools"]

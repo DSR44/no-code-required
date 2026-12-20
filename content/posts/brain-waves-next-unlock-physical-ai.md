@@ -25,7 +25,7 @@ faqs:
 
 {{< audio src="/audio/brain-waves-next-unlock-physical-ai.mp3" >}}
 
-Two weeks ago, I wrote about [OpenAI's Codex Micro](/posts/openai-codex-micro-physical-ai-pattern/) and the pattern every major technology follows: a breakthrough becomes usable when someone builds a physical interface for it. The mouse made computers accessible. The touchscreen made smartphones intuitive. The Codex Micro is OpenAI doing the same thing for AI coding.
+Two weeks ago, I wrote about [OpenAI's Codex Micro](/posts/openai-codex-hardware-what-it-means/) and the pattern every major technology follows: a breakthrough becomes usable when someone builds a physical interface for it. The mouse made computers accessible. The touchscreen made smartphones intuitive. The Codex Micro is OpenAI doing the same thing for AI coding.
 
 But there's a question underneath that pattern that keeps coming up: what happens when the physical interface doesn't need to be physical at all? What happens when your brain is the interface?
 
@@ -64,7 +64,7 @@ This isn't all medical-grade. Consumer BCIs are already in the market.
 
 **Meta's neural interface work** through its Reality Labs division focuses on wrist-based electromyography (EMG) — reading nerve signals from your arm muscles rather than your brain directly. It's a stepping stone: the signals are cleaner than EEG because they're closer to the source, and the form factor is a wristband, not a headset.
 
-The pattern I described in [the Codex Micro piece](/posts/openai-codex-micro-physical-ai-pattern/) is playing out again. The technology exists. The interface is getting simpler. The question is when it crosses from "cool demo" to "thing normal people use."
+The pattern I described in [the Codex Micro piece](/posts/openai-codex-hardware-what-it-means/) is playing out again. The technology exists. The interface is getting simpler. The question is when it crosses from "cool demo" to "thing normal people use."
 
 ## What's actually blocking adoption
 

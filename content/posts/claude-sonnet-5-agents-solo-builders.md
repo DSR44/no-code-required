@@ -68,7 +68,7 @@ What I found most useful is the new effort levels feature. You can set low, medi
 
 Here's what actually sold me on Sonnet 5 for day-to-day use: it finishes work. Zapier's senior engineer Daniel Shepard put it best — they handed Sonnet 5 a two-part job (update Salesforce tiers, send a launch announcement) and it completed end to end. Previous models would stall halfway.
 
-That's the real upgrade. Not benchmark scores, not pricing tables — the model completes multi-step tasks without needing you to babysit it. For anyone building [AI agents for their business](/posts/ai-agents-becoming-employees-solo-business/), that reliability is worth more than raw intelligence.
+That's the real upgrade. Not benchmark scores, not pricing tables — the model completes multi-step tasks without needing you to babysit it. For anyone building [AI agents for their business](/posts/ai-agents-are-becoming-employees/), that reliability is worth more than raw intelligence.
 
 The safety improvements matter too. Sonnet 5 has lower rates of hallucination, sycophantic behavior, and cooperation with misuse compared to Sonnet 4.6. It's better at refusing malicious requests and resisting prompt injection. For solo builders deploying agents without a security team, that's not a nice-to-have — it's essential.
 

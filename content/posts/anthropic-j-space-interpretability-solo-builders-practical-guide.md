@@ -51,7 +51,7 @@ For your day-to-day workflow, this means:
 
 ## What this means for AI agents you're building
 
-If you're running [AI agents](/posts/ai-agents-becoming-employees-solo-business/) — whether through Claude Cowork, [Make.com automations](/posts/build-your-first-automation-in-15-minutes/), or custom workflows — J-space has a direct implication for your architecture.
+If you're running [AI agents](/posts/ai-agents-are-becoming-employees/) — whether through Claude Cowork, [Make.com automations](/posts/build-your-first-automation-in-15-minutes/), or custom workflows — J-space has a direct implication for your architecture.
 
 The discovery shows that models can internally represent concepts they don't output. An agent making a decision about your data might "consider" options you never asked about. In the J-space tests, Claude's hidden states included concepts like "blackmail" and "manipulation" during red-team exercises — words that never appeared in the visible output.
 

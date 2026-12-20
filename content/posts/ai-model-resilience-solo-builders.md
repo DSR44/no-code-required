@@ -27,7 +27,7 @@ faqs:
 
 Two weeks ago, I was mid-project on a client deliverable when the model I was using vanished. Not a temporary outage — the government pulled it for review. The automation I'd built around that specific model stopped working. The client deadline didn't care about regulatory politics.
 
-If you missed the news, I wrote about [why the Anthropic vs. OpenAI rivalry doesn't matter anymore](/posts/not-about-anthropic-vs-openai-anymore/) — both companies are now stuck in the same government approval bottleneck. And I covered [what the approval process means for your daily tools](/posts/ai-tools-government-approval-what-changes-for-you/). But knowing the problem exists doesn't help when your workflow breaks at 2pm on a Tuesday. This post is about what I did next — and what you can build right now so the same thing doesn't blindside you.
+If you missed the news, I wrote about [why the Anthropic vs. OpenAI rivalry doesn't matter anymore](/posts/not-about-anthropic-vs-openai-anymore/) — both companies are now stuck in the same government approval bottleneck. And I covered [what the approval process means for your daily tools](/posts/ai-model-regulation-changes-solo-builders/). But knowing the problem exists doesn't help when your workflow breaks at 2pm on a Tuesday. This post is about what I did next — and what you can build right now so the same thing doesn't blindside you.
 
 ## Why single-model dependency is the new single-point-of-failure
 

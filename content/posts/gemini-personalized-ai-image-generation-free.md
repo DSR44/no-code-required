@@ -2,7 +2,7 @@
 title: "Gemini's Free AI Image Generation: What It Means for You"
 hiddenInHomeList: true
 date: 2026-07-28
-draft: false
+draft: true
 description: "Google just made Gemini's personalized AI image generation free for all US users. I tested it — here's how it works and whether it's worth your time."
 tags: ["AI tools", "image generation", "Google", "Gemini", "free tools", "no-code"]
 categories: ["tools"]
@@ -74,7 +74,7 @@ After testing across a bunch of prompts, here's my honest take.
 - Photorealistic images of specific people (the likeness is approximate at best)
 - Complex scenes with multiple subjects and fine details
 - Anything requiring precise spatial relationships
-- Competing with [the best dedicated image generators](/posts/best-ai-image-generators/) on raw quality
+- Competing with [the best dedicated image generators](/posts/ai-images-which-tool-actually-works/) on raw quality
 
 The personalization is the real differentiator, not the image quality. If you want the absolute best-looking AI image, you're still better off with [a dedicated tool](/posts/free-ai-image-generators-no-credit-card/). But if you want "good enough" images that feel tailored to you without spending 10 minutes crafting a prompt, Gemini's free tier is genuinely useful.
 

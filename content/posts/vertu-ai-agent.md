@@ -63,7 +63,7 @@ What Vertu actually sells isn't the AI. It's the packaging — the leather, the 
 
 If you're a solo builder, you can steal the technology and skip the branding. Set up Hermes Agent for your own workflows. Use it to [analyze documents](/posts/how-i-use-chatgpt-to-manage-my-inbox/), automate multi-step tasks, and manage your calendar. The difference between you and a Vertu customer is about $6,800 and a calfskin case.
 
-The broader trend is what matters. [AI agents are getting cheaper](/posts/ai-agents-becoming-employees-solo-business/), more capable, and more accessible every month. Vertu's pricing tells you that someone thinks this technology is worth luxury-tier money. The open-source ecosystem tells you it's actually worth whatever your time costs to set it up.
+The broader trend is what matters. [AI agents are getting cheaper](/posts/ai-agents-are-becoming-employees/), more capable, and more accessible every month. Vertu's pricing tells you that someone thinks this technology is worth luxury-tier money. The open-source ecosystem tells you it's actually worth whatever your time costs to set it up.
 
 ## What this means for your business
 
@@ -73,7 +73,7 @@ If you're running a solo operation or small team, the Vertu review validates thr
 
 **2. Multi-step automation works — with caveats.** The ability to chain actions (message + navigate + DND + reminder) in one prompt is powerful. But the reminder error shows you need guardrails. Build [error handling into your workflows](/posts/webhooks-how-tools-talk-to-each-other/) rather than trusting agents to get everything right.
 
-**3. The technology is available now.** You don't need to wait for a luxury phone maker to package this for you. Open-source agents, [no-code platforms](/posts/zapier-vs-make-2026-switched-what-happened/), and API integrations give you the same capabilities at a fraction of the cost.
+**3. The technology is available now.** You don't need to wait for a luxury phone maker to package this for you. Open-source agents, [no-code platforms](/posts/make-vs-zapier-which-one-is-actually-easier/), and API integrations give you the same capabilities at a fraction of the cost.
 
 The real question isn't whether AI agents are worth it. It's whether you're going to let someone else repackage free technology and sell it back to you at a 100x markup.
 

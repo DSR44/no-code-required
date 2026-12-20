@@ -71,7 +71,7 @@ Google says broader access is coming "over the coming weeks," which probably mea
 
 ## What should solo builders consider before subscribing?
 
-For anyone running a [one-person business](/posts/ai-agents-becoming-employees-solo-business/), the question isn't whether the technology is impressive. It's whether it changes what's realistic as a team of one.
+For anyone running a [one-person business](/posts/ai-agents-are-becoming-employees/), the question isn't whether the technology is impressive. It's whether it changes what's realistic as a team of one.
 
 **Research becomes parallel.** Instead of spending an afternoon comparing tools, pricing, or competitors, you hand Spark the criteria and return to a spreadsheet. The [AI agent space](/posts/ai-agents-explained-what-tool-calling-actually-means/) has promised this for a year; Google's version works because it has real web access and native integrations rather than hypothetical API connections.
 

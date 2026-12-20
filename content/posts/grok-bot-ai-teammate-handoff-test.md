@@ -74,7 +74,7 @@ Four things, none fatal, all worth knowing before you pay:
 
 Skip it if you're not already paying for SuperGrok or Cursor — the beta is gated to those subscriptions, and buying a plan just to test an agent is backwards. Skip it if your work is mostly creating rather than coordinating: writing, designing, and building are tasks you should keep, not hand to a teammate that learned your voice yesterday.
 
-Also skip if the account-access model is a hard no for you on principle. That's a legitimate line — [EU AI Act transparency rules are already reshaping what these agents must disclose](/posts/eu-ai-act-transparency-solo-builders/), and the tools that survive regulation will look different in a year. And if you want cheap repeatable automation without a teammate, the classic stack in [Zapier vs Make vs n8n](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) still costs less and hides nothing.
+Also skip if the account-access model is a hard no for you on principle. That's a legitimate line — [EU AI Act transparency rules are already reshaping what these agents must disclose](/posts/eu-ai-act-transparency-solo-builders/), and the tools that survive regulation will look different in a year. And if you want cheap repeatable automation without a teammate, the classic stack in [Zapier vs Make vs n8n](/posts/make-vs-zapier-which-one-is-actually-easier/) still costs less and hides nothing.
 
 ## Is Grok Bot worth testing?
 

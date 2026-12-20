@@ -70,7 +70,7 @@ The MIT Tech Review editor's skepticism isn't about dismissing AI tools. It's ab
 
 **Compare models on the same task.** Run the same prompt through Claude and [other tools you trust](/posts/chatgpt-alternatives-2026-actually-worth-switching/). When the outputs diverge, that's your signal to dig deeper. The divergence often reveals where one model's internal reasoning went sideways.
 
-**Keep humans in the loop on anything with real consequences.** The J-Space discovery makes this more urgent. Claude's hidden reasoning can be confidently wrong. For [AI agents handling business tasks](/posts/ai-agents-becoming-employees-solo-business/), design workflows where the AI proposes and the human approves — not the other way around.
+**Keep humans in the loop on anything with real consequences.** The J-Space discovery makes this more urgent. Claude's hidden reasoning can be confidently wrong. For [AI agents handling business tasks](/posts/ai-agents-are-becoming-employees/), design workflows where the AI proposes and the human approves — not the other way around.
 
 The solo builders who thrive won't be the ones who trust their AI the most. They'll be the ones who verify the best.
 

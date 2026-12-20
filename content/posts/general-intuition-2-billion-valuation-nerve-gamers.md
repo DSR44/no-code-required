@@ -2,7 +2,7 @@
 title: "General Intuition's $2.3B Valuation: AI Agents From Gaming Data"
 hiddenInHomeList: true
 date: 2026-07-07
-draft: false
+draft: true
 description: "General Intuition just raised $320M at a $2.3B valuation to train AI agents using video game data. Here's everything that changed since their seed round."
 tags: ["AI tools", "AI agents", "startups", "gaming", "no-code"]
 categories: ["tools"]

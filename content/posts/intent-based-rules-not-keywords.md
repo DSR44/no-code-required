@@ -1,7 +1,7 @@
 ---
 title: "Reddit's AI Moderator: Writing Intent-Based Rules, No Code Needed"
 date: 2026-10-19
-draft: false
+draft: true
 description: "Reddit's AI moderator replaces keyword rules with intent-based moderation. Learn how to write smarter rules—no code required. Evidence-based guide inside."
 tags: ["AI tools", "no-code", "automation", "community management"]
 categories: ["tools"]

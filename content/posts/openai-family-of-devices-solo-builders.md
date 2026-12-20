@@ -60,7 +60,7 @@ The strategic read: if OpenAI ships a competent ambient device, the winner isn't
 
 Nothing expensive. That's the take.
 
-**Don't preorder anything.** OpenAI hasn't named a device, a price, or a date — and the AI hardware graveyard already has two residents. [Spatial AI and every other "next platform"](https://www.nocoderequired.net/posts/spatial-ai-agents-what-to-build-now/) will still be there when something real ships; we've covered how to [pick what to build with new AI capabilities](/posts/spatial-ai-agents-what-to-build-now/) without betting your budget on vapor.
+**Don't preorder anything.** OpenAI hasn't named a device, a price, or a date — and the AI hardware graveyard already has two residents. [Spatial AI and every other "next platform"](https://www.nocoderequired.net/posts/general-intuition-ai-agents-video-game-data/) will still be there when something real ships; we've covered how to [pick what to build with new AI capabilities](/posts/general-intuition-ai-agents-video-game-data/) without betting your budget on vapor.
 
 **Do build the voice-ready plumbing.** Everything you automate now in text — summaries, follow-ups, task capture — is a workflow a future voice interface can trigger. [Your first automation](/posts/build-your-first-automation-in-15-minutes/) doesn't need to wait for hardware, and the skills transfer directly.
 

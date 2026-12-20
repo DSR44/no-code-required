@@ -27,7 +27,7 @@ faqs:
 
 Flow Engineering raised $50 million this week at a $750 million valuation for a specific kind of tedium: keeping a hardware design aligned with its own requirements. Its AI agents line up CAD drawings with product specs, simulation results, and test data automatically. Anduril, Rivian, Joby, and General Motors are customers. The pitch is "make hardware iteration as fast as software," and the underlying problem is one you already have, even if you've never touched a CAD file: the expensive part of any change isn't making it. It's making sure the change still matches what was asked for, everywhere it matters.
 
-That's spec drift, and it's the quiet reason a project you finished doesn't do what the brief promised. Hardware firms pay millions to close that loop. You can run the same alignment check in twenty minutes with [the AI tools you already have](/posts/whats-next-tools-2026/), and it's the highest-value review most non-coders never do. If you've read my piece on [why AI outputs converge into sameness](/posts/ai-groupthink-startup-solution-solo-builders-2026/), this is the flip side: not making your work more distinct, just making sure it's still yours.
+That's spec drift, and it's the quiet reason a project you finished doesn't do what the brief promised. Hardware firms pay millions to close that loop. You can run the same alignment check in twenty minutes with [the AI tools you already have](/posts/whats-next-tools-2026/), and it's the highest-value review most non-coders never do. If you've read my piece on [why AI outputs converge into sameness](/posts/ai-groupthink-problem-solo-builders/), this is the flip side: not making your work more distinct, just making sure it's still yours.
 
 ## What Flow is actually selling
 

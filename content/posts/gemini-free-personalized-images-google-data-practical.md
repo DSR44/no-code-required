@@ -3,7 +3,7 @@ title: "Gemini's Free AI Image Generation: When It's Useful"
 hiddenInHomeList: true
 slug: "gemini-free-personalized-images-google-data-practical"
 date: 2026-07-24
-draft: false
+draft: true
 description: "Google Gemini's free personalized image generation pulls from your Photos, Gmail, and YouTube. Here's when that's helpful and when to use something else."
 tags: ["Google Gemini", "AI images", "personalized AI", "free AI tools", "privacy"]
 categories: ["tools"]
@@ -51,7 +51,7 @@ There are specific scenarios where Gemini's data access creates genuinely better
 
 Gemini's personalization is less useful — and sometimes actively worse — in several situations.
 
-**Professional brand content.** If you're creating images for a business, a client, or a brand with specific visual guidelines, you don't want an AI guessing based on your personal Gmail. You need precise control over every element. [Midjourney](/posts/best-ai-image-generators/) or [ChatGPT's image feature](/posts/chatgpt-image-feature-what-it-means/) give you that control.
+**Professional brand content.** If you're creating images for a business, a client, or a brand with specific visual guidelines, you don't want an AI guessing based on your personal Gmail. You need precise control over every element. [Midjourney](/posts/ai-images-which-tool-actually-works/) or [ChatGPT's image feature](/posts/chatgpt-image-feature-what-it-means/) give you that control.
 
 **Abstract or conceptual art.** When the image has nothing to do with your personal life — a blog header about automation, a podcast cover about AI trends, an illustration for a tutorial — Gemini's personalization adds nothing. A standard prompt in any tool works just as well.
 

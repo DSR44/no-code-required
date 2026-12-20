@@ -45,7 +45,7 @@ I tested it with a video I'd made in English and translated it into Spanish, Jap
 
 ## Why this matters for solo creators and small businesses
 
-If you're running a [one-person business](/posts/ai-agents-becoming-employees-solo-business/) or building a brand with [limited tools](/posts/the-ai-stack-id-use-with-0-if-i-had-to-start-over-today/), the math is simple:
+If you're running a [one-person business](/posts/ai-agents-are-becoming-employees/) or building a brand with [limited tools](/posts/the-ai-stack-id-use-with-0-if-i-had-to-start-over-today/), the math is simple:
 
 **Without AI translation:** To reach audiences in Spanish, Japanese, and Portuguese, you'd need to either re-record your video three times (if you're multilingual) or hire voice actors and translators. That's hundreds of dollars and days of work per video.
 

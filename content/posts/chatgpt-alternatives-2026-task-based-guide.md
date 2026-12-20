@@ -72,7 +72,7 @@ The free tier is solid. Pro at $20/month adds deeper research capabilities and m
 
 If your work life runs on Gmail, Google Docs, Drive, and Calendar, [Gemini](https://gemini.google.com) is the path of least resistance. It's not just a chatbot — it reaches into your Google tools and does things. Summarize an email. Draft a reply. Pull data from a spreadsheet.
 
-I covered [Gemini's free personalized image generation](/posts/gemini-personalized-ai-image-generation-free/) and [how to edit videos by talking to Gemini](/posts/gemini-omni-edit-videos-by-talking/) — the integration goes beyond text. Google's real-time search connection also means Gemini's answers tend to be more current than ChatGPT's default mode.
+I covered [Gemini's free personalized image generation](/posts/gemini-personalized-ai-images-free-what-it-means/) and [how to edit videos by talking to Gemini](/posts/gemini-omni-edit-videos-by-talking/) — the integration goes beyond text. Google's real-time search connection also means Gemini's answers tend to be more current than ChatGPT's default mode.
 
 The free tier is generous. If you're already paying for Google Workspace, Gemini is included.
 

@@ -45,7 +45,7 @@ The key change: [it doesn't stop after a few minutes](/posts/ai-agents-explained
 
 The integrations are the real story for non-technical users. ChatGPT Work connects to Slack, Microsoft Teams, Google Drive, and SharePoint through plugins you authorize once. On desktop, it can read and modify local files and use a built-in browser for web research. There's also a Chrome extension that lets it perform web-based tasks without leaving your browser.
 
-If you've been following the [AI agent space](/posts/ai-agents-becoming-employees-solo-business/), this is OpenAI's answer to [Anthropic's Claude Cowork](/posts/anthropic-cowork-claude-agent/). Both tools let you delegate entire workflows instead of individual questions. But OpenAI's version plugs directly into workplace tools most people already have open all day — Slack, Teams, Google Drive — without requiring you to set up a separate environment.
+If you've been following the [AI agent space](/posts/ai-agents-are-becoming-employees/), this is OpenAI's answer to [Anthropic's Claude Cowork](/posts/anthropic-cowork-claude-agent/). Both tools let you delegate entire workflows instead of individual questions. But OpenAI's version plugs directly into workplace tools most people already have open all day — Slack, Teams, Google Drive — without requiring you to set up a separate environment.
 
 ## The cost reality check
 
@@ -85,4 +85,4 @@ The 10 million user milestone isn't just a number. It's a signal that agent-base
 
 OpenAI's product shake-up — Atlas sunset, Codex merger, ChatGPT Work launch — isn't about simplifying their product line. It's about redefining what "using AI" means. The chatbot era is over. The agent era is here. And you don't need to write code to use it.
 
-If you want to see how other AI agents compare, check out [our breakdown of AI agents for solo builders](/posts/ai-agents-becoming-employees-solo-business/) or [start here](/start-here/) to find the right tool for your workflow.
+If you want to see how other AI agents compare, check out [our breakdown of AI agents for solo builders](/posts/ai-agents-are-becoming-employees/) or [start here](/start-here/) to find the right tool for your workflow.

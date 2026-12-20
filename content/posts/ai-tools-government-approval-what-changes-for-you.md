@@ -3,7 +3,7 @@ title: "New AI Approval Process: What It Means for Your Daily Tools"
 hiddenInHomeList: true
 slug: "ai-tools-government-approval-what-changes-for-you"
 date: 2026-07-09
-draft: false
+draft: true
 description: "AI approval is now required before release — here's what the new government rules mean for the tools you use daily, backed by evidence and plain facts."
 tags: ["AI tools", "no-code", "AI regulation", "ChatGPT", "Claude"]
 categories: ["tools"]

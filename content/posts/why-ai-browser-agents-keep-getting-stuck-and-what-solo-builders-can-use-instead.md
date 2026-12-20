@@ -39,7 +39,7 @@ Anti-bot detection kills the session before it starts. Cloudflare, DataDome, Per
 
 Dynamic content scrambles the agent's mental model of the page. Modern single-page applications load content lazily, swap DOM elements on scroll, and inject modals without warning. The agent's picture of "what's on this page" goes stale between actions. It clicks a button, the page restructures, and the agent tries to interact with elements that moved or disappeared. Chrome's built-in AI browsing features struggle with this too — this isn't a problem unique to open-source tools.
 
-Session state collapses across multi-step flows. Logging in, heading to a settings page, changing a preference, saving — each step depends on the previous one holding. Cookies expire, auth tokens rotate, and the agent loses its place. One timeout in the middle and the whole chain restarts from zero. If you've used [Zapier or Make for web automation](/posts/zapier-vs-make-vs-n8n-which-automation-tool/), you know those platforms handle this with explicit session management. Browser agents try to figure it out on the fly.
+Session state collapses across multi-step flows. Logging in, heading to a settings page, changing a preference, saving — each step depends on the previous one holding. Cookies expire, auth tokens rotate, and the agent loses its place. One timeout in the middle and the whole chain restarts from zero. If you've used [Zapier or Make for web automation](/posts/make-vs-zapier-which-one-is-actually-easier/), you know those platforms handle this with explicit session management. Browser agents try to figure it out on the fly.
 
 ## Should I Use an API Instead of a Browser Agent?
 

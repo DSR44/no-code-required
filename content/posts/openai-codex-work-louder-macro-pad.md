@@ -2,7 +2,7 @@
 title: "OpenAI Codex Macro Pad: AI Hardware for Non-Coders | No Code Needed"
 hiddenInHomeList: true
 date: 2026-08-04
-draft: false
+draft: true
 description: "Discover the OpenAI Codex macro pad built with Work Louder: AI hardware that lets non-coders control Codex with one touch. Here's what it does and why it matters."
 tags: ["OpenAI", "Codex", "AI tools", "hardware", "no-code"]
 categories: ["tools"]

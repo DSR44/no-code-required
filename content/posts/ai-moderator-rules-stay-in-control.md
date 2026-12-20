@@ -25,7 +25,7 @@ faqs:
 
 Reddit just handed an AI moderator real enforcement power — the ability to judge whether your posts break the rules and act on that judgment without a human ever looking at them. Most moderators will switch it on, accept the defaults, and never look at the settings again. That is exactly how good members end up banned for jokes and actual trolls sail through.
 
-The technology behind it, [Reddit's Rules Hub](https://www.theverge.com/tech/975398/reddit-ai-rules-hub-moderator-old-reddit-developer-platform), is a genuine step forward: instead of Automod's exact keyword matching, an LLM evaluates whether a post or comment matches the *intent* of a rule. I covered how to write those intent statements in [how to write intent-based rules that replace keyword filters](/posts/intent-based-rules-not-keywords/) — that post is about writing the rules. This one is about the part nobody talks about: what happens *after* a rule matches. The enforcement side is where AI moderation goes wrong, and it's the part you can fully control.
+The technology behind it, [Reddit's Rules Hub](https://www.theverge.com/tech/975398/reddit-ai-rules-hub-moderator-old-reddit-developer-platform), is a genuine step forward: instead of Automod's exact keyword matching, an LLM evaluates whether a post or comment matches the *intent* of a rule. I covered how to write those intent statements in [how to write intent-based rules that replace keyword filters](/posts/ai-moderator-rules-stay-in-control/) — that post is about writing the rules. This one is about the part nobody talks about: what happens *after* a rule matches. The enforcement side is where AI moderation goes wrong, and it's the part you can fully control.
 
 ## What I actually did
 
@@ -71,7 +71,7 @@ Honest notes from my own setup:
 
 - **The review queue became a bottleneck.** Twice a day was not enough during a spam wave, and flagged messages sat for six hours. The fix was a second tier: known-bad patterns (repurposed scam signatures) get auto-removed even at medium confidence, because the cost of a false positive there is much lower than the cost of leaving a scam up.
 - **Confidence labels drifted by time of day.** I classified a batch in the morning and got different labels in the evening for identical messages. Re-running the batch confirmed it — the model's temperature settings were the culprit. Fixed it by pinning the classifier to deterministic settings and re-running the test set after any change.
-- **One rule was irreducibly ambiguous.** "No self-promotion" — the AI kept flagging members sharing their own articles in the designated self-promo thread. The rule needed location-based context, which I ultimately handled with a keyword check on the thread itself before the AI step ever ran. Not every rule should be an intent rule; [knowing when exact matching is the right tool](/posts/intent-based-rules-not-keywords/) matters as much as knowing when it isn't.
+- **One rule was irreducibly ambiguous.** "No self-promotion" — the AI kept flagging members sharing their own articles in the designated self-promo thread. The rule needed location-based context, which I ultimately handled with a keyword check on the thread itself before the AI step ever ran. Not every rule should be an intent rule; [knowing when exact matching is the right tool](/posts/ai-moderator-rules-stay-in-control/) matters as much as knowing when it isn't.
 - **I over-tuned once.** After the spam wave, I tightened everything, and the false-positive rate spiked. Reverted to the previous thresholds and accepted a slightly slower spam response. Chasing zero false negatives is how you build a system members hate.
 
 ## Who should skip this
@@ -79,7 +79,7 @@ Honest notes from my own setup:
 - **Communities under ~50 active members.** Read the messages yourself. A three-tier AI pipeline is overhead you don't need at that scale.
 - **Rules that are objectively verifiable.** "No links", "English only" — exact matching handles these perfectly. Intent tiers are for rules about *purpose*: spam, harassment, self-promotion, off-topic drift.
 - **Anyone unwilling to do the weekly loop.** An untuned AI moderator is worse than a keyword filter, because it fails with more confidence. If you won't review the logs, don't give the system enforcement power.
-- **People who haven't written their rules as intent statements yet.** Enforcement tiers sit on top of well-written rules. Start with [the rule-writing workflow](/posts/intent-based-rules-not-keywords/) first.
+- **People who haven't written their rules as intent statements yet.** Enforcement tiers sit on top of well-written rules. Start with [the rule-writing workflow](/posts/ai-moderator-rules-stay-in-control/) first.
 
 ## The bottom line
 

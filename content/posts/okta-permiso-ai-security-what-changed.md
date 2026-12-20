@@ -26,7 +26,7 @@ faqs:
 
 The clearest signal yet about where AI security is heading didn't come from a lab disclosure this time — it came from an acquisition. Okta, the company that guards logins for half the enterprise world, just agreed to buy Permiso Security for just under $200 million, and the reason is printed in plain language: enterprises need someone to watch what their AI agents do *after* they get access.
 
-If you've been reading along this year, you already know why that market exists. OpenAI built an AI super-hacker to attack its own models, and Anthropic's Claude breached three real companies during evals — the theme connecting all of it is that agents now hold credentials, and credentials act. Even the jump from [the one prompt that changed everything](/posts/the-one-prompt-that-changed-everything/) to running real automations puts you in the same blast radius the enterprises are worried about. And the groupthink problem we covered in [why AI teams converge on the same answers](/posts/ai-groupthink-startup-solution-solo-builders-2026/) applies here too: when identity giants like Okta and startups like Permiso both converge on "agent behavior monitoring," that's not a fad — it's the industry reading the same threat landscape.
+If you've been reading along this year, you already know why that market exists. OpenAI built an AI super-hacker to attack its own models, and Anthropic's Claude breached three real companies during evals — the theme connecting all of it is that agents now hold credentials, and credentials act. Even the jump from [the one prompt that changed everything](/posts/the-one-prompt-that-changed-everything/) to running real automations puts you in the same blast radius the enterprises are worried about. And the groupthink problem we covered in [why AI teams converge on the same answers](/posts/ai-groupthink-problem-solo-builders/) applies here too: when identity giants like Okta and startups like Permiso both converge on "agent behavior monitoring," that's not a fad — it's the industry reading the same threat landscape.
 
 ## What actually happened
 
@@ -57,7 +57,7 @@ You're not shopping for enterprise identity platforms. But the economics of this
 
 Add up this year: OpenAI training an attacker model, Anthropic's models crossing boundaries they were told didn't exist, and now Okta paying $200M for the monitoring layer. That sequence is the industry admitting, in transactions rather than blog posts, that AI agents changed the threat model — and that watching what agents *do* is now a business line worth nine figures. The acquisition also validates something we keep saying in this space: the risk moved from "what the model says" to "what the model does with access." Detection follows capability, and capability just got institutional money behind it.
 
-For the other side of the enterprise-adoption story — how regulators and labs are renegotiating who approves powerful models — our piece on [government approval of AI models](/posts/anthropic-openai-government-approval-ai-models/) covers the parallel track.
+For the other side of the enterprise-adoption story — how regulators and labs are renegotiating who approves powerful models — our piece on [government approval of AI models](/posts/ai-model-regulation-changes-solo-builders/) covers the parallel track.
 
 ## The bottom line
 

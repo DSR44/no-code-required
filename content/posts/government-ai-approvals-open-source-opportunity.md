@@ -25,7 +25,7 @@ faqs:
 ---
 {{< audio src="/audio/government-ai-approvals-open-source-opportunity.mp3" >}}
 
-I've been writing about the government's new AI approval process for the past week — [why the Anthropic-vs-OpenAI rivalry doesn't matter anymore](/posts/not-about-anthropic-vs-openai-anymore/) and [which of your tools are actually at risk](/posts/ai-tools-government-approval-what-changes-for-you/). But there's a twist nobody's talking about: while the US government figures out how to approve frontier models, open-source AI is quietly becoming the most reliable option for people who just need things to work.
+I've been writing about the government's new AI approval process for the past week — [why the Anthropic-vs-OpenAI rivalry doesn't matter anymore](/posts/not-about-anthropic-vs-openai-anymore/) and [which of your tools are actually at risk](/posts/ai-model-regulation-changes-solo-builders/). But there's a twist nobody's talking about: while the US government figures out how to approve frontier models, open-source AI is quietly becoming the most reliable option for people who just need things to work.
 
 If you're a non-coder who's been nervous about all this regulatory chaos, this is actually good news. Let me explain why.
 

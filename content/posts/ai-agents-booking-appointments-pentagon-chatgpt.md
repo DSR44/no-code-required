@@ -57,7 +57,7 @@ Because he received one. Ryan Roslansky, who leads Microsoft's Office organizati
 
 Of the three stories this week, this one matters most if you use AI tools professionally. The problem isn't that AI can't write; it's that people are using it to skip thinking through things themselves. A fully AI-generated document isn't a productivity boost. It's a signal that someone isn't doing their job.
 
-I've written about [the AI groupthink problem](/posts/ai-groupthink-problem-solo-builders/) and [how solo builders can avoid it](/posts/ai-groupthink-startup-solution-solo-builders-2026/). The tool is powerful; the failure mode is laziness. If your AI output looks like everyone else's, you've turned your business into a commodity.
+I've written about [the AI groupthink problem](/posts/ai-groupthink-problem-solo-builders/) and [how solo builders can avoid it](/posts/ai-groupthink-problem-solo-builders/). The tool is powerful; the failure mode is laziness. If your AI output looks like everyone else's, you've turned your business into a commodity.
 
 The practical takeaway: use AI for research, first drafts, data analysis, and automation. Don't use it to replace thinking. The exec who builds AI tools for a living is telling you what your gut already knows — if a document reads like AI wrote it, AI shouldn't have written it.
 

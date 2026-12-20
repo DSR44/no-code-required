@@ -2,7 +2,7 @@
 title: "What Solo Builders Should Build With Spatial AI Now"
 hiddenInHomeList: true
 date: 2026-07-07
-draft: false
+draft: true
 description: "General Intuition raised $2.3B to train AI agents on video game data. What spatial AI means for solo builders and the tools you should start building today."
 tags: ["AI tools", "AI agents", "spatial AI", "solo builders", "automation"]
 categories: ["tools"]

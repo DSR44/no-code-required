@@ -1,7 +1,7 @@
 ---
 title: "General Intuition: $2.3B to $6B in 8 Weeks — Worth It"
 date: 2026-11-08
-draft: false
+draft: true
 description: "General Intuition's valuation jumped from $2.3B to $6B in just 8 weeks. We examine the evidence to see if the hype holds up — no code required."
 tags: ["AI tools", "AI agents", "robotics", "no-code"]
 categories: ["tools"]
@@ -25,7 +25,7 @@ faqs:
 
 Eight weeks. That's how long it took General Intuition to go from a $2.3 billion valuation to talks at $6 billion pre-money — a repricing speed I've literally never seen for a company that hasn't shipped a consumer product. Valor Equity Partners, Point72 Ventures, and Seven Seven Six are lining up, and the round is reportedly oversubscribed. I dug into what changed, because funding velocity like this is a signal worth learning to read.
 
-I covered their earlier round in [what General Intuition's $2.3B valuation was actually built on](/posts/general-intuition-2-billion-valuation-nerve-gamers/) — the Medal gameplay dataset, the action labels, the robot demo. I'm not repeating any of that here. This post is about the *repricing itself*: what it tells you about where money is moving, and what someone running a one-person operation should actually do with that information.
+I covered their earlier round in [what General Intuition's $2.3B valuation was actually built on](/posts/general-intuition-ai-agents-video-game-data/) — the Medal gameplay dataset, the action labels, the robot demo. I'm not repeating any of that here. This post is about the *repricing itself*: what it tells you about where money is moving, and what someone running a one-person operation should actually do with that information.
 
 ## What I actually did
 

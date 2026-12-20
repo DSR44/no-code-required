@@ -1,7 +1,7 @@
 ---
 title: "Lock In AI Pricing Before"
 date: 2026-10-29
-draft: false
+draft: true
 description: "Anthropic is hiring chip designers and every AI lab wants its own silicon. I ran a 20-minute pricing check to decide what to lock in before costs shift."
 tags: ["Anthropic", "AI chips", "AI pricing", "subscriptions", "solo business"]
 categories: ["tools"]

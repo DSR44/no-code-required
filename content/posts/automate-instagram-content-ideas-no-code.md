@@ -47,7 +47,7 @@ First, you need **The Brain**—ChatGPT or Claude. This is where the raw ideas c
 
 Second, you need **The Library**—Notion or Google Sheets. This acts as a single database where every idea lands, complete with fields for format, hook, and status. If your ideas scatter across notes apps and group chats, they die. You need a central place.
 
-Third, you need **The Trigger**—Zapier, Make, or n8n. This connector moves ideas from the AI to your library without you having to copy and paste anything. If you're choosing between them, the honest comparison in [Zapier vs Make in 2026](/posts/zapier-vs-make-2026-which-one) comes down to which interface clicks better for you; both do the job fine.
+Third, you need **The Trigger**—Zapier, Make, or n8n. This connector moves ideas from the AI to your library without you having to copy and paste anything. If you're choosing between them, the honest comparison in [Zapier vs Make in 2026](/posts/make-vs-zapier-which-one-is-actually-easier/) comes down to which interface clicks better for you; both do the job fine.
 
 That's the whole stack. When I set my version up, the total cost was zero dollars.
 

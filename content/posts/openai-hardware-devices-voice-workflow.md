@@ -28,7 +28,7 @@ faqs:
 
 OpenAI's president just confirmed the thing we've all been guessing at: real hardware, a whole family of it, designed for talking to AI instead of typing at it.
 
-Greg Brockman sat down with Joanna Stern and said OpenAI is "building a family of devices" for its chatbots. No release date, no specs, no confirmation of the smart speaker rumors — just "you can expect them soon." I wrote about [OpenAI's earlier hardware moves](/posts/openai-hardware-ambitions-codex-micro/) when the Codex Micro macro pad was announced, and that post holds up. But this interview is a bigger deal, because Brockman said something specific about *how* we'll use these devices.
+Greg Brockman sat down with Joanna Stern and said OpenAI is "building a family of devices" for its chatbots. No release date, no specs, no confirmation of the smart speaker rumors — just "you can expect them soon." I wrote about [OpenAI's earlier hardware moves](/posts/openai-codex-hardware-what-it-means/) when the Codex Micro macro pad was announced, and that post holds up. But this interview is a bigger deal, because Brockman said something specific about *how* we'll use these devices.
 
 His prediction: we'll talk to our computers rather than type for "the vast majority of what we do."
 

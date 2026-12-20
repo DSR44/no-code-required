@@ -30,7 +30,7 @@ faqs:
 
 I used to track AI news like a competitive sport — Anthropic drops a model, OpenAI responds, Google jumps in. But something shifted in the last few weeks that made me realize the game itself has changed. It's no longer about which company ships the best model. It's about which models the government will let you use at all.
 
-If you've been following [the AI regulation story](/posts/anthropic-openai-government-approval-ai-models/), you know the U.S. government pulled Anthropic's Fable and Mythos models a few weeks ago. Now OpenAI's GPT 5.6 is headed for the same treatment: limited preview only, with the government approving releases "customer by customer" until a general release gets the green light. Two companies that spend most of their time competing with each other are now dealing with the exact same problem.
+If you've been following [the AI regulation story](/posts/ai-model-regulation-changes-solo-builders/), you know the U.S. government pulled Anthropic's Fable and Mythos models a few weeks ago. Now OpenAI's GPT 5.6 is headed for the same treatment: limited preview only, with the government approving releases "customer by customer" until a general release gets the green light. Two companies that spend most of their time competing with each other are now dealing with the exact same problem.
 
 Here's the citable version: Anthropic's Mythos has been stuck in government preview for months with no path to general release, and OpenAI's GPT 5.6 is now facing the same approval process, with Sam Altman reportedly projecting a preview of only "a couple of weeks." Given Mythos's timeline, nobody's holding their breath.
 
@@ -64,7 +64,7 @@ Three things, and none of them require changing tools today.
 
 **Watch timelines, not headlines.** The real signal isn't which model gets announced — it's how fast approved models reach general availability. If GPT 5.6's "couple of weeks" stretches into months the way Mythos did, that tells you regulation is a real bottleneck rather than a speed bump.
 
-**Build on stable ground.** The tools you use today — [Zapier](/posts/zapier-vs-make-2026-which-one/), Make, ChatGPT, Claude — aren't going anywhere. But the next generation of tools depends on next-generation models getting to market, so factor regulatory uncertainty into any adoption timeline for this year.
+**Build on stable ground.** The tools you use today — [Zapier](/posts/make-vs-zapier-which-one-is-actually-easier/), Make, ChatGPT, Claude — aren't going anywhere. But the next generation of tools depends on next-generation models getting to market, so factor regulatory uncertainty into any adoption timeline for this year.
 
 ## Will the next big model release actually arrive on schedule?
 

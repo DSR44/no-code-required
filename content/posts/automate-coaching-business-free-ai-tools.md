@@ -35,7 +35,7 @@ I automated 80% of my coaching business using four free tools and zero lines of 
 
 You need four, and none of them cost money. Google Sheets acts as my database for client info, session notes, and payment tracking. ChatGPT's free tier handles copywriting — emails, social captions, FAQ responses. Zapier's free plan gives you 100 tasks per month, which is enough to prove the concept. And n8n, which I self-host for free, does the heavy lifting with unlimited tasks once it's running.
 
-I tested a bunch of [AI writing tools](/posts/i-tested-10-ai-writing-tools/) and [compared automation platforms](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) before landing on this stack. The key constraint was "actually free" — not a 14-day trial that locks you into a $49/month plan right when you're getting momentum. If you're not sure [what AI even is](/posts/what-is-ai-actually/) or [how AI calls other tools](/posts/how-ai-calls-other-tools/), those posts explain the foundations without assuming you know anything.
+I tested a bunch of [AI writing tools](/posts/i-tested-10-ai-writing-tools/) and [compared automation platforms](/posts/make-vs-zapier-which-one-is-actually-easier/) before landing on this stack. The key constraint was "actually free" — not a 14-day trial that locks you into a $49/month plan right when you're getting momentum. If you're not sure [what AI even is](/posts/what-is-ai-actually/) or [how AI calls other tools](/posts/how-ai-calls-other-tools/), those posts explain the foundations without assuming you know anything.
 
 ## How do you automate client onboarding without code?
 
@@ -88,7 +88,7 @@ About 11 hours per week in my case. That's time I now spend coaching clients or,
 No. I didn't write a single line of code for any of these workflows. Google Sheets, Zapier's drag-and-drop interface, n8n's visual editor, and ChatGPT prompts handled everything.
 
 **What's the best free automation tool for coaches on a budget?**
-Zapier's free tier (100 tasks/month) works for proving the concept. Self-hosted n8n gives you unlimited tasks for free if you're comfortable with a Saturday afternoon setup. I compared both in my [Zapier vs. Make vs. n8n breakdown](/posts/zapier-vs-make-vs-n8n-which-automation-tool/).
+Zapier's free tier (100 tasks/month) works for proving the concept. Self-hosted n8n gives you unlimited tasks for free if you're comfortable with a Saturday afternoon setup. I compared both in my [Zapier vs. Make vs. n8n breakdown](/posts/make-vs-zapier-which-one-is-actually-easier/).
 
 **Can AI write client emails that don't sound generic?**
 Yes, if you give it specific context — the client's name, their goals, their recent training history. ChatGPT generates personalized welcome emails and follow-ups in seconds that read better than most copy-paste templates.

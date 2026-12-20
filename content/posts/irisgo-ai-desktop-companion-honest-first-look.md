@@ -86,7 +86,7 @@ Three things stood out as I dug in:
 
 **1. Demos are controlled environments.** Every IrisGo demo I've seen involves clean, predictable workflows. Real desktops are messy — pop-ups, updates, weird browser states, half-loaded pages. How well does it handle chaos?
 
-**2. The skills library is only as good as its community.** IrisGo's "skills catalog" relies on community-built workflows, similar to how [Zapier](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) has its template library. If the community is small, the catalog is thin, and you're back to building everything yourself.
+**2. The skills library is only as good as its community.** IrisGo's "skills catalog" relies on community-built workflows, similar to how [Zapier](/posts/make-vs-zapier-which-one-is-actually-easier/) has its template library. If the community is small, the catalog is thin, and you're back to building everything yourself.
 
 **3. On-device processing has limits.** The hybrid cloud model means your data does leave your machine sometimes. For a tool that promises privacy-first, that's a caveat that deserves more transparency about exactly what triggers cloud processing.
 

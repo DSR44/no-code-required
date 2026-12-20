@@ -3,7 +3,7 @@ title: "Zapier vs Make: What Matters for Automation in 2026"
 hiddenInHomeList: true
 slug: "forget-zapier-vs-make-what-actually-matters-2026"
 date: 2026-07-10
-draft: false
+draft: true
 description: "I tested Zapier vs Make across real workflows in 2026. See which automation platform wins on pricing, power, and ease of use — the evidence may surprise you."
 tags: ["automation", "Zapier", "Make", "AI tools", "no-code", "MCP"]
 categories: ["tools"]

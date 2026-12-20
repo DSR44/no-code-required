@@ -55,7 +55,7 @@ Why care if you're running Claude for [customer messages](/posts/ai-handle-custo
 
 Both findings point the same direction: AI models build internal structures they don't expose to users, and those structures are getting more capable. Three consequences for your tools.
 
-First, hidden reasoning about your business. Claude already processes your prompt through internal representations before generating output. As models improve, your [AI agent](/posts/ai-agents-becoming-employees-solo-business/) will develop its own understanding of your business patterns, customer behavior, and operational rhythms — in J-Space, where you can't see it.
+First, hidden reasoning about your business. Claude already processes your prompt through internal representations before generating output. As models improve, your [AI agent](/posts/ai-agents-are-becoming-employees/) will develop its own understanding of your business patterns, customer behavior, and operational rhythms — in J-Space, where you can't see it.
 
 Second, digital and physical start to merge. World models teach AI to reason about environments, so future tools will handle physical products, shipping logistics, in-person service delivery, or spatial design. The assistant that currently drafts your client proposals will eventually understand your office layout, your inventory, your delivery routes.
 

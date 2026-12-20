@@ -139,7 +139,7 @@ Probably not. Most people who use AI seriously end up running two or three tools
 
 My setup: Composer 2.5 for building, Perplexity for research, Claude for writing that needs a specific voice. [Each tool does one thing well](/posts/the-tools-i-actually-use-every-day/) — that's better than one tool doing everything mediocre.
 
-If you're connecting these AI tools to automations — so they can actually do things instead of just answering questions — that's where the real power is. The [Zapier vs Make vs n8n](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) breakdown is worth reading before you pick one.
+If you're connecting these AI tools to automations — so they can actually do things instead of just answering questions — that's where the real power is. The [Zapier vs Make vs n8n](/posts/make-vs-zapier-which-one-is-actually-easier/) breakdown is worth reading before you pick one.
 
 ## What habits should you break?
 

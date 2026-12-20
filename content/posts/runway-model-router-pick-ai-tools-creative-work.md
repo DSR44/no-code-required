@@ -83,7 +83,7 @@ You don't need to wait for Runway's router to go mainstream. Here's how to apply
 
 1. **Stop defaulting to one tool for everything.** If you're using [Midjourney](https://midjourney.com/) for all image tasks, you're probably leaving quality on the table for certain use cases. Test alternatives.
 2. **Track what works for what.** Keep a simple note: "product shots → Tool X works best, illustrations → Tool Y." You're building your own mental router.
-3. **Watch for routing features in tools you already use.** [Zapier](/posts/zapier-vs-make-vs-n8n-which-automation-tool/), [Make](/posts/build-your-first-automation-in-15-minutes/), and other platforms are starting to integrate model selection. When they offer it, turn it on.
+3. **Watch for routing features in tools you already use.** [Zapier](/posts/make-vs-zapier-which-one-is-actually-easier/), [Make](/posts/build-your-first-automation-in-15-minutes/), and other platforms are starting to integrate model selection. When they offer it, turn it on.
 
 The era of picking one AI tool and hoping for the best is ending. Routing is how creative AI actually becomes usable for the rest of us.
 

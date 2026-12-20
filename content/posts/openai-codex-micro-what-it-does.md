@@ -2,7 +2,7 @@
 title: "OpenAI Codex Micro: What It Does & If You Need One"
 hiddenInHomeList: true
 date: 2026-08-04
-draft: false
+draft: true
 description: "OpenAI's Codex Micro macro pad launches July 15. Here's what it does, what it costs, and whether it makes sense for non-coders."
 summary: "OpenAI is shipping a physical macro pad for Codex — here's the practical breakdown of what it does and who it's actually for."
 tags: ["OpenAI", "Codex", "hardware", "AI coding", "no-code"]
@@ -26,7 +26,7 @@ faqs:
 ---
 {{< audio src="/audio/openai-codex-micro-what-it-does.mp3" >}}
 
-OpenAI just teased its first physical hardware product, and it's not the mysterious Jony Ive collaboration everyone's been waiting for. It's a macro pad — a small device with buttons that trigger Codex functions. If you've been [following the Codex hardware news](/posts/openai-codex-hardware-what-it-means/) or seen the [Work Louder macro pad coverage](/posts/openai-codex-work-louder-macro-pad/), you already know the headline. But nobody's really explained what this thing *does* in practice, or whether it makes any sense for someone who isn't a full-time developer. So let me break that down.
+OpenAI just teased its first physical hardware product, and it's not the mysterious Jony Ive collaboration everyone's been waiting for. It's a macro pad — a small device with buttons that trigger Codex functions. If you've been [following the Codex hardware news](/posts/openai-codex-hardware-what-it-means/) or seen the [Work Louder macro pad coverage](/posts/openai-codex-hardware-what-it-means/), you already know the headline. But nobody's really explained what this thing *does* in practice, or whether it makes any sense for someone who isn't a full-time developer. So let me break that down.
 
 ## What is the Codex Micro, exactly?
 

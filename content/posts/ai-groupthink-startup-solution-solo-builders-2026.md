@@ -3,7 +3,7 @@ title: "AI's Groupthink Problem: A Startup Fix for Solo Builders"
 hiddenInHomeList: true
 slug: "ai-groupthink-startup-solution-solo-builders-2026"
 date: 2026-07-18
-draft: false
+draft: true
 description: "AI's groupthink problem is real: models converge on the same answers. See how one startup is fixing it for solo builders—evidence-based, no code required."
 summary: "AI models increasingly agree with each other. A new startup is building diversity back into the system — and solo builders should pay attention."
 categories: ["ai-news"]

@@ -64,7 +64,7 @@ If you're [running a solo operation](/posts/how-i-use-ai-to-run-two-blogs-withou
 
 Here's a practical example. I tested [Meta AI's new assistant features](/posts/meta-ai-chatbot-assistant-solo-builders/) alongside the [latest Muse Spark update](/posts/meta-muse-spark-1-1-coding-ai-solo-builders/)(/posts/meta-ai-chatbot-assistant-solo-builders/) — calendar integration, recurring tasks, steerable research. Those features aren't model innovations. They're harness innovations. Meta built a harness that gives their model access to your calendar, your Messenger, and Facebook Marketplace. The model didn't get smarter. The harness got better.
 
-The same principle applies to [AI coding agents](/posts/goose-free-alternative-claude-code/) and the broader [AI agent wave](/posts/ai-agents-becoming-employees-solo-business/) reshaping how solo builders work. Goose, the free Claude Code alternative, uses the same underlying models. The reason it's competitive isn't because it found a better model — it built a comparable harness and gave it away for free.
+The same principle applies to [AI coding agents](/posts/goose-free-alternative-claude-code/) and the broader [AI agent wave](/posts/ai-agents-are-becoming-employees/) reshaping how solo builders work. Goose, the free Claude Code alternative, uses the same underlying models. The reason it's competitive isn't because it found a better model — it built a comparable harness and gave it away for free.
 
 ## How to evaluate a harness (without reading code)
 

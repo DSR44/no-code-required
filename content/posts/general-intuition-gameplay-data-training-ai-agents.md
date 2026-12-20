@@ -2,7 +2,7 @@
 title: "General Intuition's $2.3B Bet on Game Data for AI"
 hiddenInHomeList: true
 date: 2026-07-07
-draft: false
+draft: true
 description: "Why General Intuition paid $2.3B for video game data to train AI — the evidence, the strategy, and what it means for the future of AI agents."
 tags: ["AI agents", "video games", "AI training", "no-code"]
 categories: ["tools"]
@@ -94,5 +94,5 @@ If those land, gameplay data becomes the default training substrate for embodied
 ## Related reading
 
 - [startup training AI on game data](https://www.nocoderequired.net/posts/general-intuition-ai-agents-video-game-data/)
-- [the $2.3B valuation explained](https://www.nocoderequired.net/posts/general-intuition-2-billion-valuation-nerve-gamers/)
+- [the $2.3B valuation explained](https://www.nocoderequired.net/posts/general-intuition-ai-agents-video-game-data/)
 - [AI agents running in loops](https://www.nocoderequired.net/posts/the-ai-world-is-getting-loopy/)

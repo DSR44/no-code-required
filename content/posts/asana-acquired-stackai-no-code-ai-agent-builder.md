@@ -38,7 +38,7 @@ If you've ever wished your project management tool could just *do things* instea
 
 Here's the thing that gets lost in most coverage of deals like this: the average person doesn't care about "cross-system orchestration layers." They care about whether their tools can stop making them copy-paste information between five different apps.
 
-Before this acquisition, Asana's AI features — [AI Studio](https://asana.com/ai) and AI Teammates — worked inside Asana's own walls. You could automate task assignments, generate project plans, and get AI help with work management. But the moment you needed that AI to reach into your CRM, update a spreadsheet, or trigger something in your IT ticketing system, you were back to building integrations yourself or using a separate automation tool like [Make](/posts/make-vs-zapier-which-one-is-actually-easier/) or [Zapier](/posts/zapier-vs-make-vs-n8n-which-automation-tool/).
+Before this acquisition, Asana's AI features — [AI Studio](https://asana.com/ai) and AI Teammates — worked inside Asana's own walls. You could automate task assignments, generate project plans, and get AI help with work management. But the moment you needed that AI to reach into your CRM, update a spreadsheet, or trigger something in your IT ticketing system, you were back to building integrations yourself or using a separate automation tool like [Make](/posts/make-vs-zapier-which-one-is-actually-easier/) or [Zapier](/posts/make-vs-zapier-which-one-is-actually-easier/).
 
 StackAI changes that equation. It gives Asana's AI agents arms and legs — the ability to actually reach out and do things across the tools you already use.
 
@@ -72,7 +72,7 @@ If you've ever wished your project management tool could just *do things* instea
 
 Here's the thing that gets lost in most coverage of deals like this: the average person doesn't care about "cross-system orchestration layers." They care about whether their tools can stop making them copy-paste information between five different apps.
 
-Before this acquisition, Asana's AI features — [AI Studio](https://asana.com/ai) and AI Teammates — worked inside Asana's own walls. You could automate task assignments, generate project plans, and get AI help with work management. But the moment you needed that AI to reach into your CRM, update a spreadsheet, or trigger something in your IT ticketing system, you were back to building integrations yourself or using a separate automation tool like [Make](/posts/make-vs-zapier-which-one-is-actually-easier/) or [Zapier](/posts/zapier-vs-make-vs-n8n-which-automation-tool/).
+Before this acquisition, Asana's AI features — [AI Studio](https://asana.com/ai) and AI Teammates — worked inside Asana's own walls. You could automate task assignments, generate project plans, and get AI help with work management. But the moment you needed that AI to reach into your CRM, update a spreadsheet, or trigger something in your IT ticketing system, you were back to building integrations yourself or using a separate automation tool like [Make](/posts/make-vs-zapier-which-one-is-actually-easier/) or [Zapier](/posts/make-vs-zapier-which-one-is-actually-easier/).
 
 StackAI changes that equation. It gives Asana's AI agents arms and legs — the ability to actually reach out and do things across the tools you already use.
 

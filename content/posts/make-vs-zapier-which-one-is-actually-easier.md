@@ -42,7 +42,7 @@ Here's what happened when I treated both tools like a total beginner would.
 
 If you've literally never automated anything in your life and the phrase "webhook" makes your eye twitch — start with [Zapier](https://zapier.com). It's slower, more expensive at scale, and less powerful. But it works on day one, and for a small business owner juggling twelve things, that matters more than features.
 
-If you're the kind of person who enjoys tinkering — you've built a [Notion dashboard](/posts/the-tools-i-actually-use-every-day/) or played with [Canva templates](/posts/best-ai-image-generators/) just to see what they do — [Make](https://www.make.com) will feel like unlocking a cheat code. The learning curve is real but short, and you'll save money once you're past it.
+If you're the kind of person who enjoys tinkering — you've built a [Notion dashboard](/posts/the-tools-i-actually-use-every-day/) or played with [Canva templates](/posts/ai-images-which-tool-actually-works/) just to see what they do — [Make](https://www.make.com) will feel like unlocking a cheat code. The learning curve is real but short, and you'll save money once you're past it.
 
 ## What actually matters when you've never automated before
 
@@ -131,7 +131,7 @@ Here's my actual recommendation, not a hedge:
 
 **The move I'd actually make:** Start with [Zapier's free plan](https://zapier.com). Build two or three simple automations. Get comfortable with the concept. Then migrate to Make when you outgrow it. It's not a forever choice — it's a starting point.
 
-If you want to see how I fit automation into a real small business workflow, check out [how I built my first automation in 15 minutes](/posts/build-your-first-automation-in-15-minutes/). It walks through the exact steps. For a three-way comparison including n8n, see [Zapier vs Make vs n8n](/posts/zapier-vs-make-vs-n8n-which-automation-tool/).
+If you want to see how I fit automation into a real small business workflow, check out [how I built my first automation in 15 minutes](/posts/build-your-first-automation-in-15-minutes/). It walks through the exact steps. For a three-way comparison including n8n, see [Zapier vs Make vs n8n](/posts/make-vs-zapier-which-one-is-actually-easier/).
 
 ## The bottom line
 

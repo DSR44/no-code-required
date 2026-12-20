@@ -101,7 +101,7 @@ If you've never used Cursor before, here's the 2-minute setup:
 3. **Start a chat** with Cmd+K (Mac) or Ctrl+K (Windows)
 4. **Describe what you want to build** in plain English
 
-That's it. No configuration, no API keys to manage, no setup scripts. Composer 2.5 is the default model, and the free tier includes enough usage to test it properly. It pairs well with [Zapier, Make, or n8n](/posts/zapier-vs-make-vs-n8n-which-automation-tool/) depending on how complex your automations need to be.
+That's it. No configuration, no API keys to manage, no setup scripts. Composer 2.5 is the default model, and the free tier includes enough usage to test it properly. It pairs well with [Zapier, Make, or n8n](/posts/make-vs-zapier-which-one-is-actually-easier/) depending on how complex your automations need to be.
 
 If you're already using [the tools I actually use every day](/posts/the-tools-i-actually-use-every-day/), Cursor slots right into the workflow. It works with GitHub, integrates with your existing projects, and handles file management like a proper IDE — not a chatbot with a file upload button.
 
@@ -109,7 +109,7 @@ If you're already using [the tools I actually use every day](/posts/the-tools-i-
 
 Cursor's Composer 2.5 is a signal that the cost of AI-assisted building is collapsing faster than anyone predicted. The model that matches frontier performance at 5% of the cost is built on open-source foundations, which means this trend isn't slowing down.
 
-If you've been holding off on building with AI because of cost, the barrier just fell. Whether you're [building your first chatbot](/posts/build-your-own-ai-chatbot-in-30-minutes/), [setting up automations](/posts/zapier-vs-make-vs-n8n-which-automation-tool/), or [learning to code for the first time](/posts/github-is-not-scary-5-minute-intro/) — there's never been a cheaper time to start.
+If you've been holding off on building with AI because of cost, the barrier just fell. Whether you're [building your first chatbot](/posts/build-your-own-ai-chatbot-in-30-minutes/), [setting up automations](/posts/make-vs-zapier-which-one-is-actually-easier/), or [learning to code for the first time](/posts/github-is-not-scary-5-minute-intro/) — there's never been a cheaper time to start.
 
 I made [the mistakes](/posts/the-mistakes-i-made-so-you-dont-have-to/) so you don't have to. Switching to Composer 2.5 wasn't one of them.
 

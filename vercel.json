@@ -65,6 +65,156 @@
       ],
       "destination": "https://www.nocoderequired.net/:path*",
       "permanent": true
+    },
+    {
+      "source": "/posts/zapier-vs-make-2026-switched-what-happened/",
+      "destination": "/posts/make-vs-zapier-which-one-is-actually-easier/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/n8n-vs-zapier-2026-honest-comparison/",
+      "destination": "/posts/make-vs-zapier-which-one-is-actually-easier/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/forget-zapier-vs-make-what-actually-matters-2026/",
+      "destination": "/posts/make-vs-zapier-which-one-is-actually-easier/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/zapier-vs-make-vs-n8n-which-automation-tool/",
+      "destination": "/posts/make-vs-zapier-which-one-is-actually-easier/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/zapier-vs-make-2026-which-one/",
+      "destination": "/posts/make-vs-zapier-which-one-is-actually-easier/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/general-intuition-2-billion-valuation-nerve-gamers/",
+      "destination": "/posts/general-intuition-ai-agents-video-game-data/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/spatial-ai-agents-what-to-build-now/",
+      "destination": "/posts/general-intuition-ai-agents-video-game-data/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/general-intuition-gameplay-data-training-ai-agents/",
+      "destination": "/posts/general-intuition-ai-agents-video-game-data/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/general-intuition-6b-valuation-robotics/",
+      "destination": "/posts/general-intuition-ai-agents-video-game-data/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openai-codex-micro-what-it-does/",
+      "destination": "/posts/openai-codex-hardware-what-it-means/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openai-hardware-ambitions-codex-micro/",
+      "destination": "/posts/openai-codex-hardware-what-it-means/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openai-codex-micro-physical-ai-pattern/",
+      "destination": "/posts/openai-codex-hardware-what-it-means/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openai-codex-work-louder-macro-pad/",
+      "destination": "/posts/openai-codex-hardware-what-it-means/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/anthropic-openai-government-approval-ai-models/",
+      "destination": "/posts/ai-model-regulation-changes-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-tools-government-approval-what-changes-for-you/",
+      "destination": "/posts/ai-model-regulation-changes-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-models-government-approval-what-changes-for-you/",
+      "destination": "/posts/ai-model-regulation-changes-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/video-first-ai-hiring-what-solo-builders-need-to-know/",
+      "destination": "/posts/fika-jobs-ai-video-hiring-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/video-first-hiring-what-solo-builders-should-know/",
+      "destination": "/posts/fika-jobs-ai-video-hiring-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/gemini-personalized-ai-image-generation-free/",
+      "destination": "/posts/gemini-personalized-ai-images-free-what-it-means/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/gemini-free-personalized-images-google-data-practical/",
+      "destination": "/posts/gemini-personalized-ai-images-free-what-it-means/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-agents-becoming-employees-solo-business/",
+      "destination": "/posts/ai-agents-are-becoming-employees/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-groupthink-startup-solution-solo-builders-2026/",
+      "destination": "/posts/ai-groupthink-problem-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-layoff-wave-what-it-means-solo-business/",
+      "destination": "/posts/ai-layoff-wave-what-it-means-for-your-business/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/best-ai-image-generators/",
+      "destination": "/posts/ai-images-which-tool-actually-works/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/kog-gpu-inference-speed-cost/",
+      "destination": "/posts/ai-inference-speed-claims-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/intent-based-rules-not-keywords/",
+      "destination": "/posts/ai-moderator-rules-stay-in-control/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/anthropic-chip-team-pricing-lockin/",
+      "destination": "/posts/anthropic-in-house-silicon-team/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/google-earth-ai-image-tool-one-day/",
+      "destination": "/posts/google-earth-ai-killed-after-one-day-lesson/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tested-10-ai-writing-tools/",
+      "destination": "/posts/i-tested-10-ai-writing-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openai-wants-to-sell-you-hardware-what-changes/",
+      "destination": "/posts/openai-hardware-pivot-devices-non-coders/",
+      "permanent": true
     }
   ],
   "functions": {
