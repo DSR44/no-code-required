@@ -3,7 +3,7 @@ title: "ChatGPT Absorbs Codex: What Non-Coders Need to Know"
 hiddenInHomeList: true
 date: 2026-07-23
 draft: false
-description: "I tested ChatGPT's new coding tool, Codex, to see if it's actually useful for non-coders. Here's what happened and how you can use it too."
+description: "OpenAI folded Codex into ChatGPT and retired Atlas. What changed, which plan you need, and what it means if you don't write code."
 tags: ["ChatGPT Work", "OpenAI", "Codex", "AI tools", "no-code"]
 categories: ["tools"]
 slug: "chatgpt-work-codex-merger-what-changes"

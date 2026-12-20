@@ -20,7 +20,7 @@ faqs:
   - q: "Can an AI agent really shop and book things for you?"
     a: "Yes, with an asterisk. Spark browses real websites, compares real options, and — once you approve — completes real transactions. For solo builders, the practical payoff is specific: the gap between \"I should research this\" and \"I've researched this, here's the spreadsheet\" collapses from hours to minutes. Competitor analysis, pricing research, vendor comparison, tool evaluation — Spark handles the"
   - q: "What does Gemini Spark cost, and who is it for?"
-    a: "Gemini Spark is available to Google AI Ultra subscribers at $249.99/month, plus select business users. Google positions Ultra as the tier for people who want AI to actually do work rather than answer questions."
+    a: "Gemini Spark is bundled with Google AI Ultra, which costs $99.99 or $199.99 a month in the US as of December 2026 (verified 20 December 2026), plus select business users. Google positions Ultra as the tier for people who want AI to actually do work rather than answer questions."
   - q: "What should solo builders consider before subscribing?"
     a: "For anyone running a one-person business, the question isn't whether the technology is impressive. It's whether it changes what's realistic as a team of one."
 ---
@@ -60,9 +60,9 @@ But the agent has boundaries. It's designed to check with you before major actio
 
 ## What does Gemini Spark cost, and who is it for?
 
-Gemini Spark is available to Google AI Ultra subscribers at $249.99/month, plus select business users. Google positions Ultra as the tier for people who want AI to actually do work rather than answer questions.
+Gemini Spark is bundled with Google AI Ultra, which costs $99.99 or $199.99 a month in the US as of December 2026 (verified 20 December 2026), plus select business users. Google positions Ultra as the tier for people who want AI to actually do work rather than answer questions.
 
-$250 a month puts it in the same range as a part-time virtual assistant, but the comparison favors Spark on paper: a VA works business hours; Spark works all hours. A VA handles one task at a time; Spark can run multiple tasks across your email, calendar, documents, and the open web in parallel.
+Two hundred a month puts it in the same range as a part-time virtual assistant, but the comparison favors Spark on paper: a VA works business hours; Spark works all hours. A VA handles one task at a time; Spark can run multiple tasks across your email, calendar, documents, and the open web in parallel.
 
 Google says broader access is coming "over the coming weeks," which probably means a lower-tier version for AI Pro ($19.99/month) or free users with limitations — fewer parallel tasks, slower processing, no scheduling, possibly no web browsing.
 
@@ -83,7 +83,7 @@ The [AI tools world](/posts/ai-tools-actually-useful/) keeps splitting into two 
 ---
 
 **How much does Gemini Spark cost?**
-Gemini Spark is included with Google AI Ultra at $249.99/month, with broader access expected on lower tiers in the coming weeks.
+Gemini Spark is included with Google AI Ultra, which is $99.99 or $199.99 a month in the US as of December 2026, with broader access expected on lower tiers in the coming weeks.
 
 **Can Gemini Spark browse the web and make purchases?**
 Yes. It browses real sites, compares options across multiple sources, and can complete bookings or purchases after you approve the action.

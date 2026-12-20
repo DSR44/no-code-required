@@ -3,7 +3,7 @@ title: "Free AI Image Generators That Actually Work"
 hiddenInHomeList: true
 date: 2026-06-02
 draft: false
-description: "I tested the best free AI image generators for 2026 — no credit card, no code. Here's exactly which ones actually work and how to use them step by step."
+description: "Which AI image generators are genuinely free in 2026, what each free tier actually caps you at, and how to start without a credit card."
 tags: ["AI tools", "free tools", "image generation", "no-code"]
 categories: ["tools"]
 slug: "free-ai-image-generators-no-credit-card"

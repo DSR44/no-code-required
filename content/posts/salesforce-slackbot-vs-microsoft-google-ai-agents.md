@@ -4,7 +4,7 @@ hiddenInHomeList: true
 slug: "salesforce-slackbot-vs-microsoft-google-ai-agents"
 date: 2026-06-30
 draft: false
-description: "Agentforce vs Copilot vs Google: I tested all three AI agents hands-on as a solo builder. Here's my honest pick, backed by real results, not hype."
+description: "Agentforce, Copilot and Google's Gemini agents compared on published pricing and capability as of December 2026, for solo builders picking one."
 tags: ["AI tools", "Slack", "Salesforce", "Microsoft Copilot", "Google", "AI agents", "no-code"]
 categories: ["tools"]
 slug: "salesforce-slackbot-vs-microsoft-google-ai-agents"
