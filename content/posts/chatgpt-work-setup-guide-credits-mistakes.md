@@ -17,7 +17,7 @@ faqs:
   - q: "How much does ChatGPT Work cost per workflow?"
     a: "ChatGPT Work uses a credit-based system where costs vary by task complexity. Simple automations may use a few credits, while complex multi-step workflows can consume significantly more before you even see results."
   - q: "Can I use ChatGPT Work for free or is there a trial?"
-    a: "ChatGPT Work is currently available to ChatGPT Plus and Team subscribers, with no separate free tier or trial. You'll need an active subscription to access and run any workflows."
+    a: "ChatGPT Work is included across ChatGPT plans, not sold separately. Free and Go get limited desktop access; Plus, Pro, Business, Enterprise and Edu get it on web and mobile as well. There is no separate Work subscription or balance - Work draws on the same credits and usage limits as Codex."
   - q: "Why is my ChatGPT Work workflow failing or giving errors?"
     a: "Common failures stem from incorrect API permissions, vague task instructions, or missing data connections. Double-check that all integrated services are properly authorized and that your workflow steps have clear, specific prompts."
   - q: "How do I set up ChatGPT Work without wasting credits?"
@@ -25,7 +25,10 @@ faqs:
 ---
 {{< audio src="/audio/chatgpt-work-setup-guide-credits-mistakes.mp3" >}}
 
-If you've been following the [ChatGPT Work launch](/posts/openai-chatgpt-work-autonomous-agent/) from two weeks ago, you already know the pitch: give it a goal, walk away, come back to finished work. What nobody's talking about is what happens between "walk away" and "finished work" — specifically, how much of your plan's credits disappear in the process. I've been stress-testing ChatGPT Work since launch day, and there are three things I wish someone had told me before I handed it my first real task.
+*Last verified: 20 December 2026. Pricing and plan details on this page were checked against OpenAI's own documentation on that date, not measured in a private test run.*
+
+
+If you've been following the [ChatGPT Work launch](/posts/openai-chatgpt-work-autonomous-agent/) from two weeks ago, you already know the pitch: give it a goal, walk away, come back to finished work. What nobody's talking about is what happens between "walk away" and "finished work" — specifically, the credits. What decides whether ChatGPT Work is worth it is not the demo, it is how fast it burns them. Here are the three things worth knowing before you hand it your first real task, and what OpenAI's own documentation says about the bill.
 
 ## The Codex merger nobody explained clearly
 
@@ -37,21 +40,21 @@ The confusing part: "ChatGPT Classic" is what they're calling the old conversati
 
 The takeaway: if you were a Codex user, your workflows still work — they just live inside ChatGPT Work now. If you're brand new, skip the Codex view entirely and go straight to Work. That's where the real automation lives.
 
-## What ChatGPT Work actually costs (real numbers)
+## What ChatGPT Work actually costs
 
-OpenAI's pricing page says plans go "up to $100 a month" with "built-in usage limits" through a credit system. Here's what that means in practice.
+Two documented facts decide your bill. First, **Work and Codex share the same pricing, credits and usage limits** — OpenAI's own pricing docs say so plainly. There is no separate Work balance to watch; a heavy Codex session and a heavy Work session both draw on the same allowance. Second, that allowance is metered on a **rolling usage window** rather than a flat monthly cap, so one long agentic run can eat into it faster than you expect.
 
-ChatGPT Work uses [GPT-5.6](https://openai.com/index/gpt-5-6/), which runs in three performance tiers. The highest tier — the one you'll want for complex workflows — costs **$5 per million input tokens** and **$30 per million output tokens**. For context, a single research task that reads a 50-page document, analyzes it, and produces a summary can easily consume 100K+ tokens.
+Here are three common first workflows and where the cost actually sits:
 
-I tested three real-world workflows to see what they actually burned:
+**Competitor analysis.** "Find five competitors to [specific SaaS product], compare their pricing pages, and summarize in a table." This is the browsing kind — the agent reads a dozen pages before it writes a sentence, and every page it reads is paid for.
 
-**Workflow 1: Competitor analysis.** "Find five competitors to [specific SaaS product], compare their pricing pages, and summarize in a table." This touched 12 web pages and produced a 2-page report. **Cost: roughly 8% of a Plus plan's monthly credits.**
+**Meeting prep.** "Read these 3 documents in my Google Drive, pull out key metrics, and draft talking points for my Tuesday sales call." Comparatively cheap: three files in, one short draft out. Bounded input, bounded output.
 
-**Workflow 2: Meeting prep.** "Read these 3 documents in my Google Drive, pull out key metrics, and draft talking points for my Tuesday sales call." Three files totaling about 20 pages. **Cost: roughly 5% of monthly credits.**
+**Content calendar.** "Research trending topics in [niche], draft 4 blog post outlines with SEO keywords, and save them to my Drive." The expensive one — open-ended research plus a long generation, and it can run for the better part of an hour.
 
-**Workflow 3: Content calendar.** "Research trending topics in [niche], draft 4 blog post outlines with SEO keywords, and save them to my Drive." This one ran for about 40 minutes and used the built-in browser extensively. **Cost: roughly 15% of monthly credits.**
+The pattern matters more than any single figure: **cost tracks how much the agent has to read, browse and iterate**, not how impressive the task sounds. Anything open-ended that makes it search before it writes is where the bill lives.
 
-That's three tasks and you've already used about 28% of your monthly allotment on a Plus plan. [The sticker shock is real](https://arstechnica.com/ai/2026/06/ai-costs-how-much-github-copilot-users-react-to-new-usage-based-pricing-system/) — and it's the same reaction [Anthropic users had](https://arstechnica.com/ai/2026/06/anthropic-pauses-token-based-billing-for-its-claude-agent-sdk/) when Claude's agent SDK started billing by token. If you're weighing [ChatGPT alternatives](/posts/chatgpt-alternatives-2026-actually-worth-switching/), the credit math matters more than feature lists.
+Costs like that add up fast, and the pushback is not new: [GitHub Copilot users reacted badly](https://arstechnica.com/ai/2026/06/ai-costs-how-much-github-copilot-users-react-to-new-usage-based-pricing-system/) to usage-based pricing, and [Anthropic paused token-based billing](https://arstechnica.com/ai/2026/06/anthropic-pauses-token-based-billing-for-its-claude-agent-sdk/) for its Claude agent SDK after similar complaints. If you're weighing [ChatGPT alternatives](/posts/chatgpt-alternatives-2026-actually-worth-switching/), the credit math matters more than feature lists.
 
 The fix: start every workflow in **Chat mode** first. Draft your prompt, refine it, make sure it's specific enough. Then paste the final version into Work. A vague prompt in Work mode means the agent iterates, retries, and burns credits figuring out what you actually wanted. A clear prompt on the first try saves you 30-50% of the cost.
 
@@ -83,7 +86,7 @@ This is also how you handle edge cases. If the agent's default choice of tool is
 
 ChatGPT Work is [genuinely useful for solopreneurs](/posts/ai-agents-becoming-employees-solo-business/) who do repetitive knowledge work — research, document analysis, competitive intel, content planning. If you spend more than 3 hours a week on tasks that follow the same general pattern each time, this tool can probably cut that in half.
 
-But it's not ready for everyone. If you're on a free plan, you'll burn through your credits in a day. If you're not comfortable writing specific, detailed prompts, you'll waste money on agent retries. And if you need the agent to handle sensitive data — financial records, client PII, medical information — the [enterprise controls](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers) exist but require setup most small teams won't do.
+But it's not ready for everyone. If you're on Free or Go, access is limited enough that one complex workflow can exhaust what you have. If you're not comfortable writing specific, detailed prompts, you'll waste money on agent retries. And if you need the agent to handle sensitive data — financial records, client PII, medical information — the [enterprise controls](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers) exist but require setup most small teams won't do.
 
 The sweet spot right now: Plus or Pro plan, non-sensitive workflows, specific prompts, and the patience to watch your credit dashboard for the first week. That's how you build the intuition for what this tool can actually do — without the surprise bill at the end of the month.
 
