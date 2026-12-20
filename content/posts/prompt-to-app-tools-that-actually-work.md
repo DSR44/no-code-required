@@ -52,7 +52,7 @@ I tested a bunch. These five are the ones worth your time.
 
 **Pricing:** Free tier gives you a few generations per month. Paid plans start at around $20/month.
 
-**Who should use it:** Solo creators, small business owners, and anyone who wants to [build something real without hiring a developer](/posts/build-a-tool-that-actually-does-something/).
+**Who should use it:** Solo creators, small business owners, and anyone who wants to [build something real without hiring a developer](/posts/ai-agents-explained-what-tool-calling-actually-means/).
 
 ### 2. Bolt.new — best for speed
 

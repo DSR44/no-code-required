@@ -1,7 +1,7 @@
 ---
 title: "Testing Grok Bot’s AI Teammates: Tasks I’ll Never Delegate"
 date: 2026-10-10
-draft: false
+draft: true
 description: "I tested Grok Bot's AI teammates on real work. Here's what they handled well, what failed, and the tasks I'll never delegate — with evidence, not hype."
 tags: ["AI agents", "Grok Bot", "automation"]
 categories: ["tools"]

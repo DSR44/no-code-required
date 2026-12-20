@@ -26,7 +26,7 @@ faqs:
 
 Let's cut through the noise about OpenAI's talent exodus. We're watching some of the world's best AI researchers leave general-purpose labs for highly specific industries like drug discovery. If you're a solo builder working with no-code tools, this sounds irrelevant — but it's actually the most important signal for the future of your workflow. The tools you'll be using in 18 months will be radically different because of this shift.
 
-The reason is simple: when AI geniuses stop building general chatbots and start building domain-specific models, they leave behind a blueprint. The models trained on drug interactions and FDA pathways for [Chai Discovery](https://techcrunch.com/2026/07/14/openai-researcher-miles-wang-in-talks-to-launch-ai-drug-discovery-startup-valued-at-2b/) or legal precedents for AI law firms aren't just better at their specific jobs. They create a new generation of specialized APIs and tools that filter down to platforms like Zapier, Make, and Bubble. This isn't a maybe; it's the next phase of the [AI tool evolution](/posts/ai-eating-regulated-industries-solo-builders-signal/).
+The reason is simple: when AI geniuses stop building general chatbots and start building domain-specific models, they leave behind a blueprint. The models trained on drug interactions and FDA pathways for [Chai Discovery](https://techcrunch.com/2026/07/14/openai-researcher-miles-wang-in-talks-to-launch-ai-drug-discovery-startup-valued-at-2b/) or legal precedents for AI law firms aren't just better at their specific jobs. They create a new generation of specialized APIs and tools that filter down to platforms like Zapier, Make, and Bubble. This isn't a maybe; it's the next phase of the [AI tool evolution](/posts/openai-researcher-ai-drug-discovery-solo-builders/).
 
 ## Why are top AI researchers leaving big labs for niche industries?
 
@@ -56,4 +56,4 @@ Think about the last time a new platform like Bubble or Webflow added a major fe
 
 - [OpenAI's hardware push](https://www.nocoderequired.net/posts/openai-hardware-pivot-devices-non-coders/)
 - [that $2B researcher startup](https://www.nocoderequired.net/posts/openai-researcher-ai-drug-discovery-solo-builders/)
-- [drug discovery without code](https://www.nocoderequired.net/posts/ai-drug-repurposing-lesson-solo-builders/)
+- [drug discovery without code](https://www.nocoderequired.net/posts/openai-researcher-ai-drug-discovery-solo-builders/)

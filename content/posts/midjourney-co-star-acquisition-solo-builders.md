@@ -2,7 +2,7 @@
 title: "Midjourney Bought Co-Star: What It Means for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-28
-draft: false
+draft: true
 description: "Midjourney bought Co-Star and hired its founder as chief design officer. What an AI lab buying consumer-app taste means for your solo business."
 tags: ["AI tools", "Midjourney", "AI agents", "no-code"]
 categories: ["tools"]

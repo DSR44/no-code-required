@@ -2,7 +2,7 @@
 title: "OpenAI's $2B Drug Discovery Hack for Solo Builders — No Code"
 hiddenInHomeList: true
 date: 2026-07-26
-draft: false
+draft: true
 description: "An OpenAI researcher's $2B drug discovery bet reveals a strategy solo builders should steal: repurpose what you already have instead of chasing new models."
 tags: ["ai-startups", "solo-builders", "openai", "productivity", "ai-workflows"]
 categories: ["tools"]

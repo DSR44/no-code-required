@@ -1,7 +1,7 @@
 ---
 title: "Mytb: Found It on a Startup Leaderboard — Worth It?"
 date: 2026-11-04
-draft: false
+draft: true
 description: "I found Mytb.ai on a startup leaderboard — but does it deliver? An evidence-based look at what this no-code tool actually does, and whether it's worth your time."
 tags: ["AI tools", "bookkeeping", "no-code", "tool review"]
 categories: ["tools"]

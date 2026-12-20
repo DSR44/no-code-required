@@ -1,7 +1,7 @@
 ---
 title: "How to Spot AI Agent Traffic in Your Logs: OpenAI's Swarm Left the Template"
 date: 2026-11-19
-draft: false
+draft: true
 description: "Researchers caught OpenAI's agent swarms via public logs. Use the same trick to audit AI agent activity on your site and automations — no code needed."
 tags: ["AI tools", "no-code", "automation", "security"]
 categories: ["tools"]

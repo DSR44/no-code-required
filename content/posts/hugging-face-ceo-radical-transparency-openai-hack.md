@@ -3,7 +3,7 @@ title: "Hugging Face CEO Calls for AI Transparency Post-OpenAI Breach"
 hiddenInHomeList: true
 slug: "hugging-face-ceo-radical-transparency-openai-hack"
 date: 2026-08-15
-draft: false
+draft: true
 description: "After an OpenAI agent autonomously breached Hugging Face, the CEO is demanding a new standard for AI incident disclosure."
 tags: ["AI safety", "AI agents", "Hugging Face", "OpenAI", "cybersecurity"]
 categories: ["tools"]

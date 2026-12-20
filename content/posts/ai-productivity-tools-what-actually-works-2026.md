@@ -92,7 +92,7 @@ Grammarly, Zapier, and dedicated AI social media tools. Each got cut for the sam
 
 **Zapier** — Make.com does the same thing at half the price with a more visual interface. If you're already deep in Zapier's ecosystem, switching costs aren't worth it. For new automations, start with Make.
 
-**Dedicated AI social media tools** — Buffer, Hootsuite, and their AI features are fine. But a Make.com automation that feeds your content from Notion to your scheduling tool does the same thing without the $30/month subscription. We covered this with [aitoearn](/posts/aitoearn-free-scheduling-tool-pays-you-to-post/) — free tools exist that do the job.
+**Dedicated AI social media tools** — Buffer, Hootsuite, and their AI features are fine. But a Make.com automation that feeds your content from Notion to your scheduling tool does the same thing without the $30/month subscription. We covered this with [aitoearn](/posts/white-label-cal-com-resell/) — free tools exist that do the job.
 
 ## What makes an AI productivity tool actually work?
 

@@ -1,7 +1,7 @@
 ---
 title: "How to Build a No-Code Voice AI Workflow Before OpenAI Hardware Ships"
 date: 2026-11-01
-draft: false
+draft: true
 description: "Build a no-code voice AI workflow today—no waiting for OpenAI hardware. Learn the tools, steps, and evidence behind setting it up with zero code required."
 tags: ["OpenAI", "hardware", "voice AI", "workflows", "no-code"]
 categories: ["tools"]

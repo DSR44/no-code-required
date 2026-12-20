@@ -78,4 +78,4 @@ Break complex tasks into phases with checkpoints. For Claude, ask for step-by-st
 
 - [OpenAI's IPO filing explained](https://www.nocoderequired.net/posts/openai-filed-to-go-public-what-that-means-for-chatgpt-users/)
 - [Anthropic's pharma play for builders](https://www.nocoderequired.net/posts/anthropic-claude-science-pharma-solo-builders/)
-- [Claude's J-space discovery for solo builders](https://www.nocoderequired.net/posts/what-anthropics-claude-discovery-actually-means-solo-builders/)
+- [Claude's J-space discovery for solo builders](https://www.nocoderequired.net/posts/claude-world-models-solo-builders-practical-guide/)

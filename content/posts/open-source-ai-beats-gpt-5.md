@@ -45,13 +45,13 @@ Because it makes your AI tools cheaper and harder to take away. ChatGPT, Claude,
 
 Three concrete effects. First, tools built on top of AI can swap in GLM-5.2 instead of paying GPT-5.5 prices, and those savings eventually reach you. Second, your tools don't vanish overnight: closed-model companies can deprecate, rate-limit, or change their API whenever they want, while open weights exist independently of any single company's decisions. Third, competition starts working again — OpenAI and Anthropic can't coast on being the smartest when a free model matches their paid product, so they have to compete on price and reliability too.
 
-We saw the start of this pattern with [ChatGPT alternatives](/posts/chatgpt-alternatives-2026-actually-worth-switching/), but this time the alternative is competitive on quality, not merely cheaper. Similar shifts showed up when [Google I/O dropped free AI tools](/posts/google-io-2026-free-ai-tools-for-beginners/) and when [AI subscription prices started dropping](/posts/ai-subscription-price-war-what-to-pay-for/).
+We saw the start of this pattern with [ChatGPT alternatives](/posts/chatgpt-alternatives-2026-task-based-guide/), but this time the alternative is competitive on quality, not merely cheaper. Similar shifts showed up when [Google I/O dropped free AI tools](/posts/github-is-not-scary-5-minute-intro/) and when [AI subscription prices started dropping](/posts/ai-subscription-price-war-what-to-pay-for/).
 
 ## How much cheaper is GLM-5.2 than GPT-5.5?
 
 Roughly one-sixth the cost per token through an API. If you're building anything — a chatbot, a content tool, an automation — that difference is massive. A year ago, building an AI-powered tool meant budgeting hundreds per month for API costs. Now you can get comparable quality for the price of a coffee subscription.
 
-For solo builders and small businesses, this is the unlock. The [tools I actually use every day](/posts/the-tools-i-actually-use-every-day/) keep getting cheaper as open models catch up, and even [building a blog in one hour with AI](/posts/how-i-built-a-blog-in-1-hour-with-ai/) costs less now than it did six months ago.
+For solo builders and small businesses, this is the unlock. The [tools I actually use every day](/posts/the-tools-i-actually-use-every-day/) keep getting cheaper as open models catch up, and even [building a blog in one hour with AI](/posts/build-your-first-automation-in-15-minutes/) costs less now than it did six months ago.
 
 Want to skip the API entirely? You can. GLM-5.2's weights are freely downloadable. You won't run the full 753 billion parameters on a laptop — that takes serious hardware — but quantized versions already run on consumer GPUs, and companies like Unsloth are making local deployment accessible.
 

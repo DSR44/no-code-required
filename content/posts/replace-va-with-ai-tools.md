@@ -48,7 +48,7 @@ That's roughly 26 hours a month at $20–25/hour. The math was clear: $500+ for 
 
 Research is where ChatGPT earns its keep fastest. "Find me the top 5 project management tools for freelancers under $30/month — include pricing and one pro/con each." That used to be a half-day task. ChatGPT does it in 60 seconds. I still verify key facts, but the 80% of research that's "gather and organize information" is done. Document summarization works the same way — upload a PDF, ask for a summary with action items. Three minutes instead of three hours.
 
-The real difference comes from building [custom GPTs](/posts/build-your-own-ai-chatbot-in-30-minutes/) for your specific workflows. Generic ChatGPT is useful. ChatGPT trained on your business context is a replacement for someone who's been working with you for six months.
+The real difference comes from building [custom GPTs](/posts/how-to-build-first-ai-workflow-online-business/) for your specific workflows. Generic ChatGPT is useful. ChatGPT trained on your business context is a replacement for someone who's been working with you for six months.
 
 ## What does Make.com automate while you sleep?
 
@@ -64,7 +64,7 @@ The [free tier](/posts/build-your-first-automation-in-15-minutes/) gives you 1,0
 
 I got [Claude Pro](https://claude.ai/) initially for writing, but it ended up replacing the more analytical parts of my VA's work — about 4 hours per month. The two tools complement each other in ways I didn't expect.
 
-Report analysis is where Claude stands out. My VA used to pull data from multiple sources and compile reports. I upload spreadsheets to Claude now and ask it to find patterns, flag anomalies, or summarize trends. It's faster and catches things she missed. For complex proposals, I'd give my VA bullet points and she'd flesh them out. Claude does this better because it can reference previous proposals I've uploaded and maintain consistency across documents. Competitive deep dives work differently too — [ChatGPT handles quick research](/posts/chatgpt-alternatives-2026-actually-worth-switching/); Claude handles the "read this 50-page industry report and tell me what matters for my business" kind of analysis. It's better at long-form reasoning that requires connecting ideas across a large document.
+Report analysis is where Claude stands out. My VA used to pull data from multiple sources and compile reports. I upload spreadsheets to Claude now and ask it to find patterns, flag anomalies, or summarize trends. It's faster and catches things she missed. For complex proposals, I'd give my VA bullet points and she'd flesh them out. Claude does this better because it can reference previous proposals I've uploaded and maintain consistency across documents. Competitive deep dives work differently too — [ChatGPT handles quick research](/posts/chatgpt-alternatives-2026-task-based-guide/); Claude handles the "read this 50-page industry report and tell me what matters for my business" kind of analysis. It's better at long-form reasoning that requires connecting ideas across a large document.
 
 Having both costs $40/month total. My VA cost $500/month for the same analytical work, minus the speed.
 
@@ -82,7 +82,7 @@ That's $444/month saved, or $5,328 per year. But the numbers don't tell the whol
 
 Setup took about 15 hours over two weeks to build automations, create custom GPTs, and learn the tools. That's a one-time investment that pays back in the first month. Tasks requiring genuine human relationships — sales calls, partnership conversations, creative direction — I do myself. Tasks requiring visual design — I hire a designer per project instead of monthly. The AI tools handle the repeatable 80%; I focus on the 20% that actually needs a human.
 
-What I lost matters too. My VA caught things AI doesn't — like "this client seems off, maybe don't push for the upsell." That kind of emotional intelligence isn't in the tools yet. I've had to build that awareness myself. For [solopreneurs who need customer message handling](/posts/ai-handle-customer-messages-solopreneur/), there's a middle ground worth exploring.
+What I lost matters too. My VA caught things AI doesn't — like "this client seems off, maybe don't push for the upsell." That kind of emotional intelligence isn't in the tools yet. I've had to build that awareness myself. For [solopreneurs who need customer message handling](/posts/local-llms-on-your-laptop-2026/), there's a middle ground worth exploring.
 
 ## What would I do differently if I started over?
 

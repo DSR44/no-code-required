@@ -59,7 +59,7 @@ Here's why this matters even if you're not a developer. Every AI model has a pra
 
 A 200-line CLAUDE.md doesn't give Claude 200 instructions. It overloads a constrained instruction set and generates conflicts. The model starts prioritizing your rules over its own capabilities, and you get worse results than if you'd written nothing at all.
 
-If you're using [AI for customer messages](/posts/ai-handle-customer-messages-solopreneur/), building [automation workflows](/posts/build-your-first-automation-in-15-minutes/), or running an [AI-powered business](/posts/ai-agents-are-becoming-employees/), your system prompts are almost certainly bloated. The instinct to add more rules when something goes wrong is exactly backwards for these models.
+If you're using [AI for customer messages](/posts/local-llms-on-your-laptop-2026/), building [automation workflows](/posts/build-your-first-automation-in-15-minutes/), or running an [AI-powered business](/posts/ai-agents-are-becoming-employees/), your system prompts are almost certainly bloated. The instinct to add more rules when something goes wrong is exactly backwards for these models.
 
 ## What actually stays in a good system prompt
 
@@ -77,7 +77,7 @@ The distinction: if Claude could figure it out by reading your codebase or conve
 
 **Run the /doctor command.** If you use Claude Code, Anthropic built a tool that automatically identifies instructions no longer needed for newer models and suggests simplifications. It's based on the same analysis Shihipar's team used on their own prompt.
 
-**Audit your CLAUDE.md.** Look for every "verify," "double-check," and "re-verify" instruction. The developer community's post-launch analysis says these are the first to go. If you have a [system prompt you've been building](/posts/the-mistakes-i-made-so-you-dont-have-to/) for months, you're probably carrying legacy instructions from a less capable model.
+**Audit your CLAUDE.md.** Look for every "verify," "double-check," and "re-verify" instruction. The developer community's post-launch analysis says these are the first to go. If you have a [system prompt you've been building](/posts/automate-client-follow-ups-no-code/) for months, you're probably carrying legacy instructions from a less capable model.
 
 **Test with less, not more.** Try removing half your system prompt and running the same task. If the results are the same or better, you've found your bloat. This is the fastest way to [escape AI tool overwhelm](/posts/ai-tool-overwhelm-how-to-escape/) — stop over-configuring.
 

@@ -2,7 +2,7 @@
 title: "Build Tools That Work While You Sleep"
 hiddenInHomeList: true
 date: 2026-05-11
-draft: false
+draft: true
 description: "Everyone's building chatbots. Here's how to build something that actually solves a problem — an automation, a monitor, a system that works while you sleep."
 tags: ["AI tools", "automation", "no-code", "n8n", "Zapier", "tutorial", "productivity"]
 categories: ["tools"]

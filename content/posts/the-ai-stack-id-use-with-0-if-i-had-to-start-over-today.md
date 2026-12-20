@@ -43,13 +43,13 @@ Start with ChatGPT, add Claude when ChatGPT's output starts feeling generic. The
 
 [Claude](https://claude.ai) by Anthropic, on its free tier, gives you Claude 3.5 Sonnet, which is stronger at long-form writing and less likely to open with the "As an AI language model" preface that makes readers tune out. My split: ChatGPT for brainstorming, outlines, and quick tasks; Claude for anything that needs to sound like a person wrote it — blog posts, newsletters, proposals. Claude writes like someone who reads books. ChatGPT writes like someone who reads the internet.
 
-The real reason ChatGPT anchors a $0 stack has nothing to do with the chat interface. It teaches you how to write clear prompts, and every other tool on this list gets more useful once you have that skill. Spend your first 30 minutes asking it to help with something real — a sales email, a competitor analysis. Not "tell me about AI." You'll learn more in that half hour than from any course. If you want a structured starting point, check out [the one prompt that changed everything](/posts/the-one-prompt-that-changed-everything/). Torn between the two tools? I compared them directly in [ChatGPT vs. Claude](/posts/chatgpt-alternatives-2026-actually-worth-switching/).
+The real reason ChatGPT anchors a $0 stack has nothing to do with the chat interface. It teaches you how to write clear prompts, and every other tool on this list gets more useful once you have that skill. Spend your first 30 minutes asking it to help with something real — a sales email, a competitor analysis. Not "tell me about AI." You'll learn more in that half hour than from any course. If you want a structured starting point, check out [the one prompt that changed everything](/posts/from-prompting-to-graphs-how-ai-workflows-evolved/). Torn between the two tools? I compared them directly in [ChatGPT vs. Claude](/posts/chatgpt-alternatives-2026-task-based-guide/).
 
 ## How do you create professional visuals for free?
 
 Use [Canva](https://canva.com). You need visuals for social posts, presentations, lead magnets, blog graphics, and unless you're a designer, you're not going to learn Photoshop — nor should you have to. Canva's free tier includes thousands of templates, a drag-and-drop editor, and enough AI features (background remover, magic resize, text-to-image) to make you look like you know what you're doing. The $13/month Pro tier adds brand kits and more templates, but the free version handles 80% of what a solo business needs.
 
-The power move is pairing Canva with ChatGPT: ask ChatGPT to write your social captions, then build the graphics in Canva. You just automated your content pipeline without touching an automation tool. I walk through that workflow in [how I built a blog in 1 hour with AI](/posts/how-i-built-a-blog-in-1-hour-with-ai/).
+The power move is pairing Canva with ChatGPT: ask ChatGPT to write your social captions, then build the graphics in Canva. You just automated your content pipeline without touching an automation tool. I walk through that workflow in [how I built a blog in 1 hour with AI](/posts/build-your-first-automation-in-15-minutes/).
 
 ## How much free automation do you actually get?
 
@@ -65,7 +65,7 @@ No. The [Notion](https://notion.so) free tier gives you unlimited pages and bloc
 
 What makes Notion worth including is how well it plays with Make.com. You can automate data into Notion from almost anywhere: emails, form submissions, API responses, RSS feeds. Your second brain fills itself while you sleep.
 
-I've tried every productivity tool out there and Notion is the one that stuck, mostly because it's as simple or as complex as you make it. Start with a blank page and add structure as you go. The biggest beginner mistake is spending three days building the "perfect" system instead of using it — I covered that in [the mistakes I made so you don't have to](/posts/the-mistakes-i-made-so-you-dont-have-to/).
+I've tried every productivity tool out there and Notion is the one that stuck, mostly because it's as simple or as complex as you make it. Start with a blank page and add structure as you go. The biggest beginner mistake is spending three days building the "perfect" system instead of using it — I covered that in [the mistakes I made so you don't have to](/posts/automate-client-follow-ups-no-code/).
 
 ## Where do you get research you can actually trust for free?
 

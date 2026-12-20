@@ -56,7 +56,7 @@ Four things, starting today.
 
 **Stop treating AI output as gospel.** When you get a response from your default model, that's one perspective. Run it through a second model — even just for a sanity check. If both models agree, you're probably on solid ground. If they diverge, that's where you need to think harder.
 
-**Match models to tasks.** Claude is still my go-to for long-form writing and detailed analysis. But for coding tasks, Kimi K3 is surprisingly strong. For quick factual lookups, Gemini's integration with Google data is unmatched. For structured outputs and JSON, GPT-5 remains reliable. I covered the [practical model-switching strategy](/posts/chatgpt-alternatives-2026-actually-worth-switching/) in more detail if you want the full breakdown.
+**Match models to tasks.** Claude is still my go-to for long-form writing and detailed analysis. But for coding tasks, Kimi K3 is surprisingly strong. For quick factual lookups, Gemini's integration with Google data is unmatched. For structured outputs and JSON, GPT-5 remains reliable. I covered the [practical model-switching strategy](/posts/chatgpt-alternatives-2026-task-based-guide/) in more detail if you want the full breakdown.
 
 **Set up OpenRouter as your default interface.** The free tier gives you access to most models. The paid tier unlocks Kimi K3, Claude Opus, and the premium variants. For a solo builder, the $20/month plan pays for itself the first time you catch a bad recommendation from your usual model.
 

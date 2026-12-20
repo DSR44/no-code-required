@@ -2,7 +2,7 @@
 title: "My automation pipeline"
 hiddenInHomeList: true
 date: 2026-05-20
-draft: false
+draft: true
 tags: ["AI tools", "automation", "no-code", "n8n", "productivity", "build in public"]
 categories: ["tools"]
 description: "I built an automated content pipeline that runs itself. Blog posts get written, published, distributed, and announced — all without me touching anything. Here's how it works and how you can build one too."

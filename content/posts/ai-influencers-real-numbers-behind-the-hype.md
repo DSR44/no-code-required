@@ -2,7 +2,7 @@
 title: "AI Influencers: The Real Numbers Behind the Hype"
 hiddenInHomeList: true
 date: 2026-06-07
-draft: false
+draft: true
 description: "I built an AI influencer and spent $500+. Here's what actually happened — the real earnings data, platform bans, and why most make $0."
 tags: ["AI tools", "virtual influencer", "online business"]
 categories: ["tools"]

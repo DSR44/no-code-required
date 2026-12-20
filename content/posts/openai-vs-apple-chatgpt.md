@@ -78,10 +78,10 @@ The pattern is consistent: Apple invites partners in, learns what it needs, then
 You're not getting the AI experience Apple promised. The [ChatGPT](https://chat.openai.com/) integration is buried, permission-heavy, and clunky. If you want real AI assistance, you're still better off opening the ChatGPT app directly — or switching to a tool like [Copilot](https://copilot.microsoft.com/) that doesn't need a platform partner to work.
 
 ### If you use AI tools daily
-This is a reminder that platform distribution is fragile. I wrote about [the privacy problem nobody talks about](/posts/the-privacy-problem-nobody-talks-about/) with AI tools — and platform dependency is another layer. When your AI experience depends on Apple's willingness to promote it, you're one quarterly earnings call away from losing features.
+This is a reminder that platform distribution is fragile. I wrote about [the privacy problem nobody talks about](/posts/anthropic-claude-science-pharma-solo-builders/) with AI tools — and platform dependency is another layer. When your AI experience depends on Apple's willingness to promote it, you're one quarterly earnings call away from losing features.
 
 ### If you're building with AI
-Don't build your distribution strategy on someone else's platform. OpenAI bet on Apple. Apple didn't deliver. If you're creating tools or products, own your relationship with users directly. I covered this in [my automation pipeline breakdown](/posts/my-automation-pipeline/) — the tools that last are the ones you control.
+Don't build your distribution strategy on someone else's platform. OpenAI bet on Apple. Apple didn't deliver. If you're creating tools or products, own your relationship with users directly. I covered this in [my automation pipeline breakdown](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) — the tools that last are the ones you control.
 
 ---
 
@@ -109,5 +109,5 @@ If you're picking a phone in 2026, the AI integration story is clear: Android of
 ---
 
 **Read next on No Code Required:**
-- [*How to build an AI agent that runs your entire content calendar*](/posts/i-built-an-entire-content-engine-for-60-month/)
+- [*How to build an AI agent that runs your entire content calendar*](/posts/enterprise-ai-context-gap-trust-problem-solo-builders/)
 - [*I tested 5 AI coding assistants*](/posts/goose-free-alternative-claude-code/) — here's which one actually ships*

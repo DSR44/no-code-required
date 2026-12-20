@@ -1,7 +1,7 @@
 ---
 title: "How I Briefed Canva’s AI to Avoid Generic Output"
 date: 2026-12-11
-draft: false
+draft: true
 description: "Canva's Cora agent can build a whole campaign from one prompt, which is exactly how you get generic slop. Here's the 20-minute brief that keeps it on-brand."
 tags: ["Canva", "AI design", "branding", "no-code"]
 categories: ["tools"]

@@ -66,7 +66,7 @@ Authority bias nearly got me. These are smart people with real credentials, and 
 
 I over-corrected once. After reading Phuong's line about being paid by the lab, I briefly discounted everything the current employees said. That's as lazy as trusting them completely. The move is to hold the incentive alongside the argument, not instead of it.
 
-And the biggest failure is action paralysis. Reading doom content feels like doing something. It isn't. The twenty minutes only pays off if it ends in either a concrete change or a clear "this doesn't change my work." If you want the version that ends in actions, the [skeptic's guide to the safety debate](/posts/the-download-claude-inner-workings-world-models-skeptic-guide/) and [who actually decides when AI is too dangerous](/posts/who-decides-when-ai-is-too-dangerous/) are the deeper reads.
+And the biggest failure is action paralysis. Reading doom content feels like doing something. It isn't. The twenty minutes only pays off if it ends in either a concrete change or a clear "this doesn't change my work." If you want the version that ends in actions, the [skeptic's guide to the safety debate](/posts/claude-world-models-solo-builders-practical-guide/) and [who actually decides when AI is too dangerous](/posts/who-decides-when-ai-is-too-dangerous/) are the deeper reads.
 
 ## Who should skip this
 

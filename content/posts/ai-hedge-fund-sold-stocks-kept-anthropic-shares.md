@@ -2,7 +2,7 @@
 title: "AI Hedge Fund Sold Stocks but Kept Anthropic Stake — Here's Why"
 hiddenInHomeList: true
 date: 2026-09-10
-draft: false
+draft: true
 description: "An AI hedge fund sold its stocks but kept its Anthropic stake. I dug into the filings to find out why — and what it signals about where smart money sees value."
 tags: ["AI industry", "Anthropic", "AI investing", "solo builders"]
 categories: ["tools"]

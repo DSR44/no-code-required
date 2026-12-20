@@ -1,7 +1,7 @@
 ---
 title: "My AI Agent Couldn't Tell Who Was Talking — I Tested the Flaw"
 date: 2026-10-09
-draft: false
+draft: true
 description: "I tested the LLM role confusion flaw on my own AI workflow — spoofed chain-of-thought text hijacked it. See how the attack works and how to defend your agents."
 tags: ["AI security", "AI agents", "automation"]
 categories: ["tools"]

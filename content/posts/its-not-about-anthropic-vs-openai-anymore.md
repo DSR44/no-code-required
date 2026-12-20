@@ -35,7 +35,7 @@ What I've learned since: that framing is dead. Not because one side won, but bec
 
 The numbers make this concrete: on Vercel's AI gateway this past week, DeepSeek processed over a third of all tokens by volume, yet Anthropic still captured more than half of all AI spending on the platform. Cheap models handle the volume; premium models handle the hard stuff. Both things are true at once.
 
-I've been testing this across [my daily workflows](/posts/the-tools-i-actually-use-every-day/) — from [automating client follow-ups](/posts/automate-client-follow-ups-no-code/) to [building content pipelines](/posts/automate-coaching-business-free-ai-tools/) — and the pattern holds. The question isn't "which AI is best?" It's "which AI is best for this specific thing?"
+I've been testing this across [my daily workflows](/posts/the-tools-i-actually-use-every-day/) — from [automating client follow-ups](/posts/automate-client-follow-ups-no-code/) to [building content pipelines](/posts/automate-client-follow-ups-no-code/) — and the pattern holds. The question isn't "which AI is best?" It's "which AI is best for this specific thing?"
 
 ## What's the difference between Anthropic and OpenAI in 2026?
 
@@ -73,7 +73,7 @@ If you're reading this and thinking "I just want to know which chatbot to use" �
 
 **For coding and technical work** — this is where the market shifted most. Claude's coding capabilities have made it the default for [AI coding agents](/posts/ai-coding-agents-taught-robots-install-gpus/), but DeepSeek and Meta's new models are closing the gap fast. If you're using [AI for development](/posts/anthropic-cowork-claude-agent/), the model you pick today might not be the best choice in three months.
 
-**For content creation** — [image generation](/posts/ai-images-which-tool-actually-works/), [music](/posts/ai-music-i-made-an-album-without-knowing-theory/), video — the model matters less than the tool's interface and features. Midjourney, DALL-E, and Ideogram each have different strengths regardless of which company's language model you prefer.
+**For content creation** — [image generation](/posts/ai-images-which-tool-actually-works/), [music](/posts/heygen-video-agent-create-videos-from-text/), video — the model matters less than the tool's interface and features. Midjourney, DALL-E, and Ideogram each have different strengths regardless of which company's language model you prefer.
 
 ## How do I stop overthinking and start building?
 

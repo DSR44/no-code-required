@@ -2,7 +2,7 @@
 title: "I Tested Google Maps' New Agent Features: Ordering & Booking"
 date: 2026-10-21
 slug: ask-maps-agent-features-tested
-draft: false
+draft: true
 description: "Ask Maps is Google's new agent inside Google Maps: it orders food, books hotels, and reads your inbox. I tested every feature — here's what works."
 tags: ["Google", "AI agents", "Google Maps", "automation", "AI tools"]
 categories: ["tools"]

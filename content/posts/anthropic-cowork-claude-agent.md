@@ -76,5 +76,5 @@ Start small. One folder, one boring task. You'll know within ten minutes whether
 ## Related reading
 
 - [what J-Space means for no-code builders](https://www.nocoderequired.net/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/)
-- [understanding AI behavior without code](https://www.nocoderequired.net/posts/anthropic-j-space-solo-builder-made-it-practical/)
+- [understanding AI behavior without code](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)
 - [best no-code AI agent frameworks compared](https://www.nocoderequired.net/posts/which-ai-agent-framework-should-you-use-2026/)

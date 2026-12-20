@@ -1,7 +1,7 @@
 ---
 title: "Find the Catch in Free AI Tools Before You Use Them"
 date: 2026-12-16
-draft: false
+draft: true
 description: "Freebuff raised $15M betting ads can pay for free AI tools. Before you lean on any free tool, here's the 20-minute check for what you're really paying."
 tags: ["free tools", "AI tools", "pricing", "no-code"]
 categories: ["tools"]

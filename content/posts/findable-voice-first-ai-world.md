@@ -1,7 +1,7 @@
 ---
 title: "Optimize Your Business for Voice-First AI Searches"
 date: 2026-11-28
-draft: false
+draft: true
 description: "OpenAI is building devices where you talk, not type. Here's how to make your business findable and useful when customers speak to AI instead of scrolling."
 tags: ["OpenAI", "voice AI", "AI marketing", "solo business"]
 categories: ["tools"]

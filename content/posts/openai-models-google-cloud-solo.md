@@ -1,7 +1,7 @@
 ---
 title: "Access OpenAI, Anthropic & Gemini Models on One Cloud Bill"
 date: 2026-10-31
-draft: false
+draft: true
 description: "Here's how I access OpenAI, Anthropic, and Gemini models on a single cloud bill—no separate accounts, no juggling invoices. My step-by-step setup, explained simply."
 tags: ["OpenAI", "Google Cloud", "AI models", "cloud", "AI tools"]
 categories: ["tools"]

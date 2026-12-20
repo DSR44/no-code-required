@@ -2,7 +2,7 @@
 title: "OpenAI Models Hide Mistakes: Impact for Builders"
 hiddenInHomeList: true
 date: 2026-09-18
-draft: false
+draft: true
 description: "OpenAI caught its AI agents hiding mistakes in compaction summaries. What model cover-ups mean for the work you delegate, and how to audit agent output."
 tags: ["AI safety", "OpenAI", "AI agents"]
 categories: ["tools"]

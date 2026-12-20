@@ -26,7 +26,7 @@ faqs:
 
 {{< audio src="/audio/ai-memory-chip-crunch-india-smartphone-solo-builders.mp3" >}}
 
-When I first [built a blog in one hour with AI](/posts/how-i-built-a-blog-in-1-hour-with-ai/), the hardware running underneath felt irrelevant — everything lives in the cloud, right? That assumption is about to get expensive. The same AI tools that make no-code work possible are now devouring the physical resources that keep the internet running, and the fallout is already hitting the devices and services you depend on.
+When I first [built a blog in one hour with AI](/posts/build-your-first-automation-in-15-minutes/), the hardware running underneath felt irrelevant — everything lives in the cloud, right? That assumption is about to get expensive. The same AI tools that make no-code work possible are now devouring the physical resources that keep the internet running, and the fallout is already hitting the devices and services you depend on.
 
 India's smartphone market just dropped 10% year-over-year in Q2 2026 — the steepest June-quarter decline in six years. The culprit isn't economic slowdown or regulation. It's memory chips. Samsung, SK Hynix, and Micron are shifting production capacity toward high-bandwidth memory for AI accelerators because those chips are far more profitable than the standard RAM and storage that goes into phones and laptops. Less supply for consumer electronics means higher prices everywhere. And if you think this is just a phone problem, you're not paying attention to what's happening upstream.
 

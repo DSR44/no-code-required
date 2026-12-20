@@ -2,7 +2,7 @@
 title: "Vertu's $6,880 AI Agent Runs Free Open-Source Tech — No Code"
 hiddenInHomeList: true
 date: 2026-08-02
-draft: false
+draft: true
 description: "Vertu's luxury phone runs an AI agent on open-source tech you can deploy today. Here's what the $6,880 price tag actually teaches solo builders."
 tags: ["AI tools", "AI agents", "automation", "no-code", "open source"]
 categories: ["tools"]

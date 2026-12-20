@@ -53,7 +53,7 @@ An LLM generates a response that's never existed before. It's not pulling from a
 
 This is also why it sometimes makes things up. If the patterns it learned lead to a plausible-sounding but incorrect prediction, it'll state it confidently. The industry term is "hallucination," but a simpler way to think about it: the LLM is guessing, and sometimes it guesses wrong while sounding completely sure.
 
-I covered this in [why your AI output sucks](/posts/why-your-ai-output-sucks/) — understanding that LLMs predict rather than retrieve explains a lot about when they fail and how to prompt them better.
+I covered this in [why your AI output sucks](/posts/how-to-build-first-ai-workflow-online-business/) — understanding that LLMs predict rather than retrieve explains a lot about when they fail and how to prompt them better.
 
 ## What does "training" actually involve?
 
@@ -79,7 +79,7 @@ You'll see LLMs described with numbers like "GPT-4 has 1.8 trillion parameters."
 
 **Context window** is how much text the LLM can "see" at once. It's the model's working memory. If you paste a 10,000-word document and ask questions about it, the model needs a large enough context window to hold that document plus your questions plus its answers. Claude's context window (200K tokens) is much larger than ChatGPT's standard window, which is why Claude handles long documents better.
 
-I covered the practical implications in [the one prompt that changed everything](/posts/the-one-prompt-that-changed-everything/) — understanding context windows helps you write better prompts.
+I covered the practical implications in [the one prompt that changed everything](/posts/from-prompting-to-graphs-how-ai-workflows-evolved/) — understanding context windows helps you write better prompts.
 
 ## Why are there so many different LLMs?
 
@@ -134,7 +134,7 @@ An LLM is a prediction engine trained on most of the written human knowledge ava
 
 Now you know what's actually happening when you type a prompt.
 
-If you want to see what these models can actually do for free right now, check out [Google I/O 2026: every free AI tool they just launched](/posts/google-io-2026-free-ai-tools-for-beginners/) — a practical breakdown of what's worth your time.
+If you want to see what these models can actually do for free right now, check out [Google I/O 2026: every free AI tool they just launched](/posts/github-is-not-scary-5-minute-intro/) — a practical breakdown of what's worth your time.
 
 If you're just getting started with AI tools, [start here](/start-here/) — I put together a path that doesn't assume any technical background.
 

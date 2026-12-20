@@ -1,7 +1,7 @@
 ---
 title: "Fix AI Agent Crashes Mid-Task with a Context Budget"
 date: 2026-10-16
-draft: false
+draft: true
 description: "AI agents crash mid-task for predictable reasons: context rot, memory overrun, runaway loops. I fixed mine with a context budget — here's the routine."
 tags: ["AI agents", "AI reliability", "automation"]
 categories: ["tools"]

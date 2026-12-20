@@ -2,7 +2,7 @@
 title: "What Solo Builders Can Learn From the $1B Cyera-Oasis Deal"
 hiddenInHomeList: true
 date: 2026-08-24
-draft: false
+draft: true
 description: "Cyera is buying Oasis Security for $1B to secure AI agents. Here's what that means for solo builders running agents today."
 tags: ["AI agents", "security", "automation", "no-code", "identity"]
 categories: ["tools"]

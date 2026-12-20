@@ -1,7 +1,7 @@
 ---
 title: "Startups Pay $10K for This Ranking Trick — I Tested It Free"
 date: 2026-11-03
-draft: false
+draft: true
 description: "Startups pay up to $10,000 to rank on outbid.lol. I studied the pay-to-rank leaderboard for 20 minutes and copied what wins attention — free."
 tags: ["AI tools", "no-code", "attention"]
 categories: ["tools"]

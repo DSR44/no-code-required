@@ -1,7 +1,7 @@
 ---
 title: "How I Run Two Blogs Solo With AI — No Team, No Code Required"
 date: 2026-06-03
-draft: false
+draft: true
 description: "Discover the exact AI automation workflow that lets one person publish on two blogs solo — no team, no VA, no code required. Save 15+ hours weekly."
 tags: ["AI tools", "automation", "blogging", "solopreneur"]
 categories: ["tools"]

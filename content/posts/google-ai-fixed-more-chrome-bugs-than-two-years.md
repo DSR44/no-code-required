@@ -2,7 +2,7 @@
 title: "AI Fixed More Chrome Bugs in 2 Releases Than the Last 23"
 hiddenInHomeList: true
 date: 2026-09-09
-draft: false
+draft: true
 description: "Google says AI helped fix 1,072 Chrome security bugs in two releases — more than the prior 23 milestones combined. Here's what that means for your workflow."
 tags: ["AI security", "Google Chrome", "AI coding", "automation"]
 categories: ["tools"]

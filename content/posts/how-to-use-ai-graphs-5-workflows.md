@@ -23,7 +23,7 @@ faqs:
 
 {{< audio src="/audio/how-to-use-ai-graphs-5-workflows.mp3" >}}
 
-I've spent the last month writing about agent shapes — the loop in [why the AI world is getting loopy](/posts/the-ai-world-is-getting-loopy/), the vocabulary in [the plain-English graphs intro](/posts/what-are-graphs-in-ai-plain-english/), and the decision rule in [graphs vs looping](/posts/graphs-vs-looping-agent-workflow-decision/). That's theory. This is the version I wish someone had handed me first: five actual workflows where the graph shape earns its keep, and how to copy each one in a visual automation tool without writing code.
+I've spent the last month writing about agent shapes — the loop in [why the AI world is getting loopy](/posts/the-ai-world-is-getting-loopy/), the vocabulary in [the plain-English graphs intro](/posts/what-are-graphs-in-ai-plain-english/), and the decision rule in [graphs vs looping](/posts/what-are-graphs-in-ai-plain-english/). That's theory. This is the version I wish someone had handed me first: five actual workflows where the graph shape earns its keep, and how to copy each one in a visual automation tool without writing code.
 
 Quick orientation: a graph is just a workflow drawn with branches — boxes for steps, arrows for paths, junctions where the route depends on what the work found. Loops run one road until done; graphs fork, fan out, and wait. The mistake I made for months was using the wrong shape for the job and blaming the tool.
 
@@ -33,7 +33,7 @@ Quick orientation: a graph is just a workflow drawn with branches — boxes for 
 
 Emails or form submissions arrive; a model step classifies each one (urgent / needs-reply / archive-worthy); the graph routes urgent items to you with a drafted response *waiting for your approval*, sends the routine ones through a reply-with-review path, and archives the noise. I built a version of this for my own mail and it saves the lowest-value hour of my day.
 
-**Steps to copy:** trigger on new message → classify step → route by label → for "urgent," add an approval gate where the drafted reply waits for you → log every action. The approval gate is the part people skip; it's also the part that makes it safe to point at a real inbox — the same least-privilege thinking from [my governance and permissions post](/posts/ai-agent-governance-data-layer-solo-builders/).
+**Steps to copy:** trigger on new message → classify step → route by label → for "urgent," add an approval gate where the drafted reply waits for you → log every action. The approval gate is the part people skip; it's also the part that makes it safe to point at a real inbox — the same least-privilege thinking from [my governance and permissions post](/posts/google-gemini-in-cars-what-changes-for-you/).
 
 ## Workflow 2: The research fan-out
 
@@ -49,7 +49,7 @@ You need the lay of the land on a topic: competitor pricing, five tool options, 
 
 Draft a post (agent step) → run a checklist evaluation against your standards (another agent, or a rubric) → branch: pass moves to formatting and scheduling; fail loops back to the draft step *with the checklist's notes attached*. The draft step in my own pipeline loops until the checklist passes, then the graph takes over for images, scheduling, and the human read-through before anything publishes. The graph is what makes the quality gate real — a bare loop that grades its own homework just tells you it's done.
 
-**Steps to copy:** draft → evaluate with a written rubric → branch on pass/fail → fail path returns rubric notes to the draft step → pass path continues to publish prep → human checkpoint before anything goes live. The rubric is the whole trick — I set mine up following [the eval harness guide](/posts/ai-eval-harnesses-non-engineers/), no engineering degree required.
+**Steps to copy:** draft → evaluate with a written rubric → branch on pass/fail → fail path returns rubric notes to the draft step → pass path continues to publish prep → human checkpoint before anything goes live. The rubric is the whole trick — I set mine up following [the eval harness guide](/posts/the-download-claude-inner-workings-openai-super-app/), no engineering degree required.
 
 ## Workflow 4: The lead-routing pipeline
 
@@ -69,7 +69,7 @@ On the first of the month, the graph pulls from your sources in parallel — ana
 
 ## When not to use any of this
 
-The five workflows above share a property: they *branch* or they *fan out*. If your task is "research this until it's right" or "write this until it's good," don't build a graph — a single loop with full context wins, as I found when [testing the loop-vs-graph decision](/posts/graphs-vs-looping-agent-workflow-decision/) on real work. The failure mode isn't picking wrong; it's building an orchestration masterpiece for a job one agent would have finished while you were still dragging nodes around.
+The five workflows above share a property: they *branch* or they *fan out*. If your task is "research this until it's right" or "write this until it's good," don't build a graph — a single loop with full context wins, as I found when [testing the loop-vs-graph decision](/posts/what-are-graphs-in-ai-plain-english/) on real work. The failure mode isn't picking wrong; it's building an orchestration masterpiece for a job one agent would have finished while you were still dragging nodes around.
 
 Start with one workflow, copy the shape exactly, and only then get creative. If you're starting from zero, [your first automation in 15 minutes](/posts/build-your-first-automation-in-15-minutes/) is the on-ramp.
 

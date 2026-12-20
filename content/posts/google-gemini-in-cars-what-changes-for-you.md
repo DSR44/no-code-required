@@ -27,7 +27,7 @@ faqs:
 
 Google just demoed Gemini looking through a car's front camera and describing the world in real time. And my first thought wasn't "cool tech" — it was "how long until this is in every car I can actually afford?"
 
-If you've been following Google's AI push, you know [Gemini has been everywhere](/posts/google-io-2026-free-ai-tools-for-beginners/) lately. Phones, browsers, search results, [Chrome itself](/posts/chrome-ai-browse-web-for-you/). But cars? That's a different game entirely. Because unlike your phone, a car is something you're locked inside for hours every week — and the way AI shows up there changes how you drive, not just how you search.
+If you've been following Google's AI push, you know [Gemini has been everywhere](/posts/github-is-not-scary-5-minute-intro/) lately. Phones, browsers, search results, [Chrome itself](/posts/meta-muse-spark-1-1-what-solo-builders-need-to-know/). But cars? That's a different game entirely. Because unlike your phone, a car is something you're locked inside for hours every week — and the way AI shows up there changes how you drive, not just how you search.
 
 ## What Google Actually Demoed
 
@@ -43,7 +43,7 @@ The camera feature grabbed headlines, but what actually matters more for daily d
 
 If you've ever tried to change your car's AC temperature while merging onto a highway, you know why this matters. Most car interfaces are terrible. Menus buried in touchscreens, buttons that do different things in different contexts. Saying "turn the AC to 68 and turn on the heated seats" and having it just work is a real quality-of-life upgrade.
 
-This isn't unique to Google — [voice AI has been improving across the board](/posts/voice-ai-what-gpt5-can-do-now/) — but embedding it directly into the car's operating system, rather than through your phone, makes it faster and more reliable. And if you've used [Gemini to edit videos by talking](/posts/gemini-omni-edit-videos-by-talking/), you already know how good the multimodal experience has gotten.
+This isn't unique to Google — [voice AI has been improving across the board](/posts/voice-ai-what-gpt5-can-do-now/) — but embedding it directly into the car's operating system, rather than through your phone, makes it faster and more reliable. And if you've used [Gemini to edit videos by talking](/posts/heygen-talking-head-video-no-camera/), you already know how good the multimodal experience has gotten.
 
 ## The Android Halo Connection
 

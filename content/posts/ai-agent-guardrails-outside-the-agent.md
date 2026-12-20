@@ -1,7 +1,7 @@
 ---
 title: "Build AI Agent Guardrails Outside the Agent Without Code"
 date: 2026-11-26
-draft: false
+draft: true
 description: "Nvidia put agent guardrails on separate hardware because agents can't police themselves. Here's how to build that outside-the-agent safety layer at your scale."
 tags: ["AI agents", "Nvidia", "AI security", "automation"]
 categories: ["tools"]

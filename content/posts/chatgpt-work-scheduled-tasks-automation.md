@@ -64,7 +64,7 @@ If you send weekly status updates to clients, this saves you an hour every Frida
 **3. Competitor monitor (daily, 10am)**
 "Check these five websites for new blog posts or product announcements. Summarize anything new. If nothing changed, say so briefly."
 
-Staying on top of your competitive landscape without manually checking sites every day. The AI reads the pages, compares to previous checks, and only reports what's actually new. This pairs well with [AI-powered research workflows](/posts/chatgpt-can-now-see-your-bank-account/) if you're tracking pricing or product changes.
+Staying on top of your competitive landscape without manually checking sites every day. The AI reads the pages, compares to previous checks, and only reports what's actually new. This pairs well with [AI-powered research workflows](/posts/openai-filed-to-go-public-what-that-means-for-chatgpt-users/) if you're tracking pricing or product changes.
 
 **4. Social media content ideas (daily, 7am)**
 "Look at trending topics in [your industry] on Reddit and X. Suggest three post ideas with hooks. Keep them short and conversational."

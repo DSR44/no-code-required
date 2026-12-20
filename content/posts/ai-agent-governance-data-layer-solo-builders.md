@@ -2,7 +2,7 @@
 title: "AI Agent Governance: Data Layer, Not the Prompt"
 hiddenInHomeList: true
 date: 2026-09-06
-draft: false
+draft: true
 description: "AI agent governance belongs in the data layer, not the prompt. Learn why enterprise architects are shifting controls to the data layer — no code required."
 tags: ["AI agents", "AI security", "automation", "data"]
 categories: ["tools"]

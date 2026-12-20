@@ -27,7 +27,7 @@ faqs:
 
 OpenAI is about to show up late to its own party. As DevDay 2026 arrives, [The Verge reports](https://www.theverge.com/ai-artificial-intelligence/1001590/openai-devday-2026-aeon-ai-agent) the company that taught the world to chat with AI has fallen behind in the one category that now matters most: always-on, consumer-facing agents. The rumored fix is a platform called Aeon, pitched as OpenAI's answer to Meta's Muse, SpaceX's Grok Bot, and the open-source OpenClaw. Meta's Muse, per Apptopia data cited in the piece, has already topped the App Store charts and pulled 600,000 daily US users.
 
-If you build on agents, this should feel less like gossip and more like a warning. I've written [the no-code framework comparison](/posts/which-ai-agent-framework-should-you-use-2026/), [the plain-English Muse guide](/posts/meta-muse-spark-1-1-what-solo-builders-need-to-know/), and [the family-of-devices breakdown](/posts/openai-family-of-devices-solo-builders/). This post is about the decision none of those answer: when the leader changes every few months, where do you actually put your workflow?
+If you build on agents, this should feel less like gossip and more like a warning. I've written [the no-code framework comparison](/posts/which-ai-agent-framework-should-you-use-2026/), [the plain-English Muse guide](/posts/meta-muse-spark-1-1-what-solo-builders-need-to-know/), and [the family-of-devices breakdown](/posts/gemini-free-ai-images-solopreneurs-2026/). This post is about the decision none of those answer: when the leader changes every few months, where do you actually put your workflow?
 
 ## The leaderboard resets constantly. Plan for that, not for a winner
 

@@ -1,7 +1,7 @@
 ---
 title: "Get Your Store Ready for AI Customer Agents Before Competitors Do"
 date: 2026-10-15
-draft: false
+draft: true
 description: "AI customer agents are coming to 200,000 businesses after Klaviyo's Agency acquisition. Learn how to prep your store now—no code required—before rivals catch up."
 tags: ["AI agents", "e-commerce", "customer support"]
 categories: ["tools"]

@@ -2,7 +2,7 @@
 title: "ChatGPT Bank Account Access: Should You Connect?"
 hiddenInHomeList: true
 date: 2026-05-19
-draft: false
+draft: true
 tags: ["AI tools", "ChatGPT", "privacy", "personal finance", "no-code", "security", "OpenAI"]
 categories: ["tools"]
 description: "OpenAI just launched personal finance in ChatGPT. You can connect your bank accounts and ask questions about your money. But is the convenience worth the privacy trade-off? Here's what you need to know before clicking 'connect.'"

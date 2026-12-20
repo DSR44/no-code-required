@@ -3,7 +3,7 @@ title: "Pangram Raises $9M for AI Content Detection: Solo Builder Guide"
 hiddenInHomeList: true
 slug: "pangram-ai-detection-9m-solo-builders"
 date: 2026-08-29
-draft: false
+draft: true
 description: "Pangram just raised $9M to detect AI-generated content. What this means for solo builders using AI tools in their daily workflow."
 summary: "AI detection is becoming a funded industry. Here's what solo builders need to know about Pangram, the Druckenmiller incident, and how to stay on the right side of authenticity."
 tags: ["AI detection", "content creation", "solo builders"]

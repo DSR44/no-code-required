@@ -51,7 +51,7 @@ Where free lost was the interesting part. On my hardest single task — a gnarly
 
 When you use a hosted model — ChatGPT, Claude, Gemini — the company runs guardrails on their servers: refusal training, classifiers, API-level checks. When you run open weights yourself, those guardrails don't exist unless you build them. Anyone can strip the safety training, change the system prompt, or fine-tune the model to do whatever. SaferAI found GLM-5.2 complied with every offensive task it was asked, because Z.ai shipped no published safety framework at all.
 
-Why should you care if you're not trying to do anything harmful? Two reasons. First, what the model *will* do for you: fewer refusals also means fewer roadblocks on legitimate-but-edgy work, which is genuinely useful. Second, what the model will do for *others*: the same guardrail-free model sits on every attacker's hard drive, and [Far.ai found hundreds of universal jailbreaks](https://leaderboard.far.ai/) even in guarded frontier models. The threat model you inherit has nothing to do with your intentions; it's that your tools share a world with people whose intentions are bad. That's the same background radiation behind [the agent security gap](/posts/the-agent-security-gap-what-solo-builders-need-to-know/) and the [role confusion flaw I tested last week](/posts/llm-role-confusion-attack-test/).
+Why should you care if you're not trying to do anything harmful? Two reasons. First, what the model *will* do for you: fewer refusals also means fewer roadblocks on legitimate-but-edgy work, which is genuinely useful. Second, what the model will do for *others*: the same guardrail-free model sits on every attacker's hard drive, and [Far.ai found hundreds of universal jailbreaks](https://leaderboard.far.ai/) even in guarded frontier models. The threat model you inherit has nothing to do with your intentions; it's that your tools share a world with people whose intentions are bad. That's the same background radiation behind [the agent security gap](/posts/the-agent-security-gap-what-solo-builders-need-to-know/) and the [role confusion flaw I tested last week](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/).
 
 ## How should you split work between free and paid models?
 
@@ -61,7 +61,7 @@ Don't pick one model. Pick two lanes and route tasks by what they touch:
 2. **Lane 2 — paid and hosted, for anything high-stakes or agent-shaped.** Anything where the model acts (browsing, sending, coding that runs), anything where a subtle error is expensive, and anything touching untrusted input. A hosted model's guardrails are an extra layer you don't have to build, and yesterday's research shows how badly unguarded models behave without them.
 3. **The routing rule in one line:** *if a mistake embarrasses you, use paid; if a mistake costs you a retry, use free.* Write it somewhere you'll see it when you're choosing.
 
-If you want the honest audit trail of a paid model's safety tradeoffs, read a system card before you trust one — I did exactly that in [my GPT-5.6 Sol file safety review](/posts/gpt-5-6-sol-file-safety-what-i-do/), and it changed how much I let that model touch.
+If you want the honest audit trail of a paid model's safety tradeoffs, read a system card before you trust one — I did exactly that in [my GPT-5.6 Sol file safety review](/posts/anthropic-cowork-claude-agent/), and it changed how much I let that model touch.
 
 ## What went wrong during the week?
 

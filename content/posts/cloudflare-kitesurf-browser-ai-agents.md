@@ -2,7 +2,7 @@
 title: "Cloudflare Kitesurf: AI Browser for Solo Builders, No Code Required"
 hiddenInHomeList: true
 date: 2026-08-21
-draft: false
+draft: true
 description: "Cloudflare Kitesurf is a browser built for AI agents, not humans. Here's what solo builders need to know about this new headless browser."
 tags: ["AI agents", "Cloudflare", "automation", "browser", "no-code"]
 categories: ["tools"]

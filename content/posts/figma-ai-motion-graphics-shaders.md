@@ -39,7 +39,7 @@ Let me be honest about what I expected. I expected another round of developer-fo
 
 ## Why this matters if you're not a designer
 
-Here's the thing about Figma that most people outside the design world don't realize: it's already being used by non-designers for everything from [building landing pages](/posts/build-a-tool-that-actually-does-something/) to creating social media graphics to prototyping app ideas. The barrier was always "I can design the static thing, but I can't make it move or look polished." Motion and Shaders remove that barrier.
+Here's the thing about Figma that most people outside the design world don't realize: it's already being used by non-designers for everything from [building landing pages](/posts/ai-agents-explained-what-tool-calling-actually-means/) to creating social media graphics to prototyping app ideas. The barrier was always "I can design the static thing, but I can't make it move or look polished." Motion and Shaders remove that barrier.
 
 Think about what you actually need as a solo creator or small business owner:
 - A hero animation for your landing page that doesn't look like a template
@@ -51,7 +51,7 @@ Previously, you'd need to learn After Effects for motion, use a separate tool fo
 
 ## Code layers: the one feature that's NOT for beginners (yet)
 
-I want to be straight with you about code layers, because the headlines make it sound more accessible than it is. Code layers let you clone repositories, generate new directions with Figma's agent, and sync changes back to code — all from the Figma Design canvas. This is powerful if you're working with a developer or if you've used [AI coding agents](/posts/cursor-sdk-building-apps-non-developers/) before. If you've never touched a codebase, this one will wait. But it signals where Figma is heading: a single canvas where design and code coexist, which eventually benefits everyone.
+I want to be straight with you about code layers, because the headlines make it sound more accessible than it is. Code layers let you clone repositories, generate new directions with Figma's agent, and sync changes back to code — all from the Figma Design canvas. This is powerful if you're working with a developer or if you've used [AI coding agents](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) before. If you've never touched a codebase, this one will wait. But it signals where Figma is heading: a single canvas where design and code coexist, which eventually benefits everyone.
 
 ## Figma Weave: the bigger play
 

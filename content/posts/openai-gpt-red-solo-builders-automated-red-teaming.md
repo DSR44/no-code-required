@@ -2,7 +2,7 @@
 title: "OpenAI’s AI Hacker Attacks Models: Lessons for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-05
-draft: false
+draft: true
 description: "OpenAI's AI hacker attacked its own models—here's what the findings reveal about security risks and practical lessons solo builders can apply today."
 tags: ["OpenAI", "AI agents", "AI security", "prompt injection"]
 categories: ["tools"]

@@ -35,7 +35,7 @@ Here's the thing about government model approvals: they only affect companies th
 
 This doesn't mean open source is completely unregulated. But it does mean the practical bottleneck that's trapping GPT 5.6 and Mythos doesn't apply the same way. While frontier models sit in regulatory limbo, open-source models keep improving on their own timeline.
 
-Meta's Llama 4 is already competitive with GPT-4o on most tasks. Mistral's models are powering [tools like Cursor](/posts/cursor-composer-2-5-free-claude-killer/) that non-coders use every day. And DeepSeek's open-weight models have been downloaded millions of times — no government approval required.
+Meta's Llama 4 is already competitive with GPT-4o on most tasks. Mistral's models are powering [tools like Cursor](/posts/claude-sonnet-5-agents-solo-builders/) that non-coders use every day. And DeepSeek's open-weight models have been downloaded millions of times — no government approval required.
 
 ## Why this matters if you're not a developer
 
@@ -63,7 +63,7 @@ In my [model-agnostic strategy post](/posts/not-about-anthropic-vs-openai-anymor
 
 **Step 3: Use Make.com or Zapier to create model-switching logic.** Both platforms let you route tasks to different AI providers based on conditions. Set up a simple flow: try Claude first, fall back to GPT, fall back to Llama. Your [client follow-ups](/posts/automate-client-follow-ups-no-code/) never stop working, no matter what the government does.
 
-**Step 4: Keep your prompts and data portable.** This was true before the government got involved, and it's even more true now. Your [automation pipeline](/posts/my-automation-pipeline/) should work with any model. If you've hardcoded "use GPT-4o" into every workflow, you're one regulatory decision away from a rebuild.
+**Step 4: Keep your prompts and data portable.** This was true before the government got involved, and it's even more true now. Your [automation pipeline](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) should work with any model. If you've hardcoded "use GPT-4o" into every workflow, you're one regulatory decision away from a rebuild.
 
 ## The pricing angle nobody's discussing
 

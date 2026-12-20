@@ -1,7 +1,7 @@
 ---
 title: "How to Check Your Work Against the Brief Before You Ship"
 date: 2026-12-17
-draft: false
+draft: true
 description: "Flow Engineering raised $750M to make AI align CAD drawings with requirements. Here's the 20-minute spec-alignment check for your own non-CAD work."
 tags: ["AI tools", "workflow", "quality", "no-code"]
 categories: ["tools"]

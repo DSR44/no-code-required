@@ -2,7 +2,7 @@
 title: "What Solo Builders Can Copy From ChatGPT Teen Safety | No Code"
 hiddenInHomeList: true
 date: 2026-08-19
-draft: false
+draft: true
 description: "I break down ChatGPT's teen safety features and show you how solo builders can implement similar protections. Practical steps with real tools you can use today."
 tags: ["AI tools", "OpenAI", "ChatGPT", "no-code", "solo builders"]
 categories: ["tools"]

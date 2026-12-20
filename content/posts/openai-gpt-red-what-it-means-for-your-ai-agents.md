@@ -2,7 +2,7 @@
 title: "OpenAI's GPT-Red: The AI Super-Hacker and What It Means for You"
 hiddenInHomeList: true
 date: 2026-09-05
-draft: false
+draft: true
 description: "OpenAI's GPT-Red AI super-hacker can find and exploit vulnerabilities in minutes. Here's what the evidence says—and what it means for your security."
 tags: ["AI agents", "AI security", "OpenAI", "prompt injection"]
 categories: ["tools"]

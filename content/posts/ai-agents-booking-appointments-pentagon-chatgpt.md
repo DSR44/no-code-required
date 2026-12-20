@@ -3,7 +3,7 @@ title: "AI Agents Book Appointments and Pentagon Uses ChatGPT"
 hiddenInHomeList: true
 slug: "ai-agents-booking-appointments-pentagon-chatgpt"
 date: 2026-09-01
-draft: false
+draft: true
 description: "This week in AI: ChatGPT can now log into websites for you, the military has custom AI chatbots, and a Microsoft exec is tired of AI slop."
 summary: "ChatGPT's new Work agent signs into websites autonomously, the Pentagon deploys custom ChatGPT and Grok, and even Microsoft's Office chief is calling out AI slop at work."
 tags: ["AI news", "ChatGPT", "Pentagon", "AI agents", "weekly round-up"]

@@ -43,7 +43,7 @@ They also launched Zapier Canvas, a visual builder for mapping workflows before 
 
 ## What did Make change in 2026?
 
-Make Agents is the headline move — the ability to build AI agents that make decisions inside your workflows, not just execute pre-set steps. Instead of "if this, then that," you describe a goal and the agent figures out the steps. For solopreneurs handling [customer messages](/posts/ai-handle-customer-messages-solopreneur/) or [client follow-ups](/posts/automate-client-follow-ups-no-code/), that's a real upgrade.
+Make Agents is the headline move — the ability to build AI agents that make decisions inside your workflows, not just execute pre-set steps. Instead of "if this, then that," you describe a goal and the agent figures out the steps. For solopreneurs handling [customer messages](/posts/local-llms-on-your-laptop-2026/) or [client follow-ups](/posts/automate-client-follow-ups-no-code/), that's a real upgrade.
 
 Error handling got an overhaul too. Debugging in Make used to demand patience and a tolerance for technical logs. Now you get inline explanations and suggested fixes — not quite Zapier-level clarity, but close.
 
@@ -89,7 +89,7 @@ Zapier still has more integrations — 8,000+ versus Make's 3,000+. But Make oft
 - You plan to scale your automations as your business grows
 - You think visually and want to see your entire system at a glance
 
-**Or do what I do:** Use both. [My automation pipeline](/posts/my-automation-pipeline/) uses Zapier for simple client-facing workflows (because it's rock-solid and I don't have to think about it) and Make for complex internal automations (because it's more powerful and cheaper at scale). There's no rule that says you have to pick one.
+**Or do what I do:** Use both. [My automation pipeline](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) uses Zapier for simple client-facing workflows (because it's rock-solid and I don't have to think about it) and Make for complex internal automations (because it's more powerful and cheaper at scale). There's no rule that says you have to pick one.
 
 Zapier is still the easiest on-ramp. Make is still the better long-term play. In 2026, Make's AI agent capabilities and aggressive pricing make it the stronger default recommendation for anyone willing to spend an afternoon learning the interface.
 

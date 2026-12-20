@@ -2,7 +2,7 @@
 title: "Is Brave Still Private? What AI Users Need to Know"
 hiddenInHomeList: true
 date: 2026-05-25
-draft: false
+draft: true
 description: "Brave was supposed to be the privacy browser. Here's what actually happened and what to use instead if you work with AI tools."
 tags: ["privacy", "tools", "no-code", "browser"]
 categories: ["tools"]

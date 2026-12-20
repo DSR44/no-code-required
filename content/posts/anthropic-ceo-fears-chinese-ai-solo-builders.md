@@ -2,7 +2,7 @@
 title: "Anthropic CEO’s Chinese AI Warning for Builders"
 hiddenInHomeList: true
 date: 2026-08-20
-draft: false
+draft: true
 description: "Anthropic's CEO issued a stark Chinese AI warning. Learn what it means for builders, the data behind it, and how to prepare—straight, evidence-based analysis."
 tags: ["AI tools", "Anthropic", "no-code", "solo builders", "AI models"]
 categories: ["tools"]

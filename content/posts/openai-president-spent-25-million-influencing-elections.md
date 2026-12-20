@@ -3,7 +3,7 @@ title: "OpenAI's President Spent $25M Influencing Elections"
 hiddenInHomeList: true
 slug: "openai-president-spent-25-million-influencing-elections"
 date: 2026-09-02
-draft: false
+draft: true
 description: "Greg Brockman is spending $25M on elections while consolidating power at OpenAI. Here's what the evidence reveals about the president's political ambitions."
 summary: "OpenAI's president Greg Brockman gave $25M to a pro-AI super PAC that's now running ads in battleground states. Meanwhile, he's consolidating power inside OpenAI as Altman's second-in-command."
 tags: ["OpenAI", "AI politics", "solo builders", "data centers"]

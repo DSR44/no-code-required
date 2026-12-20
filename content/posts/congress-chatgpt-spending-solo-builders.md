@@ -1,7 +1,7 @@
 ---
 title: "Congress’ ChatGPT Budget Sparks 30-Day AI Bake-Off Insights"
 date: 2026-10-02
-draft: false
+draft: true
 description: "Congress spent 90% of its AI budget on ChatGPT and just 7% on Claude. See how a 30-day AI bake-off reveals which models actually earn your trust—and budget."
 tags: ["OpenAI", "ChatGPT", "Anthropic", "AI tools", "no-code", "solo business"]
 categories: ["tools"]

@@ -1,7 +1,7 @@
 ---
 title: "How to Let an AI Agent Trade Without Handing Over the Keys"
 date: 2026-11-05
-draft: false
+draft: true
 description: "Discover how to let an AI agent trade on Binance without handing over full API keys or custody — no-code setup, clear limits, and real control. Evidence-based guide."
 tags: ["AI tools", "AI agents", "no-code", "automation"]
 categories: ["tools"]

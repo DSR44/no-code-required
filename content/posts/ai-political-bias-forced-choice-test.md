@@ -1,7 +1,7 @@
 ---
 title: "I Tested AI Models for Political Bias — My 20-Minute Check"
 date: 2026-11-02
-draft: false
+draft: true
 description: "A new study found forced-choice AI answers split 92% vs 97% by party. I ran the same test on my own AI stack — here's the 20-minute check you can run today."
 tags: ["AI research", "AI bias", "ChatGPT", "Grok", "elections"]
 categories: ["ai-news"]

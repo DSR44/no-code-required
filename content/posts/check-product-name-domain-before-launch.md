@@ -1,7 +1,7 @@
 ---
 title: "Verify Rival Ownership of Your Product Name Before Launch"
 date: 2026-12-07
-draft: false
+draft: true
 description: "Musk's xAI owns dot.com, which now redirects to Grok, right as OpenAI launched Dots. Here's the 20-minute name check I run before any launch."
 tags: ["naming", "launch", "no-code", "branding"]
 categories: ["tools"]

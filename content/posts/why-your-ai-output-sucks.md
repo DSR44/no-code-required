@@ -2,7 +2,7 @@
 title: "Why Your AI Output Sucks (It's Not the AI)"
 hiddenInHomeList: true
 date: 2026-05-28
-draft: false
+draft: true
 description: "Bad AI writing usually isn't the model's fault. It's your prompt, context, and workflow. Here's what actually fixes generic output."
 tags: ["AI tools", "prompting", "ChatGPT", "Claude", "productivity", "writing"]
 categories: ["tools"]

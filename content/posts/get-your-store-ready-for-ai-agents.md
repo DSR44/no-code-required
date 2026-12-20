@@ -25,11 +25,11 @@ faqs:
 
 {{< audio src="/audio/get-your-store-ready-for-ai-agents.mp3" >}}
 
-Amazon [blocked Meta's agent from its store](/posts/meta-muse-blocked-amazon-agentic-shopping/). Adidas reportedly did the same. Shopify went the other way and opened the checkout.
+Amazon [blocked Meta's agent from its store](/posts/meta-muse-spark-1-1-what-solo-builders-need-to-know/). Adidas reportedly did the same. Shopify went the other way and opened the checkout.
 
 As of late September, browser-based AI agents can complete purchases on Shopify merchant sites, not just browse and fill a cart. Three WebMCP tools do the work: get_checkout, update_checkout, and complete_checkout. The agent reads the checkout, changes the address or delivery option, and places the order after the buyer authorizes it, [TechCrunch reported](https://techcrunch.com/2026/09/28/shopify-opens-checkout-to-browser-based-ai-agents/).
 
-I've written about [how agents use your browser](/posts/webmcp-web-standard-ai-agents-browser/) and [the fight over agentic commerce](/posts/doordash-cli-agentic-commerce-solo-builders/). This post is the merchant's side: if you sell anything online, an agent may soon be the one clicking buy, and your store needs to survive that.
+I've written about [how agents use your browser](/posts/how-ai-calls-other-tools/) and [the fight over agentic commerce](/posts/get-your-store-ready-for-ai-agents/). This post is the merchant's side: if you sell anything online, an agent may soon be the one clicking buy, and your store needs to survive that.
 
 ## What actually changed for Shopify stores?
 

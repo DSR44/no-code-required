@@ -27,7 +27,7 @@ faqs:
 
 Anthropic just found something inside Claude that nobody expected — a hidden layer of "words" the model uses to think, but never shows you. If you build with AI tools, this changes more than you'd expect.
 
-I covered the initial J-space discovery [when it first broke](/posts/what-anthropics-claude-discovery-actually-means-solo-builders/) — what it is, how Anthropic found it, and why the MIT Technology Review called mechanistic interpretability one of 2026's [breakthrough technologies](https://www.technologyreview.com/2026/07/13/1140343/what-anthropics-latest-ai-discovery-does-and-doesnt-show/). That post was the "what." This one is the "so what." Because the real question isn't whether Anthropic found something cool — it's what you should actually do differently on Monday morning.
+I covered the initial J-space discovery [when it first broke](/posts/claude-world-models-solo-builders-practical-guide/) — what it is, how Anthropic found it, and why the MIT Technology Review called mechanistic interpretability one of 2026's [breakthrough technologies](https://www.technologyreview.com/2026/07/13/1140343/what-anthropics-latest-ai-discovery-does-and-doesnt-show/). That post was the "what." This one is the "so what." Because the real question isn't whether Anthropic found something cool — it's what you should actually do differently on Monday morning.
 
 ## What J-space actually does (the 30-second version)
 

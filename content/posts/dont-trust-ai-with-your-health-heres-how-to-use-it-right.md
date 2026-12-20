@@ -1,7 +1,7 @@
 ---
 title: "How to Use AI for Health Advice Safely"
 date: 2026-06-10
-draft: false
+draft: true
 description: "Discover how to use AI for health advice safely: evidence-based tips to spot risks, verify chatbot answers, and protect your health—no code required."
 tags: ["AI tools", "health", "ChatGPT", "no-code"]
 categories: ["tools"]

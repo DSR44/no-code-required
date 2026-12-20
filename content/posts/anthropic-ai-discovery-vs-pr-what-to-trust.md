@@ -24,7 +24,7 @@ faqs:
 
 Anthropic keeps telling you its AI is more sophisticated than you think. It [built Cowork to organize your files](/posts/anthropic-cowork-claude-agent/), found a hidden reasoning layer called J-space inside Claude, and warned the government its own models posed a cybersecurity risk. Then the government shut two of its models down anyway. If you're running your business on Claude — for [automations](/posts/build-your-first-automation-in-15-minutes/), [agent workflows](/posts/ai-agents-explained-what-tool-calling-actually-means/), or daily research — you need to separate what Anthropic has actually proven from what it wants you to believe.
 
-I've covered [the J-space discovery](/posts/anthropic-claude-j-space-hidden-reasoning-solo-builders/), the [practical implications](/posts/what-anthropics-claude-discovery-actually-means-solo-builders/), and the [regulatory fallout](/posts/ai-model-regulation-changes-solo-builders/) across multiple posts. This one is about the pattern underneath all of it. Because when I step back and look at what Anthropic has done over the past six months, the pattern is more interesting — and more useful — than any single announcement.
+I've covered [the J-space discovery](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/), the [practical implications](/posts/claude-world-models-solo-builders-practical-guide/), and the [regulatory fallout](/posts/ai-model-regulation-changes-solo-builders/) across multiple posts. This one is about the pattern underneath all of it. Because when I step back and look at what Anthropic has done over the past six months, the pattern is more interesting — and more useful — than any single announcement.
 
 ## The pattern: Anthropic announces, then reality checks
 
@@ -62,7 +62,7 @@ After tracking this pattern for six months, here's what shifted for me:
 
 **I verify everything twice.** Not because Claude is bad — it's genuinely excellent at [many tasks](/posts/the-tools-i-actually-use-every-day/). But the J-space research proved that confident-sounding output can hide wrong reasoning. For anything client-facing or financially meaningful, I run a second prompt: "What assumptions are you making? What would make this wrong?"
 
-**I stopped waiting for next-gen models.** The tools available right now — Claude Opus 4, GPT 5.5, Gemini 2.5 — handle virtually every solo builder use case. If you're hitting a limitation, it's probably your [prompt engineering](/posts/why-your-ai-output-sucks/) or workflow design, not model capability. Stop waiting for Fable 5 or GPT 5.6 to save you.
+**I stopped waiting for next-gen models.** The tools available right now — Claude Opus 4, GPT 5.5, Gemini 2.5 — handle virtually every solo builder use case. If you're hitting a limitation, it's probably your [prompt engineering](/posts/how-to-build-first-ai-workflow-online-business/) or workflow design, not model capability. Stop waiting for Fable 5 or GPT 5.6 to save you.
 
 **I diversified providers.** Not as a backup strategy, but because different models genuinely have different strengths. Use [Zapier](/posts/zapier-pricing-2026-what-you-pay/) or [Make](/posts/make-com-pricing-2026-free-plan/) to route tasks to whichever model is available and best suited. This isn't paranoia — it's just good architecture.
 

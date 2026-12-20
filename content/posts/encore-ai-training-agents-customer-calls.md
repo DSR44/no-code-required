@@ -3,7 +3,7 @@ title: "Encore AI's $30M Raise: Lessons for Solo Builders Using AI"
 hiddenInHomeList: true
 slug: "encore-ai-training-agents-customer-calls"
 date: 2026-08-31
-draft: false
+draft: true
 description: "Encore AI just raised $30M to train AI agents on recorded customer calls. Here's why this matters for solo builders using AI in their workflows."
 summary: "Encore AI mines your top performers' calls and trains AI agents to replicate them. The $30M raise signals a shift from AI-as-cost-cutting to AI-as-revenue-generation."
 tags: ["AI agents", "customer service", "solo builders", "voice AI"]

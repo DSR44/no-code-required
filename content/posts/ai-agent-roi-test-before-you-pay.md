@@ -1,7 +1,7 @@
 ---
 title: "How I Tested Whether OpenAI&#39;s $100 AI Agent Is Worth It"
 date: 2026-12-04
-draft: false
+draft: true
 description: "OpenAI's Dots puts an AI agent behind a $100/month paywall. Before you pay, run the 20-minute time audit that tells you if it's worth it."
 tags: ["OpenAI", "AI agents", "subscriptions", "productivity"]
 categories: ["tools"]

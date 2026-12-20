@@ -63,13 +63,13 @@ Background noise is the big one. In a coffee shop or with music playing, transcr
 
 Long-form voice dictation loses structure past a few paragraphs. Outline a blog post by voice, sure, but typing is still more reliable for anything substantial.
 
-Privacy deserves real thought. Voice conversations process in real time, which means audio goes to OpenAI's servers. If you're discussing sensitive business information, [the privacy implications](/posts/chatgpt-security-simple-guide/) of always-on voice AI are real and under-discussed.
+Privacy deserves real thought. Voice conversations process in real time, which means audio goes to OpenAI's servers. If you're discussing sensitive business information, [the privacy implications](/posts/heygen-video-translation-global-audiences/) of always-on voice AI are real and under-discussed.
 
 And voice cloning: the better voice AI gets, the easier convincing deepfakes become. OpenAI has safeguards; the broader ecosystem mostly doesn't.
 
 ## How does GPT-5's voice compare to Google and Claude?
 
-OpenAI is ahead on real-time voice conversation. Google's [Gemini Spark](/posts/google-ai-ultra-plan-100-dollars/) is building something different: a voice agent wired into your email, calendar, and documents rather than a general-purpose assistant. The approaches complement each other more than they compete. Anthropic's Claude has voice capabilities but hasn't pushed real-time conversation; its strength is [reasoning and analysis](/posts/cursor-composer-2-5-free-claude-killer/). Mistral's Voxtral models compete directly with OpenAI's stack, targeting enterprise use cases with a similar split of transcription, translation, and conversation. The enterprise market is just getting started.
+OpenAI is ahead on real-time voice conversation. Google's [Gemini Spark](/posts/google-ai-ultra-plan-100-dollars/) is building something different: a voice agent wired into your email, calendar, and documents rather than a general-purpose assistant. The approaches complement each other more than they compete. Anthropic's Claude has voice capabilities but hasn't pushed real-time conversation; its strength is [reasoning and analysis](/posts/claude-sonnet-5-agents-solo-builders/). Mistral's Voxtral models compete directly with OpenAI's stack, targeting enterprise use cases with a similar split of transcription, translation, and conversation. The enterprise market is just getting started.
 
 ## What should a non-technical user do first?
 

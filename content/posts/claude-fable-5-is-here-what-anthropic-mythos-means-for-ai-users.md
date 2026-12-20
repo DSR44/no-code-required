@@ -90,6 +90,6 @@ A November report from METR documented that Anthropic uses its own Claude models
 
 ## Related reading
 
-- [Claude Opus 5 full review](https://www.nocoderequired.net/posts/claude-opus-5-is-here-what-close-to-fable-5-means-for-you/)
+- [Claude Opus 5 full review](https://www.nocoderequired.net/posts/anthropic-cowork-claude-agent/)
 - [Anthropic's recent AI ban explained](https://www.nocoderequired.net/posts/who-decides-when-ai-is-too-dangerous/)
 - [coping with AI model loss](https://www.nocoderequired.net/posts/claude-fable-ban-one-ai-model-risk/)

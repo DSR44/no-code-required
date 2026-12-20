@@ -2,7 +2,7 @@
 title: "Glow's $1.2B Endpoint Security Bet: What Solo Builders Should Know"
 hiddenInHomeList: true
 date: 2026-08-09
-draft: false
+draft: true
 description: "Glow raised $180M at a $1.2B valuation to secure AI on endpoints. Here's what solo builders running AI tools need to know."
 tags: ["AI tools", "cybersecurity", "startups", "no-code", "solo builders"]
 categories: ["tools"]

@@ -35,7 +35,7 @@ If you've been building with AI models and assumed you're stuck with NVIDIA GPUs
 
 Here's the citable version: LLMD is a free inference server from ZML, a 20-person Paris company that raised $20 million and whose founder (a former Zenly VP of Engineering, where Snapchat acquired the company for nine figures) says the server hits peak performance on NVIDIA, AMD, Google TPU, Apple Metal, and Intel Arc — sometimes faster than each chip's native stack. Yann LeCun has endorsed the project.
 
-Inference costs are quietly becoming the biggest expense for anyone running AI tools in production. We've covered free AI tools before — like how [Google I/O 2026 dropped free AI tools for beginners](/posts/google-io-2026-free-ai-tools-for-beginners/) — but those are consumer-facing. If you're building anything that processes prompts repeatedly, the inference bill adds up fast. And if you're locked into one hardware vendor, you're paying whatever they decide to charge. The [other free tools from startups we've covered](/posts/startup-free-cleaning-robot-training-data/) suggest a pattern: serious infrastructure, released free, monetized later.
+Inference costs are quietly becoming the biggest expense for anyone running AI tools in production. We've covered free AI tools before — like how [Google I/O 2026 dropped free AI tools for beginners](/posts/github-is-not-scary-5-minute-intro/) — but those are consumer-facing. If you're building anything that processes prompts repeatedly, the inference bill adds up fast. And if you're locked into one hardware vendor, you're paying whatever they decide to charge. The [other free tools from startups we've covered](/posts/ai-coding-agents-taught-robots-install-gpus/) suggest a pattern: serious infrastructure, released free, monetized later.
 
 ## What is LLMD, in plain language?
 
@@ -59,7 +59,7 @@ Practically: if you're building a side project that uses AI, you could run infer
 
 It's free right now, but it's not open source, and ZML plans to charge eventually. Morin's reasoning, in his own words: "I'd rather measure and then generate revenue where it is most effective without hindering my growth stupidly because I have been too greedy from the get-go."
 
-It's the playbook we've seen from [this free cleaning robot training data startup](/posts/startup-free-cleaning-robot-training-data/): give away the core product, build adoption, learn how people use it, then charge for premium features or enterprise support. ZML is running the same play at the infrastructure layer.
+It's the playbook we've seen from [this free cleaning robot training data startup](/posts/ai-coding-agents-taught-robots-install-gpus/): give away the core product, build adoption, learn how people use it, then charge for premium features or enterprise support. ZML is running the same play at the infrastructure layer.
 
 The cap table tells you who's paying attention. Backing from the founders of Docker and Hugging Face, plus Yann LeCun (now with AMI Labs). They raised $20 million with a team of 20 people, which means they can move without burning through runway.
 

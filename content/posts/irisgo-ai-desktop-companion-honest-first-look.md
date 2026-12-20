@@ -2,7 +2,7 @@
 title: "IrisGo Review: The AI Desktop Companion, No Code Required"
 hiddenInHomeList: true
 date: 2026-05-29
-draft: false
+draft: true
 description: "Discover IrisGo, the Andrew Ng-backed AI desktop companion that learns your workflows and automates them — no code required. Read our hands-on review."
 tags: ["AI tools", "desktop automation", "AI assistant"]
 categories: ["tools"]

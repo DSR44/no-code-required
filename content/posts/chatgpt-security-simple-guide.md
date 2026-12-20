@@ -2,7 +2,7 @@
 title: "Secure Your ChatGPT Account Using Hardware Security Keys"
 hiddenInHomeList: true
 date: 2026-05-25
-draft: false
+draft: true
 description: "OpenAI partnered with Yubico for hardware security keys. Here's what that means for keeping your ChatGPT account safe."
 tags: ["AI tools", "security", "chatgpt", "no-code", "privacy"]
 categories: ["tools"]

@@ -154,6 +154,6 @@ This is the kind of thing I talk about on [@manalbuilds](https://instagram.com/m
 
 ## Related reading
 
-- [AI tools changing how we build](https://www.nocoderequired.net/posts/whats-next-tools-2026/)
-- [building the web of AI](https://www.nocoderequired.net/posts/nonprofit-building-world-wide-web-ai-free-for-everyone/)
-- [tools that work while you sleep](https://www.nocoderequired.net/posts/build-a-tool-that-actually-does-something/)
+- [AI tools changing how we build](https://www.nocoderequired.net/posts/local-llms-on-your-laptop-2026/)
+- [building the web of AI](https://www.nocoderequired.net/posts/pixverse-439m-raise-solo-builders/)
+- [tools that work while you sleep](https://www.nocoderequired.net/posts/ai-agents-explained-what-tool-calling-actually-means/)

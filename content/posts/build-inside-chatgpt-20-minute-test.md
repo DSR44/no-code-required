@@ -1,7 +1,7 @@
 ---
 title: "Is Building in ChatGPT Worth It? Run This 20-Minute Test"
 date: 2026-12-06
-draft: false
+draft: true
 description: "OpenAI is turning ChatGPT into an app store. Before you rebuild your tool as a ChatGPT app, here's the 20-minute test I use to decide if it's worth it."
 tags: ["OpenAI", "ChatGPT", "no-code", "app distribution"]
 categories: ["tools"]

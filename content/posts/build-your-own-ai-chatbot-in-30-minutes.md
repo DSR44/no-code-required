@@ -1,7 +1,7 @@
 ---
 title: "Build your own AI chatbot in 30 minutes"
 date: 2026-05-09
-draft: false
+draft: true
 description: "Learn how to build a fully functional AI chatbot in 30 minutes—no coding required. Step-by-step guide with tools, prompts, and real results."
 tags: ["AI tools", "chatbot", "no-code", "tutorial", "productivity", "beginner"]
 categories: ["tools"]

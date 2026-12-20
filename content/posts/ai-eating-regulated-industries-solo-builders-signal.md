@@ -2,7 +2,7 @@
 title: "AI Talent Moves to Regulated Industries: Key Insights"
 hiddenInHomeList: true
 date: 2026-07-26
-draft: false
+draft: true
 description: "AI talent is leaving OpenAI and Anthropic for pharma, healthcare, and finance. Discover why regulated industries are winning and what it means for builders."
 tags: ["ai-startups", "regulated-industries", "solo-builders", "biotech", "AI-trends"]
 categories: ["tools"]

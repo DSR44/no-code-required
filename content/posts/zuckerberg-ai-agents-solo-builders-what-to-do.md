@@ -2,7 +2,7 @@
 title: "Zuckerberg's AI Agents: What Solo Builders Should Do Now"
 hiddenInHomeList: true
 date: 2026-08-26
-draft: false
+draft: true
 description: "Zuckerberg says everyone gets a personal AI agent within 5 years. See what the evidence actually shows—and 3 moves solo builders should make now."
 tags: ["AI tools", "no-code", "agents", "automation", "solo builders"]
 categories: ["tools"]

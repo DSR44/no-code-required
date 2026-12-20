@@ -1,7 +1,7 @@
 ---
 title: "Use Google&#39;s Free Gemini Agent Without Exceeding Quota"
 date: 2026-12-15
-draft: false
+draft: true
 description: "Google's Gemini Agent is now free, but it shares Gemini's compute limits. Here's the 20-minute plan to get real work done without burning your daily quota."
 tags: ["Gemini", "AI agents", "Google", "no-code"]
 categories: ["tools"]

@@ -24,11 +24,11 @@ faqs:
 
 Every AI workflow you've ever built — even the messy one — sits somewhere on the same evolutionary line: prompt → chain → loop → graph. Most people got stuck at the first stage and never learned why. The ones running serious solo operations didn't get better prompts. They changed the *shape* of their workflow.
 
-I've been rebuilding my own automation stack this year, and the pattern kept repeating: the prompt was never the problem. The problem was that a prompt has no memory of what happened two steps ago. If you've ever built a multi-step AI workflow and watched it confidently lose the plot halfway through, this post explains why — and where this whole thing is heading. (If you're brand new to stitching AI steps together, start with [my favorite lazy-genius AI workflows for solo creators](/posts/my-favorite-lazy-genius-ai-workflows-for-solo-creators/) to see the payoff first.)
+I've been rebuilding my own automation stack this year, and the pattern kept repeating: the prompt was never the problem. The problem was that a prompt has no memory of what happened two steps ago. If you've ever built a multi-step AI workflow and watched it confidently lose the plot halfway through, this post explains why — and where this whole thing is heading. (If you're brand new to stitching AI steps together, start with [my favorite lazy-genius AI workflows for solo creators](/posts/build-your-first-automation-in-15-minutes/) to see the payoff first.)
 
 ## Stage 1: The single prompt era
 
-One prompt, one answer. You type a request into ChatGPT or Claude, you get output, you copy it somewhere useful. That's it. It's genuinely powerful — the [one prompt that changed everything](/posts/the-one-prompt-that-changed-everything/) for a lot of people did more than any tool subscription they've paid for since.
+One prompt, one answer. You type a request into ChatGPT or Claude, you get output, you copy it somewhere useful. That's it. It's genuinely powerful — the [one prompt that changed everything](/posts/from-prompting-to-graphs-how-ai-workflows-evolved/) for a lot of people did more than any tool subscription they've paid for since.
 
 But a single prompt has three hard ceilings. It can't use your tools. It can't remember anything once the conversation ends. And it can't make a decision that changes what happens next. The moment your task needs more than one of those, you've outgrown prompting — and most real work needs all three.
 
@@ -42,7 +42,7 @@ Chains are linear, and that's both their charm and their ceiling. Every step run
 
 An agent loop changes the game: instead of a fixed sequence, you give the model tools and a goal, and *it* decides what to do next, checks the result, and keeps going. That's the "tool calling" concept behind every AI agent you've seen this year — worth understanding properly because it's now the default mental model ([what tool calling actually means, explained](/posts/ai-agents-explained-what-tool-calling-actually-means/)).
 
-Loops unlocked real capability — research agents, browser agents, agents that book things. They also unlocked a new failure mode that no one warns beginners about: the wander. An agent with ten tools and vague instructions will try seven of them, burn your tokens, and arrive somewhere you didn't want. Browser agents are the most visible example — they keep getting stuck mid-task, which is why so many people bounce off them entirely. I broke down [why browser agents get stuck and what to use instead](/posts/why-ai-browser-agents-keep-getting-stuck-and-what-solo-builders-can-use-instead/) if you've felt that pain.
+Loops unlocked real capability — research agents, browser agents, agents that book things. They also unlocked a new failure mode that no one warns beginners about: the wander. An agent with ten tools and vague instructions will try seven of them, burn your tokens, and arrive somewhere you didn't want. Browser agents are the most visible example — they keep getting stuck mid-task, which is why so many people bounce off them entirely. I broke down [why browser agents get stuck and what to use instead](/posts/get-your-store-ready-for-ai-agents/) if you've felt that pain.
 
 The loop gave the AI *freedom*. What it lacked was *boundaries*. That's the wall prompt-only systems hit: freedom without structure isn't autonomy, it's entropy.
 
@@ -62,7 +62,7 @@ Let me name the exact moment the wall appears, because it's the same for everyon
 
 Your chain works. Then requirements get slightly messy — "skip this step if the client already replied" or "if the draft scores below 7, redraft before sending." In a pure prompt chain, that logic has to live inside the prompt, written in English, hoped-for rather than enforced. By the fifth conditional, your prompt is a legal document and the model still misreads it weekly.
 
-The graph answer is almost boring: make the condition a literal edge in the map. A branch node that checks the reply status and routes left or right. Now the mess lives in the structure, where it's visible and testable, instead of inside prose the AI has to interpret every single run. This is also why agent orchestration became its own discipline — [one model controlling all the others](/posts/ai-orchestrators-one-model-controlling-all-the-others/) only works when someone designs the control structure deliberately.
+The graph answer is almost boring: make the condition a literal edge in the map. A branch node that checks the reply status and routes left or right. Now the mess lives in the structure, where it's visible and testable, instead of inside prose the AI has to interpret every single run. This is also why agent orchestration became its own discipline — [one model controlling all the others](/posts/its-not-about-anthropic-vs-openai-anymore/) only works when someone designs the control structure deliberately.
 
 ## What this means for your next workflow
 

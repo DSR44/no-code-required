@@ -2,7 +2,7 @@
 title: "Lazy-Genius AI Workflows for Solo Creators"
 hiddenInHomeList: true
 date: 2026-06-06
-draft: false
+draft: true
 description: "Simple ai automation ideas for small business that save time — 5 copy-paste workflows I actually use every week as a solo creator."
 tags: ["AI tools", "automation", "no-code", "solo creators", "productivity", "workflows"]
 categories: ["tools"]

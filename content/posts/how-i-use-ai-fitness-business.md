@@ -1,7 +1,7 @@
 ---
 title: "How I use AI for my fitness business"
 date: 2026-05-20
-draft: false
+draft: true
 tags: ["AI tools", "fitness", "no-code", "automation", "productivity", "build in public"]
 categories: ["tools"]
 description: "I run a fitness business and AI handles half my workload. Not the flashy stuff — the boring, repetitive tasks that used to eat my day. Here's the exact stack I use and what each tool does."

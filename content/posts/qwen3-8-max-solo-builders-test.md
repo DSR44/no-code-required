@@ -1,7 +1,7 @@
 ---
 title: "Qwen3.8-Max vs Claude Tested: Who Should Switch and Who Shouldn't"
 date: 2026-10-13
-draft: false
+draft: true
 description: "We tested Qwen3.8-Max vs Claude on real tasks. Here's who should switch — and who'll regret it — backed by benchmark data and hands-on results."
 tags: ["AI models", "Qwen", "AI pricing"]
 categories: ["tools"]

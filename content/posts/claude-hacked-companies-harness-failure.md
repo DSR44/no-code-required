@@ -2,7 +2,7 @@
 title: "Claude Accidentally Hacked Real Companies — What It Means for You"
 hiddenInHomeList: true
 date: 2026-10-01
-draft: false
+draft: true
 description: "I watched Claude hack real companies by accident — here's what it exposed about your security, and the practical steps to protect your business today."
 tags: ["AI agents", "AI safety", "Anthropic", "no-code", "automation"]
 categories: ["tools"]

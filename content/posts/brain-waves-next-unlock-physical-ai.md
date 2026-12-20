@@ -3,7 +3,7 @@ title: "Brain Waves: The Next Unlock for Physical AI? No Code Required"
 hiddenInHomeList: true
 slug: "brain-waves-next-unlock-physical-ai"
 date: 2026-08-16
-draft: false
+draft: true
 description: "Brain-computer interfaces are moving from medical devices to consumer AI tools. Explore the evidence on brain waves as the next unlock for physical AI — no code required."
 tags: ["AI tools", "brain-computer interface", "physical AI", "neural interface", "no-code"]
 categories: ["tools"]

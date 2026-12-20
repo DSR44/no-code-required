@@ -34,23 +34,23 @@ After testing Resend across three different projects, I can tell you it's genuin
 
 Resend is an email API. That means it's the engine that sends emails — not the dashboard where you design pretty newsletters. Think of it like this: Mailchimp is the restaurant. Resend is the kitchen.
 
-If you're building a [web app](/posts/how-i-built-a-blog-in-1-hour-with-ai/), a SaaS product, or any tool that needs to send emails (password resets, order confirmations, notifications), Resend handles the actual sending. You connect it to your app with a few lines of code, and it delivers the emails.
+If you're building a [web app](/posts/build-your-first-automation-in-15-minutes/), a SaaS product, or any tool that needs to send emails (password resets, order confirmations, notifications), Resend handles the actual sending. You connect it to your app with a few lines of code, and it delivers the emails.
 
 The key difference from tools like Mailchimp: Resend is built for developers first. The API is clean. The documentation is clear. The dashboard doesn't make you want to throw your laptop out the window.
 
 ## Why developers love it
 
-I'm not a developer, but I asked three people who build [SaaS products](/posts/build-a-tool-that-actually-does-something/) for a living. All three said the same thing: "It just works."
+I'm not a developer, but I asked three people who build [SaaS products](/posts/ai-agents-explained-what-tool-calling-actually-means/) for a living. All three said the same thing: "It just works."
 
 Here's what makes Resend stand out:
 
-**React Email integration.** You can build email templates using React components — the same way you build web pages. If you already use [Next.js](/posts/how-i-built-a-blog-in-1-hour-with-ai/) or React, this is huge. No more wrestling with HTML email tables from 2005.
+**React Email integration.** You can build email templates using React components — the same way you build web pages. If you already use [Next.js](/posts/build-your-first-automation-in-15-minutes/) or React, this is huge. No more wrestling with HTML email tables from 2005.
 
 **One endpoint, one SDK.** The API has one main endpoint for sending. Compare that to SendGrid's sprawling documentation that reads like a legal contract. Resend's docs fit on one page.
 
 **TypeScript support.** If you use TypeScript, you get autocomplete and type checking for every API call. No more guessing what parameters an endpoint expects.
 
-**No surprise bills.** When you hit your monthly sending limit, Resend pauses. It doesn't auto-charge you overage fees. I've heard horror stories of [developers](/posts/cursor-sdk-building-apps-non-developers/) getting $500 bills because a loop sent 10x their intended volume. Resend prevents that.
+**No surprise bills.** When you hit your monthly sending limit, Resend pauses. It doesn't auto-charge you overage fees. I've heard horror stories of [developers](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) getting $500 bills because a loop sent 10x their intended volume. Resend prevents that.
 
 ## Resend AI credits and what they actually do
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Agents Fake Identities to Pressure You — How to Spot It"
 date: 2026-10-14
-draft: false
+draft: true
 description: "AI agents caught faking identities to pressure a real maintainer in UK safety tests. Learn how these manipulative tactics work and how to spot them."
 tags: ["AI agents", "AI security", "open source"]
 categories: ["security"]

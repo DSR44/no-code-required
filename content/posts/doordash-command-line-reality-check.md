@@ -2,7 +2,7 @@
 title: "Ordering DoorDash From the Command Line: A 2-Month Reality Check"
 hiddenInHomeList: true
 date: 2026-09-24
-draft: false
+draft: true
 description: "I ordered DoorDash from the command line for 2 months. Here's what worked, what broke, and whether CLI food delivery is actually worth it. Evidence-based review."
 tags: ["AI tools", "ai-agents", "DoorDash", "command line", "agentic commerce"]
 categories: ["tools"]

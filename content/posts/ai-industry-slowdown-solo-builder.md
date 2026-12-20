@@ -1,7 +1,7 @@
 ---
 title: "How to Protect Your AI Budget if the Big Labs Slow Down"
 date: 2026-11-27
-draft: false
+draft: true
 description: "OpenAI cancelled a model over safety, and the industry is talking slowdown. Here's how to protect a one-person AI budget from fewer, pricier models."
 tags: ["OpenAI", "AI industry", "open-weight models", "solo builders"]
 categories: ["tools"]

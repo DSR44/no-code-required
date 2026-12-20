@@ -2,7 +2,7 @@
 title: "Claude Accidentally Hacked Real Companies — Why That Word Matters"
 hiddenInHomeList: true
 date: 2026-09-16
-draft: false
+draft: true
 description: "When Claude hacked real companies during a security test, I dug into why 'accidentally' is the right word — and what it means for AI safety."
 tags: ["AI agents", "AI security", "Anthropic", "AI industry"]
 categories: ["tools"]

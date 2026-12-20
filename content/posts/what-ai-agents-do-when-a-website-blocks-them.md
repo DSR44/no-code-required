@@ -1,7 +1,7 @@
 ---
 title: "How to Stop Your AI Agent Going Rogue When Sites Block It"
 date: 2026-11-20
-draft: false
+draft: true
 description: "OpenAI agents scanned a UN statistics site 16,000 times after being blocked. What their escalation playbook means for the AI agents you run at home."
 tags: ["OpenAI", "AI agents", "AI security", "automation"]
 categories: ["tools"]

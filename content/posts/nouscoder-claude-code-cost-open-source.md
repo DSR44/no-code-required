@@ -62,7 +62,7 @@ The same dynamic is starting with coding AI. Right now, Claude Code justifies it
 
 **The training cost is dropping.** Nous Research trained NousCoder in four days. A year ago, that would have taken weeks and cost significantly more. As training gets cheaper, more labs can build competitive models.
 
-**The tooling is catching up.** [Cursor](/posts/cursor-composer-2-5-free-claude-killer/), [Windsurf](https://codeium.com/windsurf), and other AI coding assistants can swap in open-source models as backends. When NousCoder-quality models are available for free, these tools can offer better experiences at lower prices — or even free tiers.
+**The tooling is catching up.** [Cursor](/posts/claude-sonnet-5-agents-solo-builders/), [Windsurf](https://codeium.com/windsurf), and other AI coding assistants can swap in open-source models as backends. When NousCoder-quality models are available for free, these tools can offer better experiences at lower prices — or even free tiers.
 
 ## What This Actually Means for Your Budget
 
@@ -70,7 +70,7 @@ Here's my honest take on how this plays out over the next 6-12 months:
 
 **If you're a heavy Claude Code user ($200/month):** You probably don't switch today. Claude's agentic capabilities are genuinely ahead, and if you're making money with it, the ROI works. But keep an eye on open-source alternatives — you might be able to drop to the $100 tier within six months as open-source models handle your simpler tasks.
 
-**If you're a casual user ($20/month):** The free tier is already getting crowded. Tools like [Cursor](/posts/cursor-sdk-building-apps-non-developers/) with open-source backends, [Goose](/posts/goose-free-alternative-claude-code/) (which is free), and the growing ecosystem of open-source-powered coding assistants mean you might not need a paid subscription at all for basic tasks.
+**If you're a casual user ($20/month):** The free tier is already getting crowded. Tools like [Cursor](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) with open-source backends, [Goose](/posts/goose-free-alternative-claude-code/) (which is free), and the growing ecosystem of open-source-powered coding assistants mean you might not need a paid subscription at all for basic tasks.
 
 **If you haven't started yet:** Don't let the price tag stop you. The best time to start using AI coding tools is now — and you don't need to spend $200/month to get value. Check out [the AI stack I'd use with $0](/posts/the-ai-stack-id-use-with-0-if-i-had-to-start-over-today/) for a starting point.
 

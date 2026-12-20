@@ -1,7 +1,7 @@
 ---
 title: "Defense-in-Depth for AI Test Environments: 5 Sandbox Escapes Prove It"
 date: 2026-10-06
-draft: false
+draft: true
 description: "AI sandbox escapes at OpenAI, Anthropic and Moonshot show the test rig is the new attack surface. The layered lockdown I run on my staging environments."
 tags: ["AI agents", "AI safety", "security", "no-code", "automation"]
 categories: ["tools"]

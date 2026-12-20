@@ -25,7 +25,7 @@ faqs:
 ---
 {{< audio src="/audio/nouscoder-14b-open-source-coding-model.mp3" >}}
 
-Something interesting happened in the AI coding world this year. Claude Code went from "cool demo" to "developers are posting screenshots of it building entire apps from a paragraph-long prompt." Google engineers are saying publicly that it replicated a year of their team's work in an hour. And at the same time, a small open-source lab called Nous Research quietly released a model that matches or beats several proprietary systems — trained in four days, on 48 GPUs, and released for free. If you're a solo builder watching [AI coding tools](/posts/cursor-sdk-building-apps-non-developers/) evolve and wondering whether you need to start budgeting $200 a month for Claude Code, this is the article you need to read.
+Something interesting happened in the AI coding world this year. Claude Code went from "cool demo" to "developers are posting screenshots of it building entire apps from a paragraph-long prompt." Google engineers are saying publicly that it replicated a year of their team's work in an hour. And at the same time, a small open-source lab called Nous Research quietly released a model that matches or beats several proprietary systems — trained in four days, on 48 GPUs, and released for free. If you're a solo builder watching [AI coding tools](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) evolve and wondering whether you need to start budgeting $200 a month for Claude Code, this is the article you need to read.
 
 ## The Claude Code Problem Nobody Talks About
 
@@ -59,7 +59,7 @@ Here's the part that stuck with me: Li compared the model's improvement to his o
 
 Let me cut through the technical details to what matters if you're running a business, building a product, or freelancing with AI tools.
 
-**The free tier of AI coding is getting serious.** Six months ago, if you wanted AI-assisted coding that could handle real complexity, you were paying for [Cursor](/posts/cursor-composer-2-5-free-claude-killer/), GitHub Copilot, or Claude Code. Now models like NousCoder — and the [open-source coding agents](/posts/goose-free-alternative-claude-code/) built on top of them — are closing the gap fast. You don't need to be an early adopter paying premium prices anymore.
+**The free tier of AI coding is getting serious.** Six months ago, if you wanted AI-assisted coding that could handle real complexity, you were paying for [Cursor](/posts/claude-sonnet-5-agents-solo-builders/), GitHub Copilot, or Claude Code. Now models like NousCoder — and the [open-source coding agents](/posts/goose-free-alternative-claude-code/) built on top of them — are closing the gap fast. You don't need to be an early adopter paying premium prices anymore.
 
 **Vendor lock-in is becoming optional.** When [Claude Fable got banned](/posts/claude-fable-ban-one-ai-model-risk/) and developers lost access to a model they'd built around, it was a wake-up call. Open-source models like NousCoder give you an escape hatch. You can build your workflow on a foundation that nobody can take away by changing their terms of service.
 
@@ -71,7 +71,7 @@ I'm not going to pretend NousCoder is a drop-in replacement for Claude Code righ
 
 But here's the trajectory to watch: NousCoder was trained in four days. The entire pipeline is open source. The next version will be better. And the version after that will be better still. Open-source AI models improve faster than proprietary ones because the entire research community can contribute.
 
-If you're a solo builder who's been on the fence about [investing in AI coding tools](/posts/ai-subscription-price-war-what-to-pay-for/), my advice is this: start experimenting with the free options now. Learn how to use models like NousCoder through tools like [Cursor](/posts/cursor-sdk-building-apps-non-developers/) or open-source agents. When the gap closes — and it will — you won't be starting from zero, and you won't be $2,400 poorer.
+If you're a solo builder who's been on the fence about [investing in AI coding tools](/posts/ai-subscription-price-war-what-to-pay-for/), my advice is this: start experimenting with the free options now. Learn how to use models like NousCoder through tools like [Cursor](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) or open-source agents. When the gap closes — and it will — you won't be starting from zero, and you won't be $2,400 poorer.
 
 ## How to Try NousCoder Today
 
@@ -79,7 +79,7 @@ You don't need to set up your own server to start exploring:
 
 1. **Hugging Face:** Download the model directly from [NousResearch/NousCoder-14B](https://huggingface.co/NousResearch/NousCoder-14B) and run it locally with [Ollama](https://ollama.ai/) or similar tools.
 2. **Cloud providers:** Several providers host open-source models — check [OpenRouter](https://openrouter.ai/) for access without self-hosting.
-3. **Coding agents:** Tools like [Goose](/posts/goose-free-alternative-claude-code/) and [Cursor](/posts/cursor-composer-2-5-free-claude-killer/) can integrate open-source models into their workflows.
+3. **Coding agents:** Tools like [Goose](/posts/goose-free-alternative-claude-code/) and [Cursor](/posts/claude-sonnet-5-agents-solo-builders/) can integrate open-source models into their workflows.
 
 The AI coding landscape is shifting faster than most people realize. Six months ago, paying $200/month for the best coding AI felt inevitable. Now it feels like a choice — and that's exactly how it should be.
 

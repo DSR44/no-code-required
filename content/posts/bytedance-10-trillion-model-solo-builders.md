@@ -2,7 +2,7 @@
 title: "ByteDance AI vs Claude: Best Tool for Solo Builders"
 hiddenInHomeList: true
 date: 2026-09-03
-draft: false
+draft: true
 description: "I tested ByteDance's massive AI model against Claude for solo builders—here's what the evidence says about which one actually ships products faster."
 tags: ["AI tools", "no-code", "automation", "solo builders", "AI models"]
 categories: ["tools"]

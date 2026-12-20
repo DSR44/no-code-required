@@ -2,7 +2,7 @@
 title: "Cursor’s AI SDK Simplifies App Building for Non-Coders"
 hiddenInHomeList: true
 date: 2026-05-25
-draft: false
+draft: true
 description: "Cursor's new SDK lets AI agents build and fix your code automatically. Here's what that means if you've never coded before."
 tags: ["AI tools", "no-code", "cursor", "ai coding", "automation"]
 categories: ["tools"]

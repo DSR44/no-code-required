@@ -3,7 +3,7 @@ title: "Meta Ray-Ban Glasses Now 'Pervert Glasses' — Meta Knows"
 hiddenInHomeList: true
 slug: "meta-ray-ban-pervert-glasses-privacy-crisis"
 date: 2026-09-01
-draft: false
+draft: true
 description: "Meta's AI smart glasses face 'pervert glasses' backlash, a hardware kill switch patent, and possible bans. Here's what solo builders should learn from this."
 summary: "Meta's Ray-Ban smart glasses are being called 'pervert glasses' worldwide. Meta just patented a hardware kill switch. Here's the privacy crisis and what it means for AI wearable builders."
 tags: ["Meta", "privacy", "smart glasses", "AI wearables", "solo builders"]

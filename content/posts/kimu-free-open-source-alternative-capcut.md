@@ -2,7 +2,7 @@
 title: "Kimu: Free Open-Source CapCut Alternative With AI"
 hiddenInHomeList: true
 date: 2026-05-21
-draft: false
+draft: true
 tags: ["AI tools", "no-code", "video editing", "open-source", "CapCut alternative"]
 categories: ["tools"]
 description: "CapCut sold your data. Kimu won't. Here's a free, open-source video editor with an AI copilot that actually works — and you can run it on your own machine."

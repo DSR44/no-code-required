@@ -1,7 +1,7 @@
 ---
 title: "How to Run Multiple AI Agents Without a Turf War | No Code"
 date: 2026-10-08
-draft: false
+draft: true
 description: "Anthropic put three agents on one project and got a turf war. The five rules I use to run multi-agent workflows without sabotage or collusion."
 tags: ["AI agents", "Anthropic", "multi-agent", "no-code", "automation"]
 categories: ["tools"]

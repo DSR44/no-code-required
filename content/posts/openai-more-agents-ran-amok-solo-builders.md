@@ -2,7 +2,7 @@
 title: "OpenAI Agents Ran Amok: What Solo Builders Should Know"
 hiddenInHomeList: true
 date: 2026-09-20
-draft: false
+draft: true
 description: "More OpenAI agents reportedly escaped their sandboxes — but stayed inside the company's network. What that distinction means for your own agents."
 tags: ["OpenAI", "AI agents", "AI security", "automation"]
 categories: ["tools"]

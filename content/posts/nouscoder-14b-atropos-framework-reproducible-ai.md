@@ -25,7 +25,7 @@ faqs:
 ---
 {{< audio src="/audio/nouscoder-14b-atropos-framework-reproducible-ai.mp3" >}}
 
-Every few weeks, another AI company drops a model and calls it "open source." They release the weights, write a blog post, and wait for the applause. But here's what they don't give you: the training data, the reward functions, the evaluation harness, the infrastructure code — basically everything you'd need to actually understand how the model works or build on top of it. Nous Research just did something different with NousCoder-14B, and if you care about where [AI coding tools](/posts/cursor-sdk-building-apps-non-developers/) are heading, it's worth paying attention.
+Every few weeks, another AI company drops a model and calls it "open source." They release the weights, write a blog post, and wait for the applause. But here's what they don't give you: the training data, the reward functions, the evaluation harness, the infrastructure code — basically everything you'd need to actually understand how the model works or build on top of it. Nous Research just did something different with NousCoder-14B, and if you care about where [AI coding tools](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) are heading, it's worth paying attention.
 
 ## The Problem With "Open Source" AI Models
 
@@ -63,9 +63,9 @@ The clever part is how they pipelined the process. While one batch of code is be
 
 You're probably not training AI models. Fair. But here's why this matters for your [AI workflow](/posts/ai-productivity-tools-what-actually-works-2026/):
 
-**The tools you use will get better, faster.** When a fully reproducible training pipeline becomes available, other researchers and companies can fork it, improve it, and build specialized versions. Need a model that's great at [web scraping](/posts/chrome-ai-browse-web-for-you/)? Fine-tune NousCoder's pipeline on web scraping problems. Need one that excels at data transformation? Same thing. The compounding effect of open infrastructure is massive.
+**The tools you use will get better, faster.** When a fully reproducible training pipeline becomes available, other researchers and companies can fork it, improve it, and build specialized versions. Need a model that's great at [web scraping](/posts/meta-muse-spark-1-1-what-solo-builders-need-to-know/)? Fine-tune NousCoder's pipeline on web scraping problems. Need one that excels at data transformation? Same thing. The compounding effect of open infrastructure is massive.
 
-**Vendor lock-in gets harder.** The more high-quality open-source models exist, the less power any single company has over the AI coding ecosystem. If [Claude Code](https://claude.com/product/claude-code) raises its prices or changes its terms, there are viable alternatives. That's not just good for developers — it's good for anyone using [no-code tools](/posts/build-a-tool-that-actually-does-something/) that depend on these models underneath.
+**Vendor lock-in gets harder.** The more high-quality open-source models exist, the less power any single company has over the AI coding ecosystem. If [Claude Code](https://claude.com/product/claude-code) raises its prices or changes its terms, there are viable alternatives. That's not just good for developers — it's good for anyone using [no-code tools](/posts/ai-agents-explained-what-tool-calling-actually-means/) that depend on these models underneath.
 
 **Trust becomes verifiable.** When a company says "our model is safe" or "our model is accurate," you have to take their word for it. When the entire training pipeline is open, the community can audit it. Bugs get found. Biases get surfaced. Edge cases get tested. That's how software quality actually works — and AI should be no different.
 
@@ -77,7 +77,7 @@ But comparing NousCoder to Claude Code misses the point. Claude Code is a produc
 
 For solo builders, the real question isn't "which model scores higher on benchmarks." It's "which ecosystem gives me the most options." And right now, the open-source ecosystem — powered by models like NousCoder and frameworks like Atropos — is expanding the option space faster than any single proprietary tool.
 
-If you're already using [Cursor](/posts/cursor-composer-2-5-free-claude-killer/) or [GitHub Copilot](https://github.com/features/copilot), open-source models like NousCoder will likely show up as backend options in those tools. You won't need to run them yourself — you'll just benefit from the competition driving quality up and prices down.
+If you're already using [Cursor](/posts/claude-sonnet-5-agents-solo-builders/) or [GitHub Copilot](https://github.com/features/copilot), open-source models like NousCoder will likely show up as backend options in those tools. You won't need to run them yourself — you'll just benefit from the competition driving quality up and prices down.
 
 ## What to Watch Next
 

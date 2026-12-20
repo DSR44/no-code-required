@@ -43,7 +43,7 @@ The CIOs quoted in recent reporting aren't picking winners anymore. They're buil
 
 Model-agnostic workflows. Here's the playbook I'd run this week:
 
-**Audit your model dependencies.** Which automations are hard-coded to one provider? Make a list. If your [AI automation pipeline](/posts/my-automation-pipeline/) dies when Claude goes down, you need to know that now, not during the outage.
+**Audit your model dependencies.** Which automations are hard-coded to one provider? Make a list. If your [AI automation pipeline](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) dies when Claude goes down, you need to know that now, not during the outage.
 
 **Set up at least one fallback.** Tools like [Make.com](/posts/build-your-first-automation-in-15-minutes/), n8n, and Zapier let you route tasks to different AI models. If Claude goes down, your workflow automatically falls back to GPT or Gemini. Configure this while everything's working — not during a crisis.
 
@@ -55,7 +55,7 @@ Model-agnostic workflows. Here's the playbook I'd run this week:
 
 No. The durable advantage was always in your workflows, your prompts, your data, and the connections you've built between tools — not in whether you chose Claude over ChatGPT. As one consulting partner put it, "The models are the easy part. The advantage is in a company's data assets, context, workflows, controls, and how fast they are able to turn a signal into action."
 
-That's doubly true for solo builders. Your [automation pipeline](/posts/my-automation-pipeline/) is valuable because of what you've built around the model, not because of which model you picked. The businesses that will handle this regulatory shakeup well are the ones that treated AI models like electricity — useful infrastructure you can source from multiple providers — not like a religion.
+That's doubly true for solo builders. Your [automation pipeline](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) is valuable because of what you've built around the model, not because of which model you picked. The businesses that will handle this regulatory shakeup well are the ones that treated AI models like electricity — useful infrastructure you can source from multiple providers — not like a religion.
 
 ## What should I do this weekend?
 

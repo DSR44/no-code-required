@@ -2,7 +2,7 @@
 title: "Claude's Inner Workings: A Solo Builder's Guide"
 hiddenInHomeList: true
 date: 2026-07-22
-draft: false
+draft: true
 description: "What does a MIT Tech Review editor with a CS PhD really think of Claude? Get an evidence-based, no-hype breakdown of how Claude works from a solo builder."
 tags: ["Claude", "Anthropic", "AI tools", "solo builders", "world models"]
 categories: ["tools"]

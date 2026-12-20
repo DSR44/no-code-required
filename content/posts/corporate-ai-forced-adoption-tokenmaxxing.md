@@ -2,7 +2,7 @@
 title: "Amazon's AI Mandate: Tokenmaxxing vs Real Work"
 hiddenInHomeList: true
 date: 2026-05-27
-draft: false
+draft: true
 description: "Amazon employees are 'tokenmaxxing' — gaming AI usage quotas instead of doing real work. Here's what forced AI adoption looks like inside big companies."
 tags: ["AI tools", "corporate AI", "productivity", "automation"]
 categories: ["tools"]

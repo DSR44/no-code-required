@@ -210,9 +210,9 @@ Once your 3-email sequence is running, you have two options:
 Maybe a case study, a testimonial, or a link to a relevant blog post. Something that adds value without asking for anything.
 
 **Option B: Log unresponsive leads to a tracker.**
-Add a final step in Make: if no reply after 7 days, create a Notion card with the lead's name, email, and what they asked about. Once a week, review the board and decide: personal phone call, or let it go. This is the same idea behind [my automation pipeline](/posts/my-automation-pipeline/) — small automated steps that remove manual tracking.
+Add a final step in Make: if no reply after 7 days, create a Notion card with the lead's name, email, and what they asked about. Once a week, review the board and decide: personal phone call, or let it go. This is the same idea behind [my automation pipeline](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) — small automated steps that remove manual tracking.
 
-This is where it connects to [the tools I'm watching in 2026](/posts/whats-next-tools-2026/) — AI-powered follow-up that adjusts the message based on how the lead interacts is already here. But start with the simple version first.
+This is where it connects to [the tools I'm watching in 2026](/posts/local-llms-on-your-laptop-2026/) — AI-powered follow-up that adjusts the message based on how the lead interacts is already here. But start with the simple version first.
 
 ## The bottom line
 

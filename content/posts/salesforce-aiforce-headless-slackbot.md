@@ -2,7 +2,7 @@
 title: "Salesforce Slackbot AI Signals Software’s Future"
 hiddenInHomeList: true
 date: 2026-09-23
-draft: false
+draft: true
 description: "Salesforce went headless: Slackbot AI agents, Claudeforce, and Coworker bring your CRM into Claude and Slack. What that means for you."
 tags: ["AI tools", "AI agents", "Salesforce", "Slack", "no-code"]
 categories: ["tools"]

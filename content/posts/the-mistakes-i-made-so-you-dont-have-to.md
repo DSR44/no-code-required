@@ -2,7 +2,7 @@
 title: "My AI Tool Mistakes: Skip Them & Start Right"
 hiddenInHomeList: true
 date: 2026-05-16
-draft: false
+draft: true
 tags: ["AI tools", "mistakes", "beginner", "productivity", "lessons learned"]
 categories: ["tools"]
 description: "I wasted months and money on the wrong AI tools—learn from my mistakes. Skip the hype, avoid costly errors, and start right with this evidence-based guide."

@@ -2,7 +2,7 @@
 title: "I Let AI Handle My Customer Messages for a Month — No Code Needed"
 hiddenInHomeList: true
 date: 2026-05-28
-draft: false
+draft: true
 description: "Running a business alone means customer messages pile up fast. I tested AI tools to handle them — here's what actually worked."
 tags: ["AI tools", "customer support", "solopreneur"]
 categories: ["tools"]

@@ -57,13 +57,13 @@ You don't need to be a developer to build AI workflows that survive a model outa
 
 Here's a simple pattern in Make: Route → Try Claude → Error handler → Try ChatGPT → Continue. The whole thing takes 10 minutes to set up and it could save your business during an outage. If you've never built an automation before, [my beginner automation guide](/posts/build-your-first-automation-in-15-minutes/) walks you through the basics.
 
-**Step 3: Use tools that support model switching.** Some AI tools are already built for this. [ChatGPT Alternatives That Are Actually Worth Switching To](/posts/chatgpt-alternatives-2026-actually-worth-switching/) covers several that let you swap models within the same interface. If you're using a tool that locks you into one model, that's a risk — not a feature.
+**Step 3: Use tools that support model switching.** Some AI tools are already built for this. [ChatGPT Alternatives That Are Actually Worth Switching To](/posts/chatgpt-alternatives-2026-task-based-guide/) covers several that let you swap models within the same interface. If you're using a tool that locks you into one model, that's a risk — not a feature.
 
-Tools like Cursor (for code), Perplexity (for research), and even [the AI orchestrators I covered](/posts/ai-orchestrators-one-model-controlling-all-the-others/) let you pick which model handles each task. Use that flexibility. Don't default to one model for everything.
+Tools like Cursor (for code), Perplexity (for research), and even [the AI orchestrators I covered](/posts/its-not-about-anthropic-vs-openai-anymore/) let you pick which model handles each task. Use that flexibility. Don't default to one model for everything.
 
 **Step 4: Separate your "must work" from "nice to have."** Not every AI task needs redundancy. If you use AI to draft social media posts, an outage is annoying but not catastrophic. If you use AI to process client orders, generate invoices, or respond to customer messages, an outage stops your revenue. Identify your critical workflows and build fallbacks for those first. The rest can wait.
 
-For client-facing automation, I covered specific patterns in [How to Handle Customer Messages with AI as a Solopreneur](/posts/ai-handle-customer-messages-solopreneur/). The short version: always have a "model unavailable" branch that sends you a notification instead of silently failing.
+For client-facing automation, I covered specific patterns in [How to Handle Customer Messages with AI as a Solopreneur](/posts/local-llms-on-your-laptop-2026/). The short version: always have a "model unavailable" branch that sends you a notification instead of silently failing.
 
 **Step 5: Keep a manual backup for your top 3 workflows.** This sounds old-school, but hear me out. If your AI-powered client onboarding workflow breaks, can you onboard a client manually? If your AI invoice generator goes down, can you send an invoice by hand? Spend 30 minutes documenting the manual process for your three most critical workflows. You'll probably never need it — but if you do, you'll be glad it exists.
 

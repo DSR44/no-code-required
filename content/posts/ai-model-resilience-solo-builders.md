@@ -62,7 +62,7 @@ Here's a mistake I made early on: I optimized my prompts specifically for GPT-4.
 The fix: write prompts that work across models. In my experience, the principles are consistent:
 
 - Be explicit about the output format you want. Don't rely on a model's default behavior.
-- Use structured outputs (JSON mode) when possible. [Most major providers support this now](/posts/build-a-tool-that-actually-does-something/) and it reduces model-specific variance significantly.
+- Use structured outputs (JSON mode) when possible. [Most major providers support this now](/posts/ai-agents-explained-what-tool-calling-actually-means/) and it reduces model-specific variance significantly.
 - Test your key prompts on at least two models before deploying. I keep a simple spreadsheet: prompt, works on GPT-4o, works on Claude, works on Gemini. If it only works on one, I rewrite it.
 - Avoid model-specific features in critical workflows. GPT's function calling and Claude's tool use are similar but not identical. If your automation depends on the specific JSON schema one model returns, switching models means rewriting code.
 
@@ -90,7 +90,7 @@ Let me be honest about the overhead. Building this resilience took me about two 
 
 The cost of *not* building it? When my model got pulled mid-project, I lost half a day figuring out a manual workaround. If I'd had the router in place, the switch would have been automatic. Half a day of my time is worth more than two days of setup spread across a calm week.
 
-This is the same logic behind backups and [browser privacy tools](/posts/brave-browser-privacy-reality/). You set them up when things are calm so they're ready when things aren't. The AI regulatory environment is only going to get more complex. The models you depend on today might be restricted tomorrow. Building resilience now means you're the person who keeps working while everyone else is scrambling.
+This is the same logic behind backups and [browser privacy tools](/posts/chatgpt-alternatives-2026-task-based-guide/). You set them up when things are calm so they're ready when things aren't. The AI regulatory environment is only going to get more complex. The models you depend on today might be restricted tomorrow. Building resilience now means you're the person who keeps working while everyone else is scrambling.
 
 ## What we still don't know
 

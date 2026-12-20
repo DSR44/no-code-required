@@ -78,7 +78,7 @@ You don't need to start a drug company. But you should watch the Claude Science 
 
 **If you use Claude for business:** Start experimenting with Cowork on a real project. Point it at your client files, your content calendar, your financial documents. See how far the three-layer approach gets you before Claude Science-level tools arrive for your domain.
 
-**If you're evaluating AI tools:** Add "vertical workbench" to your criteria. The next wave of AI products won't be general-purpose — they'll be domain-specific environments. [Cursor](/posts/cursor-composer-2-5-free-claude-killer/) already does this for coding. Claude Science does it for research. Your industry is next.
+**If you're evaluating AI tools:** Add "vertical workbench" to your criteria. The next wave of AI products won't be general-purpose — they'll be domain-specific environments. [Cursor](/posts/claude-sonnet-5-agents-solo-builders/) already does this for coding. Claude Science does it for research. Your industry is next.
 
 **If you're building something:** Think about what a "workbench" version of your product would look like. The pattern — consolidate tools, connect data sources, generate outputs — applies to almost every service business. If Anthropic thinks this pattern is worth investing billions in drug development, it's probably worth considering for your solo operation.
 

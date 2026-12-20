@@ -27,7 +27,7 @@ faqs:
 
 Wabi started as the place you typed a prompt and got an app. This week it pivoted into an AI messenger. In Wabi 2.0, the agent does tasks for you and, in founder Eugenia Kuyda's words, "builds the interface you need in the moment" — a calorie tracker while you talk about health, a kids' calendar while you plan a family week. It's invite-only. But the interesting part isn't the product. It's the argument behind the pivot: the more you use a chat-only agent, the worse it gets, because your history and open tasks pile into one endless scroll. People don't just want to type, she says. They want to tap, scroll, and look.
 
-That's a design thesis, and it doubles as a filter you can run on your own work in twenty minutes. If you've already made peace with [where your tools should live](/posts/pick-ai-agent-platform-without-lock-in/) and [what consumer AI will actually adopt](/posts/ai-consumer-adoption-2-percent-pivot/), this is the layer underneath: which tasks deserve a chat, and which are quietly begging for an interface.
+That's a design thesis, and it doubles as a filter you can run on your own work in twenty minutes. If you've already made peace with [where your tools should live](/posts/pick-ai-agent-platform-without-lock-in/) and [what consumer AI will actually adopt](/posts/nouscoder-14b-open-source-coding-for-solo-builders/), this is the layer underneath: which tasks deserve a chat, and which are quietly begging for an interface.
 
 ## What Wabi's pivot is actually saying
 
@@ -58,7 +58,7 @@ The endless scroll is real, and I was living it. When I moved the workout log ou
 
 Tracking interfaces have a maintenance tax. A form you don't fill in is worse than a chat you don't scroll. I killed one tracker after a week because I never actually used it. The right number of interfaces is small and honestly used.
 
-And the invite gate is a reminder, not a barrier. Wabi 2.0 is invite-only, and you may never get a code. The workflow doesn't depend on it. Kuyda's argument is portable to whatever agent you already run. That's the same discipline as [building the smallest real thing](/posts/build-a-tool-that-actually-does-something/) instead of waiting for the perfect tool.
+And the invite gate is a reminder, not a barrier. Wabi 2.0 is invite-only, and you may never get a code. The workflow doesn't depend on it. Kuyda's argument is portable to whatever agent you already run. That's the same discipline as [building the smallest real thing](/posts/ai-agents-explained-what-tool-calling-actually-means/) instead of waiting for the perfect tool.
 
 ## Who should skip this
 

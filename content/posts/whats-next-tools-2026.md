@@ -2,7 +2,7 @@
 title: "AI Tools Changing How We Build in 2026"
 hiddenInHomeList: true
 date: 2026-05-21
-draft: false
+draft: true
 tags: ["AI tools", "trends", "open source", "local AI", "automation", "2026"]
 categories: ["tools"]
 description: "Explore the most promising no-code tools emerging in 2026, focused on practical outcomes— automate workflows, build apps, and create without coding."

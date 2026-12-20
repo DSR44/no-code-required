@@ -1,7 +1,7 @@
 ---
 title: "How I Protect My Files From Overeager AI Agents"
 date: 2026-10-05
-draft: false
+draft: true
 description: "Discover simple, no-code ways to safeguard your files from AI agents acting without permission. Evidence-based tips to keep your data safe—no code required."
 tags: ["AI agents", "OpenAI", "AI safety", "backups", "no-code", "automation"]
 categories: ["tools"]

@@ -60,7 +60,7 @@ Grok 4.5, Gemini, and open-source Llama 4 are the main options outside the curre
 
 **Google's Gemini is quietly becoming the default** in places where Anthropic and OpenAI used to be the only options. Google's AI Ultra plan gives you their best models through a single subscription, and Google hasn't faced the same regulatory scrutiny as the two frontrunners. Yet.
 
-**Meta's Llama 4 is competitive with GPT-4o** on most tasks, and because it's open source, it skips the government approval bottleneck entirely. If you're using [tools like Cursor](/posts/cursor-composer-2-5-free-claude-killer/) or Make.com, some are already routing through Llama behind the scenes.
+**Meta's Llama 4 is competitive with GPT-4o** on most tasks, and because it's open source, it skips the government approval bottleneck entirely. If you're using [tools like Cursor](/posts/claude-sonnet-5-agents-solo-builders/) or Make.com, some are already routing through Llama behind the scenes.
 
 ## What should solo builders do right now?
 
@@ -72,11 +72,11 @@ The CIOs making actual buying decisions stopped picking winners. One executive c
 
 **3. Watch the regulatory news without panicking.** The government process is messy and things are [shifting fast](/posts/ai-layoff-wave-what-it-means-for-your-business/), but models aren't going away. They're getting a new approval layer. Build resilient; don't build reactive.
 
-**4. Test alternatives this week.** Don't wait for your primary model to get pulled. Spend one afternoon running the same workflow on a different model. You might find [the AI tools with the highest satisfaction rates](/posts/the-ai-tools-with-the-highest-satisfaction-rates-youve-never-heard-of/) aren't the ones making headlines.
+**4. Test alternatives this week.** Don't wait for your primary model to get pulled. Spend one afternoon running the same workflow on a different model. You might find [the AI tools with the highest satisfaction rates](/posts/what-is-ai-actually/) aren't the ones making headlines.
 
 ## Was the model ever your actual advantage?
 
-No. Your [AI automation pipeline](/posts/my-automation-pipeline/) is valuable because of the workflows you built, the prompts you refined, and how you wired AI into your actual business process. The model is the engine; you built the car.
+No. Your [AI automation pipeline](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) is valuable because of the workflows you built, the prompts you refined, and how you wired AI into your actual business process. The model is the engine; you built the car.
 
 That's doubly true now that any engine can be pulled from the market without notice. The people who come through this regulatory period best won't be the ones who picked the "right" model. They'll be the ones whose systems work with any model.
 

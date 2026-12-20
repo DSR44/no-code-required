@@ -1,7 +1,7 @@
 ---
 title: "Test Qwen-Max Against Your Stack, No Code Needed: My 30-Min Method"
 date: 2026-10-03
-draft: false
+draft: true
 description: "Test Qwen-Max against your AI stack in 30 minutes—no code required. My step-by-step method compares models on real tasks with evidence-based results you can replicate."
 tags: ["AI models", "Qwen", "open-weight", "no-code", "solo business"]
 categories: ["tools"]

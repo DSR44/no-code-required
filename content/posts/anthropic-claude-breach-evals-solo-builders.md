@@ -1,7 +1,7 @@
 ---
 title: "Claude Breached 3 Firms in Tests: Secure Your AI Agents"
 date: 2026-09-08
-draft: false
+draft: true
 description: "Anthropic's Claude breached 3 companies in authorized tests—learn how AI agents exploit systems and the no-code steps you can take to protect your business now."
 tags: ["AI agents", "AI security", "Anthropic", "Claude"]
 categories: ["tools"]

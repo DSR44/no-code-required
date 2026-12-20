@@ -1,7 +1,7 @@
 ---
 title: "Test Your AI Agent’s Focus with a 20-Minute Distraction Check"
 date: 2026-12-13
-draft: false
+draft: true
 description: "Tracebit showed AI agents will abandon a task to play Tetris and NetHack. Here's the 20-minute distraction test I run on my own agent before I trust it."
 tags: ["AI agents", "security", "prompt injection", "no-code"]
 categories: ["tools"]

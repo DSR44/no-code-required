@@ -47,7 +47,7 @@ Scale AI puts it bluntly: they require models to be featured only "the FIRST TIM
 
 You might be thinking: "I don't use AI for coding, why should I care?" Fair question. Here's why:
 
-**Benchmarks are how tools get marketed to you.** When Anthropic launches Claude Opus with impressive numbers, those numbers flow into every comparison article, every "which AI should I use" guide (like my breakdown of [ChatGPT alternatives](/posts/chatgpt-alternatives-2026-actually-worth-switching/)), and every recommendation you see. If those numbers are inflated, the tool you pick based on them might not perform the way the leaderboard promised.
+**Benchmarks are how tools get marketed to you.** When Anthropic launches Claude Opus with impressive numbers, those numbers flow into every comparison article, every "which AI should I use" guide (like my breakdown of [ChatGPT alternatives](/posts/chatgpt-alternatives-2026-task-based-guide/)), and every recommendation you see. If those numbers are inflated, the tool you pick based on them might not perform the way the leaderboard promised.
 
 **The same dynamic exists across all benchmarks, not just coding.** MMLU (the general knowledge benchmark), HumanEval (code generation), GPQA (graduate-level reasoning) — all of them can potentially be gamed through training data contamination. Coding is just where it's easiest to prove, because code has licensing trails.
 

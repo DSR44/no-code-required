@@ -1,7 +1,7 @@
 ---
 title: "How I Automate Instagram Content Ideas With No Code"
 date: 2026-10-22
-draft: false
+draft: true
 description: "Learn how to automate Instagram content ideas using a simple no-code stack. Stop staring at blank calendars and fill your pipeline in minutes."
 tags: ["AI tools", "no-code", "automation", "Instagram", "content"]
 categories: ["tools"]

@@ -1,7 +1,7 @@
 ---
 title: "Keep Building on Google AI"
 date: 2026-10-26
-draft: false
+draft: true
 description: "Wondering if Google's AI tools are still worth building on after the DeepMind shake-up? We weigh the evidence so you can decide with confidence.
 
 (157 characters)"

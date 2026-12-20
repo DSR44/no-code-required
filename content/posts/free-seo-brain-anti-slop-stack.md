@@ -2,7 +2,7 @@
 title: "Free SEO Stack: Auto-Fix Blogs With Python, No Code Required"
 hiddenInHomeList: true
 date: 2026-08-31
-draft: false
+draft: true
 description: "Stop paying $200/month for SEO tools. Build a free SEO stack with Python scripts that auto-fix your blog—no code skills required. Here's the full setup."
 tags: ["SEO", "automation", "no-code", "AI tools", "blogging"]
 categories: ["tools"]

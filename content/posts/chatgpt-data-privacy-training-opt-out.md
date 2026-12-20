@@ -1,7 +1,7 @@
 ---
 title: "Secure ChatGPT Data Privacy After OpenAI’s 53-Image Leak"
 date: 2026-11-17
-draft: false
+draft: true
 description: "Discover how OpenAI's 53-image leak exposed ChatGPT privacy risks—and the no-code steps you can take today to lock down your data before it happens again."
 tags: ["AI tools", "no-code", "privacy", "ChatGPT"]
 categories: ["tools"]

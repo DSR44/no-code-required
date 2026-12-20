@@ -1,7 +1,7 @@
 ---
 title: "AI Music: Making an Album With No Theory or Code"
 date: 2026-05-10
-draft: false
+draft: true
 description: "Discover how AI music tools let me create a full album with zero music theory or code. Evidence-based tips, real results, and the exact workflow I used."
 tags: ["AI tools", "music", "Suno", "no-code", "creative", "beginner", "tutorial"]
 categories: ["tools"]

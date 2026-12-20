@@ -25,7 +25,7 @@ faqs:
 ---
 {{< audio src="/audio/google-ai-ultra-plan-100-dollars.mp3" >}}
 
-Google just dropped the price of its top-tier AI plan from $250 to $100 a month, and I had to do a double-take. At Google I/O 2026, they announced a completely new pricing structure that puts their most powerful AI tools at a price point that actually competes with [ChatGPT](/posts/chatgpt-alternatives-2026-actually-worth-switching/) and [Claude](/posts/cursor-composer-2-5-free-claude-killer/). But "compete" and "are worth it" are two very different things. Here's what I found after digging through every detail.
+Google just dropped the price of its top-tier AI plan from $250 to $100 a month, and I had to do a double-take. At Google I/O 2026, they announced a completely new pricing structure that puts their most powerful AI tools at a price point that actually competes with [ChatGPT](/posts/chatgpt-alternatives-2026-task-based-guide/) and [Claude](/posts/claude-sonnet-5-agents-solo-builders/). But "compete" and "are worth it" are two very different things. Here's what I found after digging through every detail.
 
 ## What Google's AI plans actually look like now
 
@@ -33,7 +33,7 @@ Google simplified their subscription tiers into something that actually makes se
 
 **Free** — Basic Gemini access with [Gemini 3.5 Flash](/posts/what-is-an-llm-no-code-explanation/), limited usage, and standard features. This is what most people have been using.
 
-**AI Plus ($10/month)** — More Gemini 3.5 Flash usage, Gemini Omni for [video creation](/posts/gemini-omni-edit-videos-by-talking/), and slightly higher limits. A good entry point if you're curious but not ready to commit.
+**AI Plus ($10/month)** — More Gemini 3.5 Flash usage, Gemini Omni for [video creation](/posts/heygen-talking-head-video-no-camera/), and slightly higher limits. A good entry point if you're curious but not ready to commit.
 
 **AI Pro ($20/month)** — This is Google's direct answer to [ChatGPT Plus](/posts/chatgpt-image-feature-what-it-means/). You get Gemini 3.5 Flash, Gemini Omni, YouTube Premium Lite, and eventually Google Photos AI features in Workspace. If you're already paying for YouTube Premium, this basically pays for itself.
 
@@ -76,7 +76,7 @@ The question is whether Gemini Spark and the higher usage limits justify the 5X 
 
 **Developers and technical leads.** If you're building with AI daily, the 5X usage limits and Gemini 3.5 Flash access matter. The speed advantage for testing and iteration is real. Plus Antigravity priority access could be a differentiator if Google's agent platform takes off.
 
-**Heavy Google Workspace users.** If your entire workflow lives in Gmail, Docs, and Calendar, Gemini Spark's cross-product integration is genuinely useful. An AI that understands your email context, your calendar, and your documents in one place is something [ChatGPT can't match](/posts/chatgpt-security-simple-guide/) — it doesn't have access to that ecosystem.
+**Heavy Google Workspace users.** If your entire workflow lives in Gmail, Docs, and Calendar, Gemini Spark's cross-product integration is genuinely useful. An AI that understands your email context, your calendar, and your documents in one place is something [ChatGPT can't match](/posts/heygen-video-translation-global-audiences/) — it doesn't have access to that ecosystem.
 
 **Content creators who need video.** Gemini Omni's video creation and editing capabilities are included at every tier, but the higher limits on Ultra mean you can actually use it for production work. If you're creating [content regularly](/posts/i-didnt-plan-to-learn-ai/), the video tools alone might justify the cost.
 

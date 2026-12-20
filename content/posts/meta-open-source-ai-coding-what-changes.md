@@ -55,7 +55,7 @@ For [solo builders who need flexibility](/posts/ai-model-resilience-solo-builder
 
 ## What this means for your workflow today
 
-If you are building [automations](/posts/build-your-first-automation-in-15-minutes/) or [AI-powered tools](/posts/build-a-tool-that-actually-does-something/), here is how to think about Meta's open-source push:
+If you are building [automations](/posts/build-your-first-automation-in-15-minutes/) or [AI-powered tools](/posts/ai-agents-explained-what-tool-calling-actually-means/), here is how to think about Meta's open-source push:
 
 **Short-term (now):** Spark 1.1 is available through Meta's API. Try it on a side project. It is competitive with Claude and Codex for basic agentic coding tasks, and the pricing is good.
 

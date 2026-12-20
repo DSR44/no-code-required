@@ -2,7 +2,7 @@
 title: "Chrome's AI Agent Can Browse for You — Should You Let It?"
 hiddenInHomeList: true
 date: 2026-05-31
-draft: false
+draft: true
 description: "Google just turned Chrome into an AI agent that shops, books, and researches for you. Here's what's free, what's paid, and what's actually useful."
 tags: ["AI tools", "Chrome", "Google", "browser automation"]
 categories: ["tools"]

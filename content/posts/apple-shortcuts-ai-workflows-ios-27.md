@@ -55,4 +55,4 @@ The biggest mistake I see people make is being too vague. "Make my life easier" 
 
 - [automate workflows with ChatGPT scheduled tasks](https://www.nocoderequired.net/posts/chatgpt-work-scheduled-tasks-automation/)
 - [build your first automation in 15 minutes](https://www.nocoderequired.net/posts/build-your-first-automation-in-15-minutes/)
-- [AI tools changing how we build in 2026](https://www.nocoderequired.net/posts/whats-next-tools-2026/)
+- [AI tools changing how we build in 2026](https://www.nocoderequired.net/posts/local-llms-on-your-laptop-2026/)

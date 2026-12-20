@@ -1,7 +1,7 @@
 ---
 title: "I Tested Nvidia's Free AI Vulnerability Scanner Garak on My Agent"
 date: 2026-10-22
-draft: false
+draft: true
 description: "Nvidia's new 120-company AI alliance opened its security playbook. I tested Garak, the free AI vulnerability scanner — here's what it caught."
 tags: ["AI agents", "AI security", "open source", "Nvidia", "Garak"]
 categories: ["tools"]

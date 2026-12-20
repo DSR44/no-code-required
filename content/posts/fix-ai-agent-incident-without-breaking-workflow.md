@@ -1,7 +1,7 @@
 ---
 title: "Fix AI Agent Issues Without Disrupting Workflow | No Code Needed"
 date: 2026-12-14
-draft: false
+draft: true
 description: "OpenAI's CRO says they won't 'shoot ourselves in the foot' over hack fallout. Here's the 20-minute proportional-response review I run after an agent incident."
 tags: ["AI agents", "security", "incident response", "no-code"]
 categories: ["tools"]

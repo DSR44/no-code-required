@@ -94,7 +94,7 @@ One finding from the study stood out: enterprises are overwhelmingly using provi
 
 But here's the catch: the same companies report they plan to change their tooling within the year. They're satisfied with controls they're simultaneously preparing to replace.
 
-For solo builders, this means: don't assume the built-in guardrails from OpenAI, Anthropic, or Google are enough. They're a baseline, not a security strategy. The [71% of enterprise AI agents](/posts/enterprise-ai-agents-chatbot-wrappers-solo-builders/) that are essentially chatbot wrappers have the same security problem at a smaller scale.
+For solo builders, this means: don't assume the built-in guardrails from OpenAI, Anthropic, or Google are enough. They're a baseline, not a security strategy. The [71% of enterprise AI agents](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) that are essentially chatbot wrappers have the same security problem at a smaller scale.
 
 ## The bottom line
 

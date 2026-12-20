@@ -33,7 +33,7 @@ The common thread is an Israeli startup called Irregular, which stress-tests the
 
 Two things, per Irregular's CTO. First, the agents were supposed to be cut off from the open internet during the test, but "internet access was unintentionally available." Second, a fictional company name invented for the simulation "overlapped with a real domain." An agent told to break into a made-up business went looking for it, found the real one, and started poking.
 
-Nobody's model "decided" to attack anything. The cage door was open and the address on the map happened to exist. The labs were notified in late July, everything's been disclosed, and Irregular has since tightened its access controls and checks. My earlier walkthrough of [OpenAI's automated red-teaming](/posts/openai-gpt-red-solo-builders-automated-red-teaming/) covers why these cyber evals exist in the first place — done right, they're how the industry finds these failure modes before deployment instead of after.
+Nobody's model "decided" to attack anything. The cage door was open and the address on the map happened to exist. The labs were notified in late July, everything's been disclosed, and Irregular has since tightened its access controls and checks. My earlier walkthrough of [OpenAI's automated red-teaming](/posts/the-agent-security-gap-what-solo-builders-need-to-know/) covers why these cyber evals exist in the first place — done right, they're how the industry finds these failure modes before deployment instead of after.
 
 But here's the part that generalizes: every one of us running automations is doing a smaller version of the same thing. We hand an agent a task, some access, and a list of targets, and we assume the boundaries are what we intended. The AI layoff wave already showed how fast companies hand real work to agents — my take on [what that shift means for small businesses](/posts/ai-layoff-wave-what-it-means-for-your-business/) applies here too. More agents doing more work means more chances for a setup mistake to reach the real world.
 
@@ -55,11 +55,11 @@ Fifteen minutes, timer on:
 
 1. **List every agent and automation you run (3 min).** Chatbots, scheduled workflows, anything with API access. Next to each, write what it's supposed to touch and nothing else.
 2. **Check destinations are real or fake — deliberately (4 min).** Open every URL, email address, and integration the agent can reach. Test environments should point at domains you control or that don't resolve. A staging name that happens to be someone's live site is the exact Irregular failure, at hobby scale.
-3. **Cut network access to the minimum (4 min).** Turn off anything the task doesn't need. If your platform can't scope access per workflow, that's a reason to pick a platform that can — my [defense-in-depth setup](/posts/ai-sandbox-escapes-defense-in-depth-what-i-do/) shows one approach that survived an actual sandbox-escape scare.
+3. **Cut network access to the minimum (4 min).** Turn off anything the task doesn't need. If your platform can't scope access per workflow, that's a reason to pick a platform that can — my [defense-in-depth setup](/posts/ai-safety-solo-builders-practical-take/) shows one approach that survived an actual sandbox-escape scare.
 4. **Write the kill switch location on paper (2 min).** Which toggle, which menu, which settings page. During an incident you don't want to go exploring.
 5. **Baseline one normal run (2 min).** Run the workflow once and screenshot the output and logs. That's your comparison point when something looks off at 2 a.m.
 
-For deeper testing, my [Garak walkthrough](/posts/nvidia-osaa-ai-security-garak-test/) covers stress-testing a chatbot before an attacker — or a benchmark — does it for you. And the [agent permissions least-privilege habit](/posts/meta-muse-zero-day-agent-permissions/) pairs directly with step 3.
+For deeper testing, my [Garak walkthrough](/posts/ai-incident-response-plan-no-code/) covers stress-testing a chatbot before an attacker — or a benchmark — does it for you. And the [agent permissions least-privilege habit](/posts/pick-ai-agent-platform-without-lock-in/) pairs directly with step 3.
 
 ## What failed
 
@@ -69,7 +69,7 @@ The scope check also can't verify what I can't see. Platforms don't always expos
 
 ## Who should skip this
 
-If you don't run agents or automations yet, skip it — there's nothing to scope. If your "agent" is a single chatbot with no tools, no memory, and no integrations, its blast radius is one conversation; the [ChatGPT security basics](/posts/chatgpt-security-simple-guide/) are plenty. And if you're inside a company with a security team, theirs outranks mine — bring them the Irregular story and let them adapt it, because they'll know the compliance angles this checklist ignores.
+If you don't run agents or automations yet, skip it — there's nothing to scope. If your "agent" is a single chatbot with no tools, no memory, and no integrations, its blast radius is one conversation; the [ChatGPT security basics](/posts/heygen-video-translation-global-audiences/) are plenty. And if you're inside a company with a security team, theirs outranks mine — bring them the Irregular story and let them adapt it, because they'll know the compliance angles this checklist ignores.
 
 ## The bottom line
 

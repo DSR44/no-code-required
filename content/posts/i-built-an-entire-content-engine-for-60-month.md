@@ -2,7 +2,7 @@
 title: "Build a $60/Month AI Content Engine — No Code Needed"
 hiddenInHomeList: true
 date: 2026-06-09
-draft: false
+draft: true
 description: "How I run two blogs, social media, and content automation for $60/month using AI tools. No team, no code, no expensive subscriptions."
 tags: ["AI tools", "automation", "content creation", "no-code"]
 categories: ["tools"]

@@ -1,7 +1,7 @@
 ---
 title: "How I Tested Whether a 5x Cheaper AI Model Was Good Enough"
 date: 2026-12-08
-draft: false
+draft: true
 description: "OpenAI's GPT-6.1 Sol claims Astra-level results at one-fifth the token price. Here's the 20-minute A/B test to see if a cheaper model clears your own bar."
 tags: ["OpenAI", "AI models", "cost", "no-code"]
 categories: ["tools"]

@@ -48,7 +48,7 @@ You might think this is a problem for big AI companies, not for solo creators us
 
 **The "dangerous" definition is vague.** What makes an AI model too dangerous? The government hasn't published clear criteria. Is it capability? Is it who has access? Is it political? Without clear standards, every AI company is operating in uncertainty — and that uncertainty trickles down to the businesses built on their tools.
 
-## The [privacy angle](/posts/the-privacy-problem-nobody-talks-about/) nobody's connecting
+## The [privacy angle](/posts/anthropic-claude-science-pharma-solo-builders/) nobody's connecting
 
 There's a layer to this story that the tech press hasn't fully explored: the access control problem. The government's concern was partly about foreign nationals accessing the model. But Anthropic said it couldn't practically restrict access to specific users while keeping the model available to everyone — so they took it offline for everyone.
 
@@ -58,7 +58,7 @@ For solo builders, the practical takeaway is this: don't build your entire busin
 
 ## What to actually do about it
 
-**Audit your AI dependencies.** List every AI tool and model your business uses. Which ones are Claude-based? Which are GPT-based? Which could you replace tomorrow if they went offline? This isn't paranoia — it's the same [risk management](/posts/the-mistakes-i-made-so-you-dont-have-to/) you'd apply to any critical business dependency.
+**Audit your AI dependencies.** List every AI tool and model your business uses. Which ones are Claude-based? Which are GPT-based? Which could you replace tomorrow if they went offline? This isn't paranoia — it's the same [risk management](/posts/automate-client-follow-ups-no-code/) you'd apply to any critical business dependency.
 
 **Watch the regulatory signals.** The Anthropic situation is evolving weekly. Follow what happens — not because you need to be an AI policy expert, but because decisions made in Washington directly affect whether your tools work next month. The Verge, Ars Technica, and TechCrunch are the best sources for this.
 
@@ -68,4 +68,4 @@ For solo builders, the practical takeaway is this: don't build your entire busin
 
 ## The bottom line
 
-The Anthropic Fable 5 ban is the first shot in what will be a long, messy AI regulation era. It's not the last. For solo creators and small businesses, the practical lesson is simple: diversify your AI dependencies, stay informed about regulatory changes, and build workflows that survive any single tool going offline. The [AI tools that work](/posts/the-ai-tools-that-actually-work-for-fitness-coaches/) today are powerful — but they're not guaranteed to be available tomorrow. For more on building resilient AI-powered businesses, check out [/start-here/](/start-here/).
+The Anthropic Fable 5 ban is the first shot in what will be a long, messy AI regulation era. It's not the last. For solo creators and small businesses, the practical lesson is simple: diversify your AI dependencies, stay informed about regulatory changes, and build workflows that survive any single tool going offline. The [AI tools that work](/posts/white-label-cal-com-resell/) today are powerful — but they're not guaranteed to be available tomorrow. For more on building resilient AI-powered businesses, check out [/start-here/](/start-here/).

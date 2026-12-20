@@ -2,7 +2,7 @@
 title: "Claude Opus 5 Review: The Only AI Model You Need"
 hiddenInHomeList: true
 date: 2026-08-14
-draft: false
+draft: true
 description: "I tested Claude Opus 5 for two weeks straight. Here's my evidence-based review of its performance, strengths, and limits—no hype, just what you need to know."
 tags: ["AI tools", "Claude", "Anthropic", "no-code"]
 categories: ["tools"]

@@ -2,7 +2,7 @@
 title: "Automate Your Coaching Business With Free AI Tools — No Code Needed"
 hiddenInHomeList: true
 date: 2026-05-27
-draft: false
+draft: true
 description: "No degree, no budget. Here's the exact free AI workflow I built to automate my coaching business — Zapier, ChatGPT, Google Sheets, n8n step by step."
 tags: ["AI tools", "automation", "no-code", "coaching business", "fitness"]
 categories: ["tools"]

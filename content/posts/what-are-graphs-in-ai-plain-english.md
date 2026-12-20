@@ -68,7 +68,7 @@ A chat thread is a conversation: one context, one timeline, everything accumulat
 
 A graph is a process: discrete steps, a controlled clipboard, enforced routes. You wouldn't run your invoicing as a chat thread. The mental shift is from "talk to it until it's done" to "draw the pipeline, put judgment where it belongs."
 
-If you use n8n, Make, or Zapier's visual editor, none of this is abstract — branching paths, shared data between nodes, conditional routes *are* graph orchestration with friendlier paint. Code-level graphs (LangGraph is the name people hear most) add the pieces visual builders can't: state that survives crashes, human approval pauses, and loops that live *inside* the structure rather than being the whole structure. [Our earlier breakdown](/posts/ai-orchestrators-one-model-controlling-all-the-others/) of one model orchestrating others is the same idea at team scale.
+If you use n8n, Make, or Zapier's visual editor, none of this is abstract — branching paths, shared data between nodes, conditional routes *are* graph orchestration with friendlier paint. Code-level graphs (LangGraph is the name people hear most) add the pieces visual builders can't: state that survives crashes, human approval pauses, and loops that live *inside* the structure rather than being the whole structure. [Our earlier breakdown](/posts/its-not-about-anthropic-vs-openai-anymore/) of one model orchestrating others is the same idea at team scale.
 
 ## When you actually need one
 

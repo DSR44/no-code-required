@@ -3,7 +3,7 @@ title: "Agentic AI for Solo Builders: What to Borrow From Enterprise"
 hiddenInHomeList: true
 slug: "building-enterprise-environment-agentic-ai-solo-builders"
 date: 2026-08-17
-draft: false
+draft: true
 description: "Enterprises spend millions setting up environments for AI agents. Here's what solo builders can borrow — and what to skip."
 tags: ["AI tools", "no-code", "automation", "AI agents", "solo builders"]
 categories: ["tools"]

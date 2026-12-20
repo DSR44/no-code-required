@@ -2,7 +2,7 @@
 title: "Free Home Cleaning in NYC If You Let Robots Record Your Home"
 hiddenInHomeList: true
 date: 2026-06-08
-draft: false
+draft: true
 description: "A startup called MicroAGI is offering free home cleaning in NYC — in exchange for recording your entire home to train robots. Here's what's actually happening."
 tags: ["AI", "privacy", "robotics", "data collection"]
 categories: ["tools"]

@@ -2,7 +2,7 @@
 title: "The privacy problem nobody talks about"
 hiddenInHomeList: true
 date: 2026-05-23
-draft: false
+draft: true
 description: "AI privacy risks go far beyond data storage. Discover the hidden ways your information is exposed and what the evidence says you can actually do about it."
 tags: ["AI tools", "privacy", "ChatGPT", "data security", "no-code"]
 categories: ["tools"]

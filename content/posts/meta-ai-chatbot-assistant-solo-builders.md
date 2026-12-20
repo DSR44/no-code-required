@@ -2,7 +2,7 @@
 title: "Meta AI for Solo Builders: What to Know, No Code Required"
 hiddenInHomeList: true
 date: 2026-08-07
-draft: false
+draft: true
 description: "Meta AI can now handle calendar briefings, recurring tasks, and deep research for solo builders. Here's what the evidence shows—no code required."
 tags: ["AI tools", "Meta", "automation", "productivity", "no-code"]
 categories: ["tools"]

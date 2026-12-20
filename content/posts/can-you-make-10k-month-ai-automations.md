@@ -33,7 +33,7 @@ The promise is simple: learn Zapier, Make, or n8n. Build automations for busines
 
 The reality is more complicated. I [built my first automation](/posts/build-your-first-automation-in-15-minutes/) in about 15 minutes. Building automations is genuinely easy now — the tools are good, the templates exist, and AI can help you debug problems in real time. That part of the pitch is true.
 
-What's not true is that building the automation is the hard part. The hard part is everything else: finding clients who'll pay, understanding what they actually need (which is never what they say they need), delivering something that works reliably, and getting paid on time. I covered this in my [automation pipeline breakdown](/posts/my-automation-pipeline/) — the technical work is maybe 30% of the job.
+What's not true is that building the automation is the hard part. The hard part is everything else: finding clients who'll pay, understanding what they actually need (which is never what they say they need), delivering something that works reliably, and getting paid on time. I covered this in my [automation pipeline breakdown](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/) — the technical work is maybe 30% of the job.
 
 ## What people are actually earning
 
@@ -53,7 +53,7 @@ The marketing says you just need to learn Zapier or Make. That's like saying you
 
 **Technical skills (the easy part):** Learn one automation platform well. [Make](/posts/make-vs-zapier-which-one-is-actually-easier/) is more powerful than Zapier for complex workflows. [n8n](/posts/make-vs-zapier-which-one-is-actually-easier/) is free if you self-host and the most flexible. You also need to understand APIs — not coding them, but knowing how they work, what a webhook is, and how to troubleshoot when something breaks. My [APIs explained simply](/posts/apis-explained-like-youre-5/) guide covers the basics.
 
-**Business analysis (the hard part):** You need to understand what a business actually needs automated. A client will say "I want my emails automated." What they mean is "I'm losing leads because I don't follow up fast enough." The gap between what they say and what they need is where the value lives. If you've ever [automated a coaching business](/posts/automate-coaching-business-free-ai-tools/), you know the automation is simple — understanding the workflow is the work.
+**Business analysis (the hard part):** You need to understand what a business actually needs automated. A client will say "I want my emails automated." What they mean is "I'm losing leads because I don't follow up fast enough." The gap between what they say and what they need is where the value lives. If you've ever [automated a coaching business](/posts/automate-client-follow-ups-no-code/), you know the automation is simple — understanding the workflow is the work.
 
 **Sales (the part nobody wants to do):** You need to find people willing to pay you money. Cold outreach works but is soul-crushing. Content marketing works but takes months. Referrals work best but require existing clients. There's no shortcut here. I wrote about [client follow-up automation](/posts/automate-client-follow-ups-no-code/) — ironically, the thing most automation consultants need most is automating their own business.
 

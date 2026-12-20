@@ -85,7 +85,7 @@ Here's how to start using loops today, even if you've never written code:
 
 **Set clear stopping conditions.** The biggest risk with loops is runaway costs. An agent without limits will keep iterating forever, burning through your token budget. Modern tools handle this with built-in limits — maximum iterations, budget caps, and failure states. But you should still define what "good enough" means upfront.
 
-**Let the agent check its own work.** The power of a loop isn't that it tries once and hopes — it evaluates its own output against your criteria. When I built [my automation pipeline](/posts/my-automation-pipeline/), the loop pattern saved hours of manual debugging. The agent caught its own mistakes before I ever saw them.
+**Let the agent check its own work.** The power of a loop isn't that it tries once and hopes — it evaluates its own output against your criteria. When I built [my automation pipeline](/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/), the loop pattern saved hours of manual debugging. The agent caught its own mistakes before I ever saw them.
 
 **Start with bounded tasks.** Don't hand an agent a vague goal like "make my business better." Give it something specific: "Write and test a function that categorizes my expenses." The tighter the scope, the better loops perform.
 

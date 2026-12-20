@@ -1,7 +1,7 @@
 ---
 title: "How to Tell If a Big-Tech AI Launch Will Ever Reach You"
 date: 2026-11-29
-draft: false
+draft: true
 description: "Meta's enterprise AI platform and its MongoDB CEO hire say a lot about who big tech builds for first. Here's how to tell if an AI launch will ever reach you."
 tags: ["Meta", "enterprise AI", "AI tools", "solo builders"]
 categories: ["tools"]

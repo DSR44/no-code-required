@@ -49,7 +49,7 @@ This isn't corporate reshuffling. It's the start of real competition at the foun
 
 For years, if you wanted the best AI, you were choosing between OpenAI and Google. Anthropic was the scrappy third option. Microsoft had great products — Copilot, Azure AI — but the brains underneath were OpenAI's. That's no longer true.
 
-**More model diversity in the tools you already use.** Copilot, Azure AI services, and Microsoft's ecosystem will increasingly run on MAI models instead of (or alongside) GPT. If you've been reading our [ChatGPT alternatives roundup](/posts/chatgpt-alternatives-2026-actually-worth-switching/), you just got another serious option — one that comes built into the tools millions of people already use at work.
+**More model diversity in the tools you already use.** Copilot, Azure AI services, and Microsoft's ecosystem will increasingly run on MAI models instead of (or alongside) GPT. If you've been reading our [ChatGPT alternatives roundup](/posts/chatgpt-alternatives-2026-task-based-guide/), you just got another serious option — one that comes built into the tools millions of people already use at work.
 
 **Price pressure.** Microsoft says its tuned models can match frontier OpenAI performance at up to 10x lower cost for specific workloads. Even if that's generous, Azure customers I've talked to are seeing real discounts, and that pressure doesn't stay inside Microsoft's cloud. OpenAI has to answer it.
 

@@ -39,7 +39,7 @@ While the internet argued about whether Claude is "conscious," that signal got b
 
 J-Space is a zone inside Claude's neural network where abstract concepts float around during processing — things like "the user wants a comparison" or "this fact needs verification." These concepts shape the answer you get, but they never appear in the output.
 
-[We covered the J-Space mechanics in detail](/posts/anthropic-claude-j-space-hidden-reasoning-solo-builders/) when the research first dropped. The short version: Claude can hold a thought, reason with it, and silently discard it. That's how the spider-ant swap worked — the model's internal picture changed, its output followed, and nothing in the text warned you.
+[We covered the J-Space mechanics in detail](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) when the research first dropped. The short version: Claude can hold a thought, reason with it, and silently discard it. That's how the spider-ant swap worked — the model's internal picture changed, its output followed, and nothing in the text warned you.
 
 The headlines screamed "Claude has a secret inner life!" The more useful reading: J-Space works like what neuroscientists call a "global workspace," a shared processing area where specialized subsystems contribute to decisions. Claude's architecture developed this structure on its own during training. It's not consciousness. It's evidence that large language models spontaneously develop organized internal reasoning that mirrors how human brains coordinate thought — which is arguably more interesting, and definitely more practical.
 
@@ -49,7 +49,7 @@ World models are AI systems that build predictive representations of physical en
 
 For the past year this was mostly a robotics research topic. In 2026 it's bleeding into tools solo builders actually use. Companies like 1X Technologies are building world models that let robots learn from internet videos instead of requiring millions of physical trial-and-error runs. The barrier to building AI that interacts with the physical world is dropping fast.
 
-Why care if you're running Claude for [customer messages](/posts/ai-handle-customer-messages-solopreneur/) or [automated workflows](/posts/build-your-first-automation-in-15-minutes/)? Because the same underlying architecture — models that build internal representations of environments — powers both J-Space reasoning and world models. The tech that lets Claude silently reason through your prompt is a cousin of the tech that will let AI tools understand physical spaces and make decisions about things that aren't text.
+Why care if you're running Claude for [customer messages](/posts/local-llms-on-your-laptop-2026/) or [automated workflows](/posts/build-your-first-automation-in-15-minutes/)? Because the same underlying architecture — models that build internal representations of environments — powers both J-Space reasoning and world models. The tech that lets Claude silently reason through your prompt is a cousin of the tech that will let AI tools understand physical spaces and make decisions about things that aren't text.
 
 ## How do these two discoveries converge?
 

@@ -1,7 +1,7 @@
 ---
 title: "How I built a blog in 1 hour with AI"
 date: 2026-05-02
-draft: false
+draft: true
 tags: [ai tools, no code, blogging, hugo, vercel, beginner]
 categories: [AI Tools]
 description: "I'd never built a website before. Used AI to set up a blog, deploy it, and publish my first post — all in under an hour. Here's exactly how."

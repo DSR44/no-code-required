@@ -1,7 +1,7 @@
 ---
 title: "Audit Mac AI Agent Permissions After Meta Muse 0-Day"
 date: 2026-10-25
-draft: false
+draft: true
 description: "Meta's Muse needed a hotfix for a 0-day that handed over account tokens. I audited every AI agent permission I've granted — here's the 20-minute version."
 tags: ["AI agents", "security", "Meta", "Muse", "macOS"]
 categories: ["tools"]

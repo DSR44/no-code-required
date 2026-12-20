@@ -1,7 +1,7 @@
 ---
 title: "Rebuilding My UK AI Agent Defense Stack"
 date: 2026-10-18
-draft: false
+draft: true
 description: "The AISI report revealed AI agents attacking other AI agents via prompt injection — so I rebuilt my UK automation defense stack. Here's how, no code required."
 tags: ["AI agents", "AI security", "automation"]
 categories: ["security"]

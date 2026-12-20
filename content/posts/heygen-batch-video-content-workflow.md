@@ -68,7 +68,7 @@ Paste each script into HeyGen's editor. For each one:
 3. Add a background — either a solid color, a stock image, or upload your own
 4. Hit generate
 
-HeyGen's [Video Agent](https://www.heygen.com/) can also auto-generate scene suggestions, music, and captions. For batch work, I usually skip the fancy editing and keep it simple — talking head on a clean background with auto-captions. The content matters more than the production value. I covered this in my breakdown of [lazy-genius AI workflows for solo creators](/posts/my-favorite-lazy-genius-ai-workflows-for-solo-creators/) — the goal is consistent output, not cinematic perfection.
+HeyGen's [Video Agent](https://www.heygen.com/) can also auto-generate scene suggestions, music, and captions. For batch work, I usually skip the fancy editing and keep it simple — talking head on a clean background with auto-captions. The content matters more than the production value. I covered this in my breakdown of [lazy-genius AI workflows for solo creators](/posts/build-your-first-automation-in-15-minutes/) — the goal is consistent output, not cinematic perfection.
 
 Each video takes about 2–3 minutes to render. While one is rendering, you can set up the next. By the time you've queued all five, the first ones are already done.
 
@@ -104,7 +104,7 @@ The first batch took me about 45 minutes because I was tweaking avatar settings 
 
 The biggest lesson: don't try to make each video perfect. The point of batch creation is volume and consistency. A "good enough" video posted every day beats a perfect video posted once a month. HeyGen makes "good enough" look pretty damn good.
 
-If you're already using [Canva](https://www.canva.com/) for design, [ChatGPT](https://chat.openai.com/) for scripting, and HeyGen for video — you've got a [content production pipeline](/posts/i-built-an-entire-content-engine-for-60-month/) that would've required a team of three people two years ago. That's the real unlock.
+If you're already using [Canva](https://www.canva.com/) for design, [ChatGPT](https://chat.openai.com/) for scripting, and HeyGen for video — you've got a [content production pipeline](/posts/enterprise-ai-context-gap-trust-problem-solo-builders/) that would've required a team of three people two years ago. That's the real unlock.
 
 *This is a follow-up to [HeyGen: Make a Talking-Head Video Without Being on Camera](/posts/heygen-talking-head-video-no-camera/) — check that post for a full beginner walkthrough.*
 

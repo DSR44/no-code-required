@@ -43,7 +43,7 @@ Start with ChatGPT. Before anything else, learn how to write a prompt.
 
 The free tier gives you GPT-4o mini, which handles 90% of what a beginner needs: drafting emails, brainstorming ideas, summarizing articles, explaining concepts you don't understand yet. But the real value isn't the output — it's the skill you build. Learning to write clear, specific instructions to an AI is the foundation that makes every other tool on this list useful.
 
-I wrote about [the one prompt that changed everything](/posts/the-one-prompt-that-changed-everything/) — it's the single best starting point if you've never used AI for real work.
+I wrote about [the one prompt that changed everything](/posts/from-prompting-to-graphs-how-ai-workflows-evolved/) — it's the single best starting point if you've never used AI for real work.
 
 **What I'd do first:** Pick one real task you do every week — writing emails, planning meals, researching purchases — and use ChatGPT for it five days in a row. You'll learn more from that experiment than from any course. If you want to understand what's happening under the hood, check out [what an LLM actually is](/posts/what-is-an-llm-no-code-explanation/).
 
@@ -51,7 +51,7 @@ I wrote about [the one prompt that changed everything](/posts/the-one-prompt-tha
 
 Once you can hold a conversation with AI, the next skill is research. [Perplexity](https://perplexity.ai) is the best tool for it right now.
 
-Unlike ChatGPT, which sometimes makes things up (I wrote about [why your AI output sucks](/posts/why-your-ai-output-sucks/) if you've noticed this), Perplexity cites its sources. Every claim links to a real webpage. You can click through and verify. That's not a nice-to-have — it's essential when you're using AI for anything that matters.
+Unlike ChatGPT, which sometimes makes things up (I wrote about [why your AI output sucks](/posts/how-to-build-first-ai-workflow-online-business/) if you've noticed this), Perplexity cites its sources. Every claim links to a real webpage. You can click through and verify. That's not a nice-to-have — it's essential when you're using AI for anything that matters.
 
 The free tier is generous: you get several "Pro" searches per day that use the best models, plus unlimited quick searches. I use it for [comparing tools](/posts/the-tools-i-actually-use-every-day/), checking current pricing, and researching topics I'm writing about.
 
@@ -59,7 +59,7 @@ The free tier is generous: you get several "Pro" searches per day that use the b
 
 ## Which AI writes most like a human?
 
-[ChatGPT](/posts/chatgpt-alternatives-2026-actually-worth-switching/) is great for brainstorming and quick tasks. But when you need something to sound like a human wrote it — a blog post, a proposal, a newsletter — [Claude](https://claude.ai) is better.
+[ChatGPT](/posts/chatgpt-alternatives-2026-task-based-guide/) is great for brainstorming and quick tasks. But when you need something to sound like a human wrote it — a blog post, a proposal, a newsletter — [Claude](https://claude.ai) is better.
 
 Claude's free tier gives you Claude 3.5 Sonnet, which writes with more nuance and less "AI voice" than most alternatives. The difference is subtle but real: Claude writes like someone who reads books. ChatGPT writes like someone who reads the internet. Both are useful. But for anything that needs to sound professional or personal, Claude wins.
 
@@ -83,7 +83,7 @@ This one surprised me. [NotebookLM](https://notebooklm.google.com) is Google's f
 
 Upload your notes, PDFs, articles, or web pages. Then ask questions about your content. NotebookLM answers using only what you uploaded — no hallucinations, no made-up facts, because it's grounded in your sources. It even generates audio summaries that sound like a podcast conversation about your material.
 
-I use it for [researching blog topics](/posts/how-i-use-ai-to-run-two-blogs-without-hiring-anyone/), organizing competitor analysis, and turning scattered notes into structured outlines. The audio summary feature is genuinely useful for absorbing information while doing other things.
+I use it for [researching blog topics](/posts/the-7-ai-tools-id-learn-first-if-i-started-over-in-2026/), organizing competitor analysis, and turning scattered notes into structured outlines. The audio summary feature is genuinely useful for absorbing information while doing other things.
 
 **What I'd do next:** Upload three articles about a topic you're interested in. Ask NotebookLM to find connections between them. Listen to the audio summary. It's a different way to learn.
 

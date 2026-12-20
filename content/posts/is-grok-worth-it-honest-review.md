@@ -40,7 +40,7 @@ Eight tiers, which is honestly too many. Here's what matters:
 - **SuperGrok ($30/mo)** — full model access, image generation, 128K context window
 - **SuperGrok Heavy ($300/mo)** — multi-agent mode, maximum compute
 
-SuperGrok at $30 matches ChatGPT Plus pricing. The free tier is more generous than most competitors — [see how it stacks up against other ChatGPT alternatives](/posts/chatgpt-alternatives-2026-actually-worth-switching/). The 50% promo applies to SuperGrok only, not Heavy.
+SuperGrok at $30 matches ChatGPT Plus pricing. The free tier is more generous than most competitors — [see how it stacks up against other ChatGPT alternatives](/posts/chatgpt-alternatives-2026-task-based-guide/). The 50% promo applies to SuperGrok only, not Heavy.
 
 ## How does Grok 4.5 handle coding tasks?
 
@@ -90,5 +90,5 @@ There's a free tier (not a trial) with limited prompts — roughly 10 every two 
 ## Related reading
 
 - [whether Copilot justifies its price](https://www.nocoderequired.net/posts/20-million-people-pay-microsoft-copilot-should-you/)
-- [ChatGPT alternatives worth trying](https://www.nocoderequired.net/posts/chatgpt-alternatives-2026-seven-tools/)
-- [xAI's lawsuit over deepfakes](https://www.nocoderequired.net/posts/xai-grok-csam-lawsuit-what-it-means/)
+- [ChatGPT alternatives worth trying](https://www.nocoderequired.net/posts/chatgpt-alternatives-2026-task-based-guide/)
+- [xAI's lawsuit over deepfakes](https://www.nocoderequired.net/posts/openai-vs-apple-chatgpt/)

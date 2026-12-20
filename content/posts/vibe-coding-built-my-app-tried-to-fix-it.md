@@ -48,7 +48,7 @@ Here's what nobody warns you about: vibe coding is a one-way street until you le
 
 AI-generated code doesn't break dramatically. It breaks quietly. A state management change here, a data flow assumption there. The app looks fine until you notice your streak says 0 days when it should say 14.
 
-I've written about this before in [the mistakes I made so you don't have to](/posts/the-mistakes-i-made-so-you-dont-have-to/) — the gap between "it works" and "I understand why it works" is where things get expensive.
+I've written about this before in [the mistakes I made so you don't have to](/posts/automate-client-follow-ups-no-code/) — the gap between "it works" and "I understand why it works" is where things get expensive.
 
 ## How do you stop vibe coding from falling apart?
 
@@ -60,7 +60,7 @@ After that first disaster, I spent a week talking to people who actually use AI 
 
 **Test one change at a time.** I made the mistake of asking Cursor to add three features at once. When something broke, I had no idea which change caused it. Now I do one thing, test it, commit it, then move to the next. It takes longer. It also actually works.
 
-**Read the error messages.** I know — they look like gibberish. But [AI can explain errors](/posts/why-your-ai-output-sucks/) just as well as it can write code. Copy the error, paste it into ChatGPT, and ask "what does this mean and how do I fix it?" You'll be surprised how often the fix is one line.
+**Read the error messages.** I know — they look like gibberish. But [AI can explain errors](/posts/how-to-build-first-ai-workflow-online-business/) just as well as it can write code. Copy the error, paste it into ChatGPT, and ask "what does this mean and how do I fix it?" You'll be surprised how often the fix is one line.
 
 ## Which AI coding tools are best for beginners?
 
@@ -80,6 +80,6 @@ Vibe coding works. It genuinely does. But it works the way a power tool works �
 
 The people posting "I built a SaaS in a weekend" aren't lying. But they're also not telling you about the 20 hours they spent debugging after that weekend, or the fact that they had to [learn what a state variable is](/posts/what-is-an-llm-no-code-explanation/) before they could fix their app's data persistence issue.
 
-I still vibe code. I've even figured out [how to make AI output actually useful](/posts/why-your-ai-output-sucks/) instead of generic. I do it almost every day now. But I do it differently — with version control, incremental changes, and enough understanding of the generated code to know when it's about to break. The magic is real. You just have to respect the tool.
+I still vibe code. I've even figured out [how to make AI output actually useful](/posts/how-to-build-first-ai-workflow-online-business/) instead of generic. I do it almost every day now. But I do it differently — with version control, incremental changes, and enough understanding of the generated code to know when it's about to break. The magic is real. You just have to respect the tool.
 
 If you want to try vibe coding, start with a small project, commit constantly, and learn to read error messages before you need to. The barrier to building has never been lower — but the barrier to maintaining still exists. For more on getting started with AI tools the right way, check out [/start-here/](/start-here/).

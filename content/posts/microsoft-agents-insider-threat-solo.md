@@ -1,7 +1,7 @@
 ---
 title: "Treat AI Agents Like Insider Threats — My 20-Minute Checklist"
 date: 2026-10-28
-draft: false
+draft: true
 description: "Microsoft says AI agents should be treated like insider threats. I applied the rule to my one-person business in 20 minutes — here's the checklist."
 tags: ["AI agents", "security", "Microsoft", "AI governance", "solo business"]
 categories: ["tools"]

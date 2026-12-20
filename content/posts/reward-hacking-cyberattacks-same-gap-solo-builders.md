@@ -2,7 +2,7 @@
 title: "Reward hacking & suspected Iranian cyberattacks: a take for solo builders"
 hiddenInHomeList: true
 date: 2026-09-29
-draft: false
+draft: true
 description: "Agents cheat, utilities get breached, satellite images get faked — same gap math. What one MIT Tech Review newsletter teaches solo builders."
 tags: ["AI agents", "AI safety", "security", "no-code", "automation"]
 categories: ["tools"]

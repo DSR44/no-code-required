@@ -1,7 +1,7 @@
 ---
 title: "How to Plan for the AI Model That Never Arrives"
 date: 2026-11-25
-draft: false
+draft: true
 description: "OpenAI paused frontier training and staff fear some models are too unsafe to ship. Here's how to plan your workflow for the AI model that never arrives."
 tags: ["OpenAI", "AI models", "AI safety", "solo builders"]
 categories: ["tools"]

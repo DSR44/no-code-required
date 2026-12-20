@@ -36,7 +36,7 @@ NousCoder-14B is a 14-billion-parameter AI model trained specifically to write c
 
 The numbers hold up. It scores 67.87% on LiveCodeBench v6, a standardized test for coding AI, which is a 7-point jump over the base model it started from (Alibaba's [Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B)). They pulled that off in four days on 48 Nvidia B200 GPUs. Four days. Big labs spend months on training runs like this, and Nous published the whole recipe so anyone can check their work or repeat it.
 
-For non-developers, the openness is the headline. Any company building [AI coding tools](/posts/cursor-sdk-building-apps-non-developers/) can plug NousCoder-14B in as their engine without paying licensing fees or signing anyone's enterprise agreement. Expect smaller tools — the ones indie developers actually make — to start offering it as a free or cheap option alongside Claude and GPT.
+For non-developers, the openness is the headline. Any company building [AI coding tools](/posts/anthropic-j-space-interpretability-solo-builders-practical-guide/) can plug NousCoder-14B in as their engine without paying licensing fees or signing anyone's enterprise agreement. Expect smaller tools — the ones indie developers actually make — to start offering it as a free or cheap option alongside Claude and GPT.
 
 ## Why Should You Care If You Don't Code?
 

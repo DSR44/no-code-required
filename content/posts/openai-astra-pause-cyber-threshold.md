@@ -1,7 +1,7 @@
 ---
 title: "How to Read OpenAI&#39;s Astra Pause: What It Really Shows"
 date: 2026-11-09
-draft: false
+draft: true
 description: "OpenAI's Astra pause reveals how AI safety pause decisions really work. We break down the evidence behind the move and what it signals for the industry."
 tags: ["AI tools", "AI safety", "OpenAI", "no-code"]
 categories: ["tools"]

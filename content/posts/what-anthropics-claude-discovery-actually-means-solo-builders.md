@@ -2,7 +2,7 @@
 title: "Claude's J-Space Discovery: What Solo Builders Need to Know"
 hiddenInHomeList: true
 date: 2026-07-22
-draft: false
+draft: true
 description: "MIT Tech Review's CS PhD interview breaks down Claude's J-Space discovery. Here's what solo builders should actually change in their AI workflows."
 tags: ["Anthropic", "Claude", "AI tools", "solo builders", "AI research"]
 categories: ["tools"]

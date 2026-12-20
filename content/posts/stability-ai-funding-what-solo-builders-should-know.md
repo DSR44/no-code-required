@@ -2,7 +2,7 @@
 title: "Stability AI's $76M Round: What Solo Builders Should Know"
 hiddenInHomeList: true
 date: 2026-08-27
-draft: false
+draft: true
 description: "Stability AI raised $76M from music labels and EA. Discover what this funding shift means for solo builders, the no-code movement, and independent AI creators."
 tags: ["AI tools", "Stable Diffusion", "AI image generation", "solo builders", "no-code"]
 categories: ["tools"]

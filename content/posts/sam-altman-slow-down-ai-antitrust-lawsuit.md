@@ -2,7 +2,7 @@
 title: "Even Sam Altman Wants to Slow Down AI Now"
 hiddenInHomeList: true
 date: 2026-09-22
-draft: false
+draft: true
 description: "Sam Altman endorsed slowing AI down. Now four subscribers are suing the labs over the pact. What the antitrust lawsuit means for what you pay."
 tags: ["AI tools", "no-code", "AI policy"]
 categories: ["tools"]

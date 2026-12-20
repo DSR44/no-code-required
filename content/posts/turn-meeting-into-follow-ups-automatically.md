@@ -1,7 +1,7 @@
 ---
 title: "Automate Meeting Follow-Ups Easily with No Code Required"
 date: 2026-12-18
-draft: false
+draft: true
 description: "Pocket sold 600K notetaker pucks and is launching an agent that acts on your notes. Here's the 20-minute meeting-to-follow-ups pipeline that needs no hardware."
 tags: ["automation", "AI tools", "productivity", "no-code"]
 categories: ["tools"]

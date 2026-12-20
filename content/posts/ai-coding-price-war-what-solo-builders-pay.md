@@ -43,7 +43,7 @@ The honest comparison: on raw pricing, the differences are small enough that the
 
 ## Where pricing actually matters
 
-The price conversation gets interesting at scale. If you are running automated workflows — [client follow-ups](/posts/automate-client-follow-ups-no-code/), [customer message handling](/posts/ai-handle-customer-messages-solopreneur/), or content generation pipelines — you are consuming millions of tokens per week, not per month. At that volume, the per-token cost differences add up.
+The price conversation gets interesting at scale. If you are running automated workflows — [client follow-ups](/posts/automate-client-follow-ups-no-code/), [customer message handling](/posts/local-llms-on-your-laptop-2026/), or content generation pipelines — you are consuming millions of tokens per week, not per month. At that volume, the per-token cost differences add up.
 
 Here is a rough calculation for a solo builder running 3 automated workflows daily:
 
@@ -63,7 +63,7 @@ This is why I recommend testing any new model on a low-stakes project before tru
 
 ## How to pick the right model for your budget
 
-**If you are just starting out:** Use the free tiers. All three providers offer free access for light usage. Build your first [automation](/posts/build-your-first-automation-in-15-minutes/) or [chatbot](/posts/build-your-own-ai-chatbot-in-30-minutes/) without paying anything. Upgrade only when you hit the limits.
+**If you are just starting out:** Use the free tiers. All three providers offer free access for light usage. Build your first [automation](/posts/build-your-first-automation-in-15-minutes/) or [chatbot](/posts/how-to-build-first-ai-workflow-online-business/) without paying anything. Upgrade only when you hit the limits.
 
 **If you are building client work:** Reliability matters more than price. Use whichever model gives you the most consistent results for your specific use case. Test all three on the same task and compare the outputs, not the benchmarks.
 

@@ -2,7 +2,7 @@
 title: "OpenAI&#39;s Browser Shutdown: Impact on No-Code Workers"
 hiddenInHomeList: true
 date: 2026-07-23
-draft: false
+draft: true
 description: "OpenAI sunset Atlas, merged Codex, and hit 10M agent users. What the product shake-up means for non-coders using AI to get work done."
 tags: ["AI tools", "OpenAI", "automation", "ChatGPT Work"]
 categories: ["tools"]

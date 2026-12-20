@@ -39,13 +39,13 @@ Meta is pitching Spark against Anthropic's Claude (which powers Claude Code) and
 
 ## Why does this matter for solo builders using AI tools?
 
-If you build with [Make.com automations](/posts/build-your-first-automation-in-15-minutes), [AI chatbots](/posts/build-your-own-ai-chatbot-in-30-minutes), or tools like Cursor and Replit, a new major player in coding AI helps you in three ways.
+If you build with [Make.com automations](/posts/build-your-first-automation-in-15-minutes), [AI chatbots](/posts/how-to-build-first-ai-workflow-online-business/), or tools like Cursor and Replit, a new major player in coding AI helps you in three ways.
 
 **Price pressure.** Every new competitor drives down token costs. Meta's pricing is already competitive, and if they follow the Llama playbook (open-source, aggressive pricing), costs could drop further. For solo builders running on thin margins, cheaper tokens mean more experimentation without worrying about API bills.
 
 **Less lock-in.** Building your entire workflow around one AI provider is risky. If Anthropic raises prices or OpenAI changes their API, you are stuck. A credible third option from Meta gives you a fallback.
 
-**Agentic capability at lower cost.** Spark is designed to handle multi-step tasks autonomously — the kind of work you currently chain together with [Zapier or Make.com](/posts/ai-handle-customer-messages-solopreneur). If Spark can reliably orchestrate workflows, it could replace parts of your automation stack.
+**Agentic capability at lower cost.** Spark is designed to handle multi-step tasks autonomously — the kind of work you currently chain together with [Zapier or Make.com](/posts/local-llms-on-your-laptop-2026/). If Spark can reliably orchestrate workflows, it could replace parts of your automation stack.
 
 ## What are the limitations of Muse Spark 1.1?
 

@@ -2,7 +2,7 @@
 title: "Building the Web of AI — Free, No Code Required"
 hiddenInHomeList: true
 date: 2026-08-05
-draft: false
+draft: true
 description: "Current AI is building open, public AI infrastructure with $400M in funding — and it's free. Here's what solo builders need to know."
 tags: ["AI tools", "open source", "no-code", "automation"]
 categories: ["tools"]

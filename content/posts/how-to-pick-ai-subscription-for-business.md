@@ -33,7 +33,7 @@ New spending data from Ramp — the corporate card company whose customers inclu
 
 Here's the citable version of what happened: among Ramp's paying business customers, Anthropic overtook OpenAI in May at 41% vs 39% and stretched to roughly 44% vs 40% by July; in Q3, OpenAI is growing faster again, credited to GPT-5.6 Sol's developer adoption. Meanwhile the paid market itself expanded from 50% of Ramp customers in March to about 56% by July. Leadership flips every couple of months, and nobody's share is safe.
 
-And this matters more than the stock-market-style scoreboard, because the same forces flipping enterprise spending — model quality swings, price changes, [data retention rules](/posts/who-decides-when-ai-is-too-dangerous/) — apply to your one-person subscription too. The hardware race I covered in [OpenAI's device plans](/posts/openai-family-of-devices-solo-builders/) is a long game; your subscription bill is this month's game.
+And this matters more than the stock-market-style scoreboard, because the same forces flipping enterprise spending — model quality swings, price changes, [data retention rules](/posts/who-decides-when-ai-is-too-dangerous/) — apply to your one-person subscription too. The hardware race I covered in [OpenAI's device plans](/posts/gemini-free-ai-images-solopreneurs-2026/) is a long game; your subscription bill is this month's game.
 
 ## What does the Ramp data actually say?
 
@@ -66,7 +66,7 @@ The percentages hide the dollars. Ramp declined to share spending amounts, so a 
 
 And sticky spending is a myth so far. The whole point of the data is that businesses flip back and forth. Anyone selling you "the one AI to commit to" is selling a prediction nobody — including the market — can make. The switching costs are real for you anyway: big companies churn subscriptions because they have procurement teams, while you have muscle memory, saved prompts, and custom instructions. Every switch resets that. Switch for a real reason, not a headline.
 
-This is the same discipline from [ChatGPT alternatives worth actually switching to](/posts/chatgpt-alternatives-2026-actually-worth-switching/): switch on capability and terms, not on leaderboard vibes.
+This is the same discipline from [ChatGPT alternatives worth actually switching to](/posts/chatgpt-alternatives-2026-task-based-guide/): switch on capability and terms, not on leaderboard vibes.
 
 ## Should I even bother switching AI tools right now?
 

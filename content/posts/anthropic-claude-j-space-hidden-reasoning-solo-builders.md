@@ -2,7 +2,7 @@
 title: "Claude’s J-Space: Essential Insights for Solo AI Builders"
 hiddenInHomeList: true
 date: 2026-07-22
-draft: false
+draft: true
 description: "Anthropic discovered a hidden reasoning layer inside Claude called J-Space. Here's what solo builders running AI agents need to know about trust."
 tags: ["Anthropic", "Claude", "AI agents", "solo builders", "AI safety"]
 categories: ["tools", "industry"]

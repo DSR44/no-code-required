@@ -66,11 +66,11 @@ That's the difference between an agent that feels magical and one that feels slo
 
 This isn't science fiction. You can set up agents today that handle real tasks:
 
-**Research and summarization.** Tell an agent to find the latest articles on a topic, read them, and give you a summary. It uses a [web search tool](/posts/webmcp-web-standard-ai-agents-browser/) and a reading tool — you get the summary in seconds.
+**Research and summarization.** Tell an agent to find the latest articles on a topic, read them, and give you a summary. It uses a [web search tool](/posts/how-ai-calls-other-tools/) and a reading tool — you get the summary in seconds.
 
 **Email management.** An agent reads your inbox, filters out the noise, and tells you what needs a response. Some can even draft replies for you.
 
-**Content publishing.** An agent can write a post, generate an image, schedule it on [multiple platforms](/posts/aitoearn-free-scheduling-tool-pays-you-to-post/), and track the results — all from one instruction.
+**Content publishing.** An agent can write a post, generate an image, schedule it on [multiple platforms](/posts/white-label-cal-com-resell/), and track the results — all from one instruction.
 
 **Data analysis.** Hand an agent a spreadsheet and ask a question. It reads the data, runs the numbers, and gives you an answer with a chart. No pivot tables required.
 

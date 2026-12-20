@@ -73,5 +73,5 @@ Start small. Test it with a photo of your grocery list. Then try uploading a pic
 ## Related reading
 
 - [ChatGPT Work: 3 Costly First-Workflow Mistakes — No Code Req](https://www.nocoderequired.net/posts/chatgpt-work-setup-guide-credits-mistakes/)
-- [How to Lock Down ChatGPT Data Privacy After OpenAI's 53-Imag](https://www.nocoderequired.net/posts/chatgpt-data-privacy-training-opt-out/)
+- [How to Lock Down ChatGPT Data Privacy After OpenAI's 53-Imag](https://www.nocoderequired.net/posts/microsoft-broke-free-from-openai-what-that-means/)
 - [ChatGPT Education Study Retracted: What Went Wrong | No Code](https://www.nocoderequired.net/posts/chatgpt-education-study-retracted-what-went-wrong/)

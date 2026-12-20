@@ -2,7 +2,7 @@
 title: "Graphs vs Loops: Choosing the Right AI Workflow Map"
 hiddenInHomeList: true
 date: 2026-09-27
-draft: false
+draft: true
 description: "Agent loops beat graphs on sequential tasks; graphs win on branching and parallel work. A decision checklist to pick the right shape for your workflow."
 tags: ["AI agents", "AI workflows", "automation", "no-code"]
 categories: ["tools"]

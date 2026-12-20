@@ -2,7 +2,7 @@
 title: "Gemini 3.5 Flash Cyber: Security AI at a Fraction of Claude Cost"
 hiddenInHomeList: true
 date: 2026-08-08
-draft: false
+draft: true
 description: "Discover how Gemini 3.5 Flash Cyber delivers enterprise security AI at a fraction of Claude Mythos cost. Evidence-based benchmarks, pricing, and setup—no code required."
 tags: ["AI tools", "cybersecurity", "Google", "no-code"]
 categories: ["tools"]

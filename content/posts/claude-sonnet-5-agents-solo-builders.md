@@ -58,7 +58,7 @@ But there's a catch nobody's talking about: Sonnet 5 uses a new tokenizer that p
 
 ## How does Sonnet 5 affect existing no-code AI workflows?
 
-If you're running any kind of AI agent setup — whether that's [automated client follow-ups](/posts/automate-client-follow-ups-no-code/), [building your own chatbot](/posts/build-your-own-ai-chatbot-in-30-minutes/), or [running first automations](/posts/build-your-first-automation-in-15-minutes/) — Sonnet 5 changes the cost equation dramatically.
+If you're running any kind of AI agent setup — whether that's [automated client follow-ups](/posts/automate-client-follow-ups-no-code/), [building your own chatbot](/posts/how-to-build-first-ai-workflow-online-business/), or [running first automations](/posts/build-your-first-automation-in-15-minutes/) — Sonnet 5 changes the cost equation dramatically.
 
 The model is now the default for Free and Pro Claude users. That means if you're on a $20/month Pro plan, you're already running Sonnet 5 without doing anything. For API users, the migration is straightforward: swap your model ID to `claude-sonnet-5` and you're done.
 
