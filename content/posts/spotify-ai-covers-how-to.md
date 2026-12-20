@@ -1,9 +1,10 @@
 ---
-title: "Make a Legal AI Cover on Spotify in 2 Minutes — No Code Needed"
+title: "Spotify AI Covers: What's Confirmed, What's Rumour, and How to Do It Today"
+seo_title: "Spotify AI Covers: What's Confirmed and What's Still Rumour"
 hiddenInHomeList: true
 date: 2026-06-22
 draft: false
-description: "I'll show you exactly how to create a legal AI cover on Spotify using Spotify Kit AI. Step-by-step, no jargon, ready in 2 minutes."
+description: "Spotify's licensed AI covers tool is reported for Q1 2027 at $4-5 a month. What's confirmed, what's rumour, and what you can do today."
 tags: ["AI tools", "Spotify", "AI music", "no-code"]
 categories: ["tools"]
 slug: "spotify-ai-covers-how-to"
@@ -15,16 +16,18 @@ cover:
   alt: "Person at laptop creating an AI music cover with headphones and Spotify interface"
 lastmod: 2026-08-01
 faqs:
-  - q: "Is it legal to create AI covers and upload them to Spotify?"
-    a: "Yes, when you use Spotify's official tools like Spotify Kit AI, you're operating within their terms of service. The key is using licensed or original content and following the platform's guidelines for AI-generated music."
-  - q: "How long does it take to make an AI cover for Spotify?"
-    a: "With Spotify Kit AI, the process can be completed in about 2 minutes once you have your source material ready. The tool handles the complex audio processing automatically."
-  - q: "Do I need music production experience to create an AI cover?"
-    a: "No, Spotify Kit AI is designed for beginners with no technical background. The step-by-step process guides you through uploading your audio and selecting the AI voice style."
-  - q: "Can I monetize AI-generated covers on Spotify?"
-    a: "Yes, AI covers created through Spotify's official tools can be distributed and monetized like any other track, provided you comply with their content policies and have the necessary rights to the original material."
+  - q: "Is Spotify's AI covers tool available yet?"
+    a: "No. Spotify announced licensing agreements for fan-made covers and remixes with Universal Music Group in May 2026, Kobalt in August 2026 and Believe in October 2026. Reports in October 2026 said the tool would launch in Q1 2027 at around $4-5 a month. Verified 20 December 2026."
+  - q: "Can I make a legal AI cover on Spotify right now?"
+    a: "Not inside Spotify, because the tool has not launched. Third-party voice tools exist today, but the legal position for covers of copyrighted songs is unresolved and depends on the rights holder. Spotify's licensed path only covers artists who opted in."
+  - q: "Do I need music production experience to make an AI cover?"
+    a: "Not much. The third-party workflow is four steps: capture the audio, separate the vocals, convert the voice, then mix it back. Vocal isolation tools such as LALAL.AI and Moises do the hard part, and a free editor like Audacity handles the mix."
+  - q: "Can I monetise an AI cover made with Spotify's tool?"
+    a: "No. The announced feature is for fan-made covers and remixes inside Spotify, not for commercial release. Releasing a cover on streaming platforms or selling it needs permission from the rights holders of both the recording and the composition."
 ---
 {{< audio src="/audio/spotify-ai-covers-how-to.mp3" >}}
+
+*Last verified: 20 December 2026. Product status and pricing checked against Spotify's newsroom and trade reporting on that date - sources at the end.*
 
 I've been making AI music for months — I even [released an album without knowing theory](/posts/ai-music-i-made-an-album-without-knowing-theory/) — but there was always one problem: you couldn't legally use someone else's song. That just changed.
 
@@ -46,14 +49,14 @@ There are two paths: the Spotify built-in feature (once it rolls out fully) and 
 
 ### Option 1: Spotify's built-in AI covers (Premium only)
 
-This is still rolling out, but here's what we know:
+The tool has **not launched**. As of 20 December 2026 this is what is actually on the record:
 
 1. **You need Spotify Premium** — free tier won't get access
 2. **Find a participating song** — not every Universal Music track is included; look for the AI remix badge
 3. **Select "AI Cover" from the song menu** — Spotify will let you pick from available voice models
 4. **Generate and share** — the output lives in your Spotify library and can be shared on social
 
-The feature is currently in beta, so access is limited. But when it fully launches, it'll be the easiest way to create a legal Spotify AI cover.
+Reports in October 2026 put the launch in **Q1 2027**, priced at roughly **$4-5 a month**, for Premium subscribers. Treat that as reported, not confirmed: Spotify has announced the licensing deals but not a hard launch date.
 
 ### Option 2: Third-party Spotify AI cover tools
 
@@ -76,6 +79,13 @@ When you use a tool like Kits.AI, you're essentially creating a derivative work.
 **My rule of thumb:** If you're making AI covers for fun and sharing them casually on social media, you're probably fine — especially if you're not monetizing. But if you're planning to release it on streaming platforms or use it commercially, you need explicit permission.
 
 The industry is catching up fast. A recent report from the **RIAA** noted that AI-generated music accounted for over **100,000 uploads per day** to streaming platforms in 2023. That volume is forcing platforms and labels to create clear rules. The Spotify deal is just the beginning.
+
+## Sources
+
+- Spotify newsroom, "Spotify and Universal Music Group Announce Landmark Licensing Agreements for Fan-Made Covers and Remixes" (21 May 2026)
+- Spotify newsroom, Kobalt licensing agreement for fan-made covers and remixes (13 August 2026)
+- Spotify newsroom, Believe partnership for licensed fan remixes and covers (20 October 2026)
+- Music Business Worldwide, "Spotify plans Q1 2027 launch for AI covers and remixes tool, weighing $4-$5 monthly price" (30 October 2026)
 
 ## Final thoughts
 
