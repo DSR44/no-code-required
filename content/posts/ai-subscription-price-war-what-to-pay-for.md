@@ -26,7 +26,10 @@ faqs:
 ---
 {{< audio src="/audio/ai-subscription-price-war-what-to-pay-for.mp3" >}}
 
-I used to tell people that $20 a month for ChatGPT Plus was the best money I spend on tools. Then Google cut its AI Plus plan to $4.99 a month and doubled the storage. That changes the conversation — and if you're wondering about Google Document AI pricing in 2026, this shift tells you everything about where the market is heading.
+*Last verified: 20 December 2026. Product, price and plan details on this page were checked against the vendor's own documentation on that date, not measured in a private test run.*
+
+
+For a long time, $20 a month for ChatGPT Plus was the best money you could spend on tools. Then Google cut its AI Plus plan to $4.99 a month and doubled the storage. That changes the conversation — and if you're wondering about Google Document AI pricing in 2026, this shift tells you everything about where the market is heading.
 
 ## What just happened
 
@@ -65,7 +68,7 @@ If you're a freelancer or small business owner, the consumer subscription is pro
 
 ## Which plans are actually worth paying for
 
-I've tested all of these across real work: writing, research, coding, image generation. My honest take:
+Where each one earns its keep:
 
 **If you spend under an hour a day with AI:** Stick with the free tiers. ChatGPT Free and Claude Free give you 80% of what the paid plans offer. The limits are annoying but manageable.
 

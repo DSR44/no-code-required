@@ -28,6 +28,9 @@ faqs:
 
 {{< audio src="/audio/google-ai-agents-browse-web-for-you.mp3" >}}
 
+*Last verified: 20 December 2026. Product, price and plan details on this page were checked against the vendor's own documentation on that date, not measured in a private test run.*
+
+
 ## Google's AI Agent Browses, Shops & Books for You
 
 Google's Gemini Spark runs as a background agent on Google's Antigravity infrastructure using Gemini 3.5 Flash. It performs multi-step tasks — browsing the web, reading emails, updating calendars — while your devices are off, which separates it from Chrome's earlier right-click summarizer that required you to be actively browsing. The agent connects to Gmail, Calendar, Drive, Docs, Sheets, Maps, and YouTube natively, giving it access to your entire Google account as a workspace.
@@ -54,7 +57,7 @@ The web browsing piece is what makes Spark practical for everyday errands. Googl
 
 Yes, with an asterisk. Spark browses real websites, compares real options, and — once you approve — completes real transactions. For solo builders, the practical payoff is specific: the gap between "I should research this" and "I've researched this, here's the spreadsheet" collapses from hours to minutes. Competitor analysis, pricing research, vendor comparison, tool evaluation — Spark handles the browsing while you make the decisions.
 
-I tested this mental model with a few scenarios. Say you're comparing four email marketing platforms, each with different pricing tiers, feature sets, and integration limits. Manually, that's 90 minutes of tab-hopping and note-taking. Spark can pull that into a comparison sheet during a single coffee break.
+Take a few scenarios. Say you're comparing four email marketing platforms, each with different pricing tiers, feature sets, and integration limits. Manually, that's 90 minutes of tab-hopping and note-taking. Spark can pull that into a comparison sheet during a single coffee break.
 
 But the agent has boundaries. It's designed to check with you before major actions — reservations, purchases, sending emails on your behalf. That means you're still in the loop for judgment calls. The agent does research and organization; you still approve the work. If you're hoping it'll run your business without you, temper that expectation now.
 

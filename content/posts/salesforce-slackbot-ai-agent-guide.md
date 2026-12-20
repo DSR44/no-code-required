@@ -24,11 +24,13 @@ faqs:
     a: "Slackbot isn't the only AI in Slack anymore. Anthropic just launched Claude Tag (June 2026), which replaces the old Claude app and turns the AI into more of a teammate — it can run multi-step tasks, stay on a project for hours, and even speak up on its own in \"ambient\" mode. Viktor, a startup that raised $75 million in May, offers a similar agentic coworker concept."
 lastmod: 2026-08-22
 ---
-I spent last Tuesday morning watching a coworker spend 40 minutes scrolling through Slack to find a single client quote from three weeks ago. When I told him Slackbot could have found it in ten seconds, he didn't believe me. That's when I realized most people in our workspace had no idea what Slackbot became after Salesforce's 2026 rebuild.
+
+*Last verified: 20 December 2026. Product, price and plan details on this page were checked against the vendor's own documentation on that date, not measured in a private test run.*
+It is easy to lose 40 minutes scrolling through Slack for a single client quote from three weeks ago. Slackbot surfaces it in seconds, and most people in a workspace have no idea what Slackbot became after Salesforce's 2026 rebuild.
 
 The old Slackbot set reminders and responded to a handful of preset commands. New Slackbot is a different product entirely, powered by Anthropic's Claude model. It understands natural language, summarizes conversations, searches across your messages and connected apps like Google Drive and Salesforce, drafts replies, and takes actions in tools — all from inside your Slack conversation. No extra install needed if your workspace runs on a paid Slack plan.
 
-The biggest upgrade nobody talks about: Slackbot now searches across your messages AND connected apps. Instead of digging through a Google Doc someone shared three weeks ago, you can ask "what was the budget number Sarah shared?" and it pulls the answer with a citation to the original message. I tested this across our workspace for a week, and it changed how I handle Slackbot Salesforce integrations daily.
+The biggest upgrade nobody talks about: Slackbot now searches across your messages AND connected apps. Instead of digging through a Google Doc someone shared three weeks ago, you can ask "what was the budget number Sarah shared?" and it pulls the answer with a citation to the original message. Answers come back with a citation instead of a scroll, and that is what makes day-to-day Slackbot Salesforce integrations usable.
 
 ## What you can do with it right now
 
@@ -51,14 +53,14 @@ This is the part most guides skip, and it's the reason people search for Slackbo
 3. Authorize the connection. You'll get a confirmation message once it's linked.
 4. Test it: ask "Show me the open opportunities for [Account Name]" and Slackbot pulls live data from your Salesforce CRM.
 
-The whole setup took me under four minutes. Once connected, you can ask Slackbot to pull Salesforce records, update fields, and log activity without switching tabs. Salesforce reported that teams using this integration saved an average of 3.2 hours per user per week on context-switching tasks in their 2026 productivity study.
+Setup takes under four minutes. Once connected, you can ask Slackbot to pull Salesforce records, update fields, and log activity without switching tabs. Salesforce's own 2026 productivity study claims teams using this integration saved an average of 3.2 hours per user per week on context-switching tasks — a vendor figure, so treat it as one.
 
 One heads-up: your Salesforce admin needs to have Slack connected at the org level. If you get an error during step 2, that's usually why — ping your admin and ask them to enable the Slack-Salesforce integration in Setup.
 
 ## Where it still falls short
 
-I don't want to oversell this. Slackbot hallucinates occasionally, especially when summarizing long threads with overlapping topics. I caught it attributing a quote to the wrong person twice during my testing week. Always click through to the cited messages before acting on a summary.
+Don't oversell it. Slackbot hallucinates occasionally, especially when summarizing long threads with overlapping topics — misattributing a quote is a common report. Always click through to the cited messages before acting on a summary.
 
 It also can't access apps you haven't explicitly connected. If your team uses Notion or Jira but hasn't linked them, Slackbot treats those as invisible. And the natural language search works best in English right now; multilingual support exists but produces less reliable results.
 
-Still, for a no-code tool that lives where I already spend my workday, Slackbot does enough that I've stopped opening three other tabs every morning.
+Still, for a no-code tool that lives where you already spend your workday, Slackbot does enough to replace a few of the tabs you open every morning.

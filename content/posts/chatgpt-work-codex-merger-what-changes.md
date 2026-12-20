@@ -26,6 +26,9 @@ lastmod: 2026-08-08
 ---
 {{< audio src="/audio/chatgpt-work-codex-merger-what-changes.mp3" >}}
 
+*Last verified: 20 December 2026. Product, price and plan details on this page were checked against the vendor's own documentation on that date, not measured in a private test run.*
+
+
 If you've been using ChatGPT for everyday tasks — drafting emails, brainstorming content, organizing ideas — the latest round of OpenAI changes might feel like someone rearranged your kitchen while you were sleeping. **ChatGPT Work just absorbed Codex**, Atlas is getting the axe, and there's a new model (GPT-5.6) layered on top. If you're not a developer, the immediate question is simple: does any of this matter to me? The answer is yes, but probably not the way the press release suggests. If you've been following the [agent consolidation trend](/posts/openai-agent-consolidation-what-changes/), this is OpenAI's version of "one app to rule them all."
 
 ## What actually changed (no jargon)
@@ -40,7 +43,7 @@ Atlas, the dedicated web browser OpenAI launched less than nine months ago, is b
 
 ## The pricing reality check
 
-This is where it gets real for non-coders. ChatGPT Work uses a credit system, and credits burn faster than you'd expect on complex tasks. Plans go up to $100 per month, with [built-in usage limits](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-freegopluspro) that vary by tier.
+This is where it gets real for non-coders. ChatGPT Work uses a credit system, and credits burn faster than you'd expect on complex tasks. Work shares the same credit pool and usage limits as Codex, and plans run from free tiers up to business seats at around $100 per month, with [built-in usage limits](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-freegopluspro) that vary by tier.
 
 The key distinction: **ChatGPT Work tasks use more credits than regular chat.** OpenAI says this openly — "complex tasks may use more of your plan's included usage." For non-coders, this means a workflow that runs for an hour researching, compiling, and formatting could eat through a meaningful chunk of your monthly allowance.
 

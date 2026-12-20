@@ -19,14 +19,17 @@ faqs:
   - q: "Can I use Remotion for professional video production?"
     a: "Yes, Remotion is suitable for professional use, especially for data-driven or templated videos like news graphics, social media content, or personalized video messages. It produces high-quality, programmable output that can be integrated into automated workflows. However, it may not replace a full-featured editor for complex, narrative-driven film editing."
   - q: "Is Remotion free to use for commercial projects?"
-    a: "Yes, Remotion is open-source under the MIT license, which allows free use in commercial projects. You can create and sell videos made with it without licensing fees. The company also offers optional paid plans for cloud rendering and team features."
+    a: "Not MIT — Remotion ships under its own license: free for individuals and companies of up to three people, with a paid Company License above that. You can sell the videos you make either way, because the fee is about the tool, not the output. Optional paid plans cover cloud rendering and team features."
   - q: "What are the main advantages of coding videos instead of using an editor?"
     a: "Coding videos with tools like Remotion enables version control, easy updates, and dynamic content generation from data sources. It's particularly powerful for creating many similar videos efficiently, like personalized marketing clips or data visualizations. This method also allows seamless integration with other web technologies and APIs."
 lastmod: 2026-08-22
 ---
 {{< audio src="/audio/remotion-the-open-source-tool-that-renders-videos-from-code.mp3" >}}
 
-I've spent the last few months building video automation tools for clients, and the question I get asked most isn't "how does it work?" It's "is Remotion open source?" The answer matters because it determines whether you can actually use it in production without unexpected licensing headaches. Yes, Remotion is open source under the MIT license. You can use it commercially, modify it, and self-host the rendering process. That single fact changes the economics of video production for anyone who needs to generate more than a handful of videos.
+*Last verified: 20 December 2026. Product, price and plan details on this page were checked against the vendor's own documentation on that date, not measured in a private test run.*
+
+
+The question that comes up most about Remotion isn't "how does it work?" It's "is Remotion open source?" It matters, because the answer decides whether you can use it in production without a licensing headache. Yes — with one condition that trips people up. Remotion is not MIT-licensed; it uses its own license — free for individuals and companies of up to three people, paid above that. So you can use it commercially, modify it and self-host the rendering process, and if you are small, that costs nothing. That single fact changes the economics of video production for anyone who needs to generate more than a handful of videos.
 
 Remotion is an open-source framework that turns React components into video frames. You write JavaScript code describing what should happen at each frame, and Remotion renders it as an actual MP4 file. No timeline editor, no drag-and-drop interface. Just code that outputs video.
 
@@ -50,11 +53,11 @@ Here's the simplified version:
 
 ## The open-source question everyone asks
 
-I mentioned the MIT license earlier, but let me unpack why developers keep searching "is Remotion open source" over and over. The concern isn't philosophical — it's practical. Many video generation tools operate on a SaaS model where you upload assets to their servers, pay per render, and lose access if the company pivots or shuts down.
+I mentioned the license earlier, but let me unpack why developers keep searching "is Remotion open source" over and over. The concern isn't philosophical — it's practical. Many video generation tools operate on a SaaS model where you upload assets to their servers, pay per render, and lose access if the company pivots or shuts down.
 
-Remotion sidesteps that entirely. The core framework is MIT-licensed on GitHub with over 18,000 stars and active contributions from hundreds of developers. You install it via npm, render on your own infrastructure, and own the output files completely. No vendor lock-in, no per-minute pricing surprises.
+Remotion sidesteps that entirely. The core framework is source-available on GitHub, with an active contributor base and thousands of stars. You install it via npm, render on your own infrastructure, and own the output files completely. No vendor lock-in, no per-minute pricing surprises.
 
-There's a commercial "Remotion Studio" product that adds a visual preview editor and cloud rendering, but the framework itself remains free. For teams generating thousands of videos monthly — think e-commerce product showcases, personalized marketing clips, or automated social content — self-hosting the renderer can cut costs by 80-90% compared to per-render SaaS pricing.
+There's a commercial "Remotion Studio" product that adds a visual preview editor and cloud rendering, but the framework itself is free for individuals and companies of up to three people. For teams generating thousands of videos monthly — think e-commerce product showcases, personalized marketing clips, or automated social content — self-hosting the renderer can cut costs by 80-90% compared to per-render SaaS pricing.
 
 The trade-off? You need a Node.js environment with enough CPU and memory to handle rendering. A 30-second 1080p video might take 2-5 minutes to render on a standard cloud instance. For batch jobs, you'll want to set up a queue system like BullMQ or use Remotion's built-in Lambda rendering for parallel processing across AWS infrastructure.
 ## Related reading

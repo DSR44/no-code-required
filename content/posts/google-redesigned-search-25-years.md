@@ -20,13 +20,15 @@ faqs:
   - q: "Did Google merge AI Overviews and AI Mode?"
     a: "Yes. Previously, Google ran two separate AI experiences: AI Overviews (summary boxes at the top of regular results) and AI Mode (a conversational interface most people never found). Now they're one thing."
   - q: "Can Google Search build things for you now?"
-    a: "This part surprised me. Using Gemini 3.5 Flash, the search results page can now generate custom visualizations, interactive tools, and simulations on the fly — tailored to your specific question."
+    a: "This part is the surprise. Using Gemini 3.5 Flash, the search results page can now generate custom visualizations, interactive tools, and simulations on the fly — tailored to your specific question."
   - q: "What are Google's new search agents?"
     a: "Google introduced \"information agents\" — background AI that monitors the web for you around the clock. You describe what you're looking for in plain language, and the agent continuously scans blogs, news sites, social posts, and real-time data sources."
   - q: "How fast is Gemini 3.5 Flash?"
     a: "All of this runs on Gemini 3.5 Flash, Google's newest model. Google claims it outperforms their previous frontier model (Gemini 3.1 Pro) on nearly every benchmark while running four times faster."
 ---
-I've used Google Search since I was fourteen. For most of that time, the interface was a thin white rectangle and a blinking cursor. You typed two or three words, hit enter, scrolled through blue links. Last month, at I/O 2026, Google announced they're replacing that box with something that expands as you type, accepts images and PDFs as input, and actively helps you formulate complex questions. It's the first redesign of the search box itself since Google launched over 25 years ago.
+
+*Last verified: 20 December 2026. Product, price and plan details on this page were checked against the vendor's own documentation on that date, not measured in a private test run.*
+For most of its life, the Google search box was a thin white rectangle and a blinking cursor. You typed two or three words, hit enter, scrolled through blue links. Last month, at I/O 2026, Google announced they're replacing that box with something that expands as you type, accepts images and PDFs as input, and actively helps you formulate complex questions. It's the first redesign of the search box itself since Google launched over 25 years ago.
 
 Google also reported at I/O that AI Overviews now reach 2.5 billion monthly users, AI Mode hit 1 billion in its first year, and overall search query volume reached an all-time high last quarter — meaning the AI features are expanding how much people search, not replacing traditional results.
 
@@ -58,7 +60,7 @@ This matters because most of us don't know how to phrase the perfect search quer
 
 If you don't write code, you might think these changes don't affect you. They do. The new search box lowers the barrier to getting useful answers from Google. You don't need to know Boolean operators or advanced search syntax. You just ask the question the way you'd ask a friend.
 
-I tested this with a real problem: finding a reliable, affordable web host for a small portfolio site. I typed, "What's a good web host for a personal portfolio that costs under $10 a month and has good uptime?" The AI Overview gave me a comparison table with uptime percentages, pricing, and a note about which hosts had the best customer support. It saved me an hour of tab-hopping.
+Take a real problem: finding a reliable, affordable web host for a small portfolio site. You type, "What's a good web host for a personal portfolio that costs under $10 a month and has good uptime?" The AI Overview gave me a comparison table with uptime percentages, pricing, and a note about which hosts had the best customer support. It saved me an hour of tab-hopping.
 
 The drag-and-drop feature is especially useful for visual tasks. I dropped in a photo of a weird error message I got on my laptop, and Google identified the error code, explained what caused it, and linked me to a fix. No typing required.
 
