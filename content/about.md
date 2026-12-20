@@ -31,16 +31,6 @@ Full origin story → [I didn't plan to learn AI](/posts/i-didnt-plan-to-learn-a
 
 Topics: AI writing, image generation, no-code automation, APIs, GitHub, webhooks, content systems, and video tools.
 
-## Proof I've built things
-
-This isn't theory. I've shipped:
-
-- **[CoachMetrics](https://coachmetrics.app)** — AI SaaS that predicts client churn for fitness coaches
-- **[Code Collab](https://codecollab.net)** — a network for fitness professionals
-- **[The Infinity Engine](https://constellationcompiler.art)** — deterministic math tools (SHA-256)
-- **[Password Engine](https://password-engine.art)** — zero-storage deterministic passwords
-- **[Resonance Engine](https://resonanceengine.art)** — trend discovery via math + social signals
-
 ## How I research
 
 I check tools against primary sources — official docs and established references — not random Reddit threads:

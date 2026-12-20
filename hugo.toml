@@ -27,7 +27,7 @@ canonifyURLs = true
 
 [params.schema]
   publisherType = "Organization"
-  sameAs = ["https://www.youtube.com/@manalbuilds", "https://www.nocoderequired.net/"]
+  sameAs = ["https://www.nocoderequired.net/"]
 
 [params.assets]
   favicon = "/favicon.ico"
@@ -54,10 +54,6 @@ canonifyURLs = true
 [params.latestPosts]
   enabled = true
   count = 5
-
-[[params.socialIcons]]
-  name = "youtube"
-  url = "https://www.youtube.com/@manalbuilds"
 
 [menu]
   [[menu.main]]
