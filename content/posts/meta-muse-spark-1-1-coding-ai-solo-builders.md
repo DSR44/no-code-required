@@ -26,9 +26,12 @@ lastmod: 2026-09-05
 ---
 {{< audio src="/audio/meta-muse-spark-1-1-coding-ai-solo-builders.mp3" >}}
 
+*Last verified: 20 December 2026. Claims on this page were checked against Meta's developer documentation and the Artificial Analysis Coding Agent Index on that date, not measured in a private test run.*
+
+
 I've been paying for Claude and [ChatGPT](/posts/chatgpt-alternatives-2026-actually-worth-switching/) for months. They're good. But when Meta dropped Muse Spark 1.1 and I saw "free through the Meta AI app," I closed both subscriptions tabs and started testing. A free AI coding model that scores within a point of GPT-5.5 on agent benchmarks isn't a marketing stunt — it changes what a solo builder can afford to run.
 
-So: is Muse Spark AI free, actually? Yes, with a catch or two I'll get into. What follows is a week of hands-on testing, including the parts that annoyed me.
+So: is Muse Spark AI free, actually? Yes, with a catch or two I'll get into. What follows is what Meta's own documentation says, what independent benchmarks measured, and where the free tier actually pinches.
 
 ## What Muse Spark 1.1 actually is
 
@@ -40,11 +43,11 @@ If you've used [Claude Code](/posts/goose-free-alternative-claude-code/) or Curs
 
 ## How it compares to what you're already using
 
-I tested Muse Spark against my usual stack — [Claude Sonnet 5](/posts/claude-sonnet-5-agents-solo-builders/) for coding and GPT-5 for research. After a week:
+Here is how Muse Spark stacks up against the two models most solo builders already pay for — [Claude Sonnet 5](/posts/claude-sonnet-5-agents-solo-builders/) for coding and GPT-5 for research:
 
 **Context window:** Muse Spark's 1M tokens matches Claude's and beats GPT-5's default. In practice, you can paste your whole project into one conversation and it won't forget files it saw 50 messages ago. For [solo builders](/posts/can-you-make-10k-month-ai-automations/) juggling multiple projects, that's a real quality-of-life improvement.
 
-**Coding quality:** On the agent index, Muse Spark scores 69 versus Claude's 70. Close enough that I stopped noticing which model wrote what by day three. Where it fell behind: refactoring legacy code with lots of implicit dependencies. Claude caught two subtle issues Muse Spark missed.
+**Coding quality:** On the agent index, Muse Spark scores 69 versus Claude's 70. Close enough that the gap stops mattering for most day-to-day work. Where it falls behind: refactoring legacy code with lots of implicit dependencies, the case where a model has to hold a lot of context at once and a missed detail is expensive.
 
 **Speed:** Faster than Claude on long generations, roughly even with GPT-5.
 

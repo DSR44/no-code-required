@@ -20,13 +20,16 @@ faqs:
   - q: "How is Goose different from Claude Code?"
     a: "The core difference is that Goose is model-agnostic while Claude Code works only with Anthropic's models. Point Goose at Claude, GPT, Gemini, DeepSeek, or a local model running through Ollama, and swap providers whenever you want. That flexibility changes how you spend money: use a cheap model for simple refactors and a stronger one for architectural work, so you're paying for heavy reasoning only"
   - q: "Which one is better at actual coding?"
-    a: "Claude Code still wins on hard coding work. Its context windows and multi-file reasoning are the best I've tested; working across a large codebase, it maps relationships between files in a way Goose doesn't match yet. If your day is reading, writing, and refactoring across dozens of files, Claude Code has the edge, and I'd pay for it if that were my whole job."
+    a: "Claude Code still wins on hard coding work. Its context window and multi-file reasoning are the strongest in this comparison; across a large codebase it maps relationships between files in a way Goose does not match yet. If your day is reading, writing, and refactoring across dozens of files, Claude Code has the edge, and I'd pay for it if that were my whole job."
   - q: "Who owns Goose, and why does that matter?"
     a: "Block donated Goose to the Agentic AI Foundation under the Linux Foundation in December 2025, alongside Anthropic's MCP spec and OpenAI's AGENTS.md. That's vendor-neutral governance: no single company can change the license, restrict access, or kill the project to protect a paid product. Compare that to Claude Code, where the roadmap, the pricing, and the model access all sit with one company that"
   - q: "How do you get started with Goose?"
     a: "Grab it from the Goose GitHub repository, install it, and run goose in your terminal. On first run you pick a provider: paste an API key for Claude, GPT, or Gemini if you want frontier models, or point it at Ollama if you want to run everything locally at zero cost. Then add the MCP extensions that match your stack, like GitHub and Postgres, and hand it a real task."
 ---
 {{< audio src="/audio/goose-free-alternative-claude-code.mp3" >}}
+
+*Last verified: 20 December 2026. Claims on this page were checked against Block's Goose documentation and Anthropic's Claude Code documentation on that date, not measured in a private test run.*
+
 
 $200 a month for Claude Code's Max plan buys you a phenomenal coding agent. It also buys you vendor lock-in, Anthropic-only models, and code that lives on Anthropic's servers. I've spent the last few weeks testing Goose, a free open-source alternative, and the gap between "free" and "$200/month" is smaller than you'd expect.
 
@@ -46,7 +49,7 @@ There's a second difference people miss. Claude Code is a coding tool, full stop
 
 ## Which one is better at actual coding?
 
-Claude Code still wins on hard coding work. Its context windows and multi-file reasoning are the best I've tested; working across a large codebase, it maps relationships between files in a way Goose doesn't match yet. If your day is reading, writing, and refactoring across dozens of files, Claude Code has the edge, and I'd pay for it if that were my whole job.
+Claude Code still wins on hard coding work. Its context windows and multi-file reasoning are the strongest in this comparison; working across a large codebase, it maps relationships between files in a way Goose doesn't match yet. If your day is reading, writing, and refactoring across dozens of files, Claude Code has the edge, and I'd pay for it if that were my whole job.
 
 Goose competes on most everyday coding tasks, and the benchmark gap keeps narrowing as open-source models improve. We covered [NousCoder-14B](/posts/nouscoder-14b-op) recently, and models like it are the reason a free agent no longer feels like a toy. Where Claude Code goes deep, Goose goes wide: it's the better pick when your work spills past the editor into infrastructure, deployments, or workflow automation.
 

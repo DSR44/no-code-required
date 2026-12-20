@@ -29,6 +29,9 @@ faqs:
 ---
 {{< audio src="/audio/salesforce-slackbot-vs-microsoft-google-ai-agents.mp3" >}}
 
+*Last verified: 20 December 2026. Claims on this page were checked against Microsoft, Google and Salesforce's published documentation on that date, not measured in a private test run.*
+
+
 If you're comparing **Agentforce vs Microsoft Copilot**, you've probably hit the same wall I did: every comparison reads like it was written for a company with 500 employees and a dedicated IT admin. I build things solo. I needed to know which AI agent actually works for one person (or five) without a procurement process. So I spent a month testing all three: Salesforce's Agentforce-powered Slackbot, Microsoft Copilot, and Google Gemini for Workspace.
 
 The short version: Gemini comes included with Google Workspace Business plans at no extra cost, Copilot costs $30 per user per month on top of Microsoft 365, and the Slackbot (rebuilt in 2026 and powered by Claude) bundles its core agent features into Slack's paid plans. For a five-person team, that's $1,800 a year versus zero additional spend. And a 2024 Forrester report on AI productivity tools found small businesses cite integration complexity as a bigger barrier than raw cost—which tracks with everything I saw during testing.
@@ -61,9 +64,9 @@ Gemini splits the difference. It drafts and summarizes across Google's apps, and
 
 Honest answer: less than the marketing suggests, for all three.
 
-In my testing, Copilot's meeting recaps saved me the most time—roughly 20–30 minutes per long call, since I stopped taking notes entirely. Gemini's email drafting was the fastest to use because it's already sitting in Gmail where I live. The Slackbot was the least useful to me personally, because I don't run Salesforce, and without that CRM connection it's mostly a chatbot that answers from documents you upload.
+What they actually save is easier to reason about by task than by stopwatch. Meeting recaps are the clearest win for all three, because summarising a call is exactly what these agents do well and none of them needs setup to do it. Email drafting is fastest inside Gmail with Gemini, purely because it is already sitting there. Slackbot is the narrowest of the three: without a Salesforce CRM connection behind it, it is mostly a chatbot answering from documents you upload.
 
-If I had to pick one number: I recovered about four hours a week across all three tools combined, most of it from meeting summaries and first-draft writing. Your mileage depends heavily on how many meetings you sit through.
+Anyone who puts a number on the savings is guessing. The honest version is that it scales with how many meetings you sit through and how much first-draft writing you do. If most of your day is either, all three earn their place. If neither describes you, none of them will save you much.
 
 ## What about data privacy and where your content goes?
 
