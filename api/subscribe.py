@@ -11,52 +11,167 @@ import urllib.parse
 from http.server import BaseHTTPRequestHandler
 
 RESEND_API_KEY = os.environ.get("RESEND_API_KEY", "")
-AUDIENCE_ID = os.environ.get("RESEND_AUDIENCE_ID", "")
+SEGMENT_NAME = "nocoderequired"
+BLOG_NAME = "nocoderequired"
 STARTER_KIT_PDF = os.path.join(os.path.dirname(__file__), "assets", "the-0-dollar-ai-starter-kit.pdf")
-
-
 ALLOWED_HOSTS = {"nocoderequired.net", "www.nocoderequired.net"}
+_SEGMENT_ID = None
 
 
-def remember_page(email, page):
-    """First page wins. A failed save must not fail the signup."""
+def _resend_post(url: str, payload: dict) -> dict:
+    """POST JSON to Resend via curl stdin — avoids ARG_MAX on large PDF attachments."""
+    if not RESEND_API_KEY:
+        raise RuntimeError("RESEND_API_KEY not configured")
+    body = json.dumps(payload)
+    result = subprocess.run(
+        [
+            "curl", "-s", "-S", "-X", "POST", url,
+            "-H", f"Authorization: Bearer {RESEND_API_KEY}",
+            "-H", "Content-Type: application/json",
+            "--data-binary", "@-",
+        ],
+        input=body,
+        capture_output=True,
+        text=True,
+        timeout=60,
+    )
+    raw = (result.stdout or "").strip()
+    if not raw:
+        return {"error": result.stderr.strip() or "Empty response from Resend"}
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        return {"error": raw}
+
+
+def _resend_request(method: str, path: str, payload: dict | None = None) -> dict:
+    if not RESEND_API_KEY:
+        raise RuntimeError("RESEND_API_KEY not configured")
+    cmd = [
+        "curl", "-s", "-S", "-X", method, "https://api.resend.com" + path,
+        "-H", f"Authorization: Bearer {RESEND_API_KEY}",
+        "-H", "Content-Type: application/json",
+    ]
+    if payload is not None:
+        cmd += ["--data-binary", "@-"]
+    result = subprocess.run(
+        cmd,
+        input=json.dumps(payload) if payload is not None else None,
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    raw = (result.stdout or "").strip()
+    if not raw:
+        return {"error": result.stderr.strip() or "Empty response from Resend"}
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        return {"error": raw}
+
+
+def _property_value(raw) -> str:
+    if isinstance(raw, dict):
+        raw = raw.get("value")
+    if raw is None:
+        return ""
+    return str(raw).strip()
+
+
+def _contact_ok(response: dict) -> bool:
+    msg = (response.get("message") or response.get("error") or "").lower()
+    return bool(response.get("id") or "already exists" in msg)
+
+
+def get_segment_id() -> str:
+    global _SEGMENT_ID
+    if _SEGMENT_ID:
+        return _SEGMENT_ID
+    data = _resend_request("GET", "/segments")
+    for item in data.get("data") or []:
+        if (item.get("name") or "") == SEGMENT_NAME:
+            _SEGMENT_ID = item.get("id") or ""
+            return _SEGMENT_ID
+    return ""
+
+
+def clean_page(page: str) -> str:
     raw = (page or "").strip()
-    if not raw or not email or not RESEND_API_KEY:
-        return
+    if not raw:
+        return ""
     try:
         u = urllib.parse.urlparse(raw.split("?")[0][:300])
     except Exception:
-        return
+        return ""
     host = (u.hostname or "").lower()
     if host not in ALLOWED_HOSTS or u.scheme not in ("http", "https"):
-        return
+        return ""
     path = u.path or "/"
     if not path.startswith("/") or ".." in path:
+        return ""
+    return "https://%s%s" % (host, path)
+
+
+def remember_signup(email: str, page: str) -> None:
+    """Keep the first signup page URL when we have one. Otherwise store the blog name."""
+    quoted = urllib.parse.quote(email)
+    contact = _resend_request("GET", "/contacts/" + quoted)
+    current = _property_value((contact.get("properties") or {}).get("signup_page"))
+    if current:
         return
-    clean = "https://%s%s" % (host, path)
-    try:
-        quoted = urllib.parse.quote(email)
-        got = subprocess.run(
-            ["curl", "-sS", "https://api.resend.com/contacts/" + quoted,
-             "-H", "Authorization: Bearer " + RESEND_API_KEY],
-            capture_output=True, text=True, timeout=15,
-        )
-        current = ""
-        try:
-            current = (json.loads(got.stdout or "{}").get("properties") or {}).get("signup_page") or ""
-        except Exception:
-            current = ""
-        if current:
-            return
-        subprocess.run(
-            ["curl", "-sS", "-X", "PATCH", "https://api.resend.com/contacts/" + quoted,
-             "-H", "Authorization: Bearer " + RESEND_API_KEY,
-             "-H", "Content-Type: application/json",
-             "-d", json.dumps({"properties": {"signup_page": clean}})],
-            capture_output=True, text=True, timeout=15,
-        )
-    except Exception:
-        return
+    value = clean_page(page) or BLOG_NAME
+    _resend_request(
+        "PATCH",
+        "/contacts/" + quoted,
+        {"properties": {"signup_page": value}},
+    )
+
+
+def add_to_segment(email: str, segment_id: str) -> dict:
+    quoted = urllib.parse.quote(email)
+    return _resend_request("POST", f"/contacts/{quoted}/segments/{segment_id}")
+
+
+def add_contact(email: str, page: str = "") -> dict:
+    segment_id = get_segment_id()
+    if not segment_id:
+        return {"error": "Signup list not found"}
+    created = _resend_post(
+        "https://api.resend.com/contacts",
+        {
+            "email": email,
+            "unsubscribed": False,
+            "segments": [{"id": segment_id}],
+            "properties": {"signup_page": clean_page(page) or BLOG_NAME},
+        },
+    )
+    if not _contact_ok(created):
+        return created
+    added = add_to_segment(email, segment_id)
+    added_msg = (added.get("message") or added.get("error") or "").lower()
+    if added.get("id") or "already" in added_msg or not added.get("error"):
+        remember_signup(email, page)
+        return {"id": created.get("id") or email}
+    return added
+
+
+def send_welcome_email(email: str, source: str | None = None) -> dict:
+    html = STARTER_KIT_HTML if source == "starter-kit" else WELCOME_HTML
+    subject = "Your $0 AI Starter Kit is ready" if source == "starter-kit" else "Welcome to No Code Required"
+    payload = {
+        "from": "hello@nocoderequired.net",
+        "reply_to": "hello@manal.pro",
+        "to": email,
+        "subject": subject,
+        "html": html,
+    }
+    if source == "starter-kit" and os.path.exists(STARTER_KIT_PDF):
+        with open(STARTER_KIT_PDF, "rb") as f:
+            payload["attachments"] = [{
+                "filename": "The-0-Dollar-AI-Starter-Kit.pdf",
+                "content": base64.b64encode(f.read()).decode("ascii"),
+            }]
+    return _resend_post("https://api.resend.com/emails", payload)
 
 
 WELCOME_HTML = """
@@ -105,63 +220,6 @@ STARTER_KIT_HTML = """
 """
 
 
-def _resend_post(url: str, payload: dict) -> dict:
-    """POST JSON to Resend via curl stdin — avoids ARG_MAX on large PDF attachments."""
-    if not RESEND_API_KEY:
-        raise RuntimeError("RESEND_API_KEY not configured")
-    body = json.dumps(payload)
-    result = subprocess.run(
-        [
-            "curl", "-s", "-S", "-X", "POST", url,
-            "-H", f"Authorization: Bearer {RESEND_API_KEY}",
-            "-H", "Content-Type: application/json",
-            "--data-binary", "@-",
-        ],
-        input=body,
-        capture_output=True,
-        text=True,
-        timeout=60,
-    )
-    raw = (result.stdout or "").strip()
-    if not raw:
-        return {"error": result.stderr.strip() or "Empty response from Resend"}
-    try:
-        return json.loads(raw)
-    except json.JSONDecodeError:
-        return {"error": raw}
-
-
-def add_contact(email: str) -> dict:
-    return _resend_post(
-        "https://api.resend.com/contacts",
-        {"email": email, "audience_id": AUDIENCE_ID, "unsubscribed": False},
-    )
-
-
-def send_welcome_email(email: str, source: str | None = None) -> dict:
-    html = STARTER_KIT_HTML if source == "starter-kit" else WELCOME_HTML
-    subject = "Your $0 AI Starter Kit is ready" if source == "starter-kit" else "Welcome to No Code Required"
-    payload = {
-        "from": "hello@nocoderequired.net",
-        "reply_to": "hello@manal.pro",
-        "to": email,
-        "subject": subject,
-        "html": html,
-    }
-    if source == "starter-kit" and os.path.exists(STARTER_KIT_PDF):
-        with open(STARTER_KIT_PDF, "rb") as f:
-            payload["attachments"] = [{
-                "filename": "The-0-Dollar-AI-Starter-Kit.pdf",
-                "content": base64.b64encode(f.read()).decode("ascii"),
-            }]
-    return _resend_post("https://api.resend.com/emails", payload)
-
-
-def _contact_ok(response: dict) -> bool:
-    msg = (response.get("message") or response.get("error") or "").lower()
-    return bool(response.get("id") or "already exists" in msg)
-
-
 class handler(BaseHTTPRequestHandler):
     def do_POST(self):
         content_length = int(self.headers.get("Content-Length", 0))
@@ -181,7 +239,7 @@ class handler(BaseHTTPRequestHandler):
                 self.wfile.write(json.dumps({"error": "Invalid email"}).encode())
                 return
 
-            if not RESEND_API_KEY or not AUDIENCE_ID:
+            if not RESEND_API_KEY:
                 self.send_response(500)
                 self.send_header("Content-Type", "application/json")
                 self.send_header("Access-Control-Allow-Origin", "*")
@@ -189,10 +247,9 @@ class handler(BaseHTTPRequestHandler):
                 self.wfile.write(json.dumps({"error": "Email service not configured"}).encode())
                 return
 
-            response = add_contact(email)
+            response = add_contact(email, page)
 
             if _contact_ok(response):
-                remember_page(email, page)
                 email_result = send_welcome_email(email, source=source)
                 if source == "starter-kit" and not email_result.get("id"):
                     self.send_response(502)
