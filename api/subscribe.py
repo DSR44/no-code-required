@@ -6,6 +6,7 @@ Handles email subscriptions via Resend API
 import base64
 import json
 import os
+import re
 import subprocess
 import urllib.parse
 from http.server import BaseHTTPRequestHandler
@@ -112,19 +113,28 @@ def clean_page(page: str) -> str:
     return "https://%s%s" % (host, path)
 
 
-def remember_signup(email: str, page: str) -> None:
-    """Keep the first signup page URL when we have one. Otherwise store the blog name."""
+_SOURCE_RE = re.compile(r"^(direct|utm:[A-Za-z0-9._%+-]{1,64}|ref:[a-z0-9.-]{1,80})$")
+
+
+def clean_source(raw: str) -> str:
+    """Normalise a traffic source: 'direct', 'utm:<tag>' or 'ref:<host>'."""
+    raw = (raw or "").strip()
+    return raw if _SOURCE_RE.match(raw) else ""
+
+
+def remember_signup(email: str, page: str, source: str = "") -> None:
+    """Keep the first signup page + traffic source when we have one (first-touch)."""
     quoted = urllib.parse.quote(email)
     contact = _resend_request("GET", "/contacts/" + quoted)
-    current = _property_value((contact.get("properties") or {}).get("signup_page"))
-    if current:
-        return
-    value = clean_page(page) or BLOG_NAME
-    _resend_request(
-        "PATCH",
-        "/contacts/" + quoted,
-        {"properties": {"signup_page": value}},
-    )
+    props = contact.get("properties") or {}
+    patch = {}
+    if not _property_value(props.get("signup_page")):
+        patch["signup_page"] = clean_page(page) or BLOG_NAME
+    src = clean_source(source)
+    if src and not _property_value(props.get("signup_source")):
+        patch["signup_source"] = src
+    if patch:
+        _resend_request("PATCH", "/contacts/" + quoted, {"properties": patch})
 
 
 def add_to_segment(email: str, segment_id: str) -> dict:
@@ -132,11 +142,15 @@ def add_to_segment(email: str, segment_id: str) -> dict:
     return _resend_request("POST", f"/contacts/{quoted}/segments/{segment_id}")
 
 
-def add_contact(email: str, page: str = "") -> dict:
+def add_contact(email: str, page: str = "", source: str = "") -> dict:
     segment_id = get_segment_id()
     if not segment_id:
         return {"error": "Signup list not found"}
     quoted = urllib.parse.quote(email)
+    props = {"signup_page": clean_page(page) or BLOG_NAME}
+    src = clean_source(source)
+    if src:
+        props["signup_source"] = src
     existing = _resend_request("GET", "/contacts/" + quoted)
     if existing.get("id"):
         created = existing
@@ -147,7 +161,7 @@ def add_contact(email: str, page: str = "") -> dict:
                 "email": email,
                 "unsubscribed": False,
                 "segments": [{"id": segment_id}],
-                "properties": {"signup_page": clean_page(page) or BLOG_NAME},
+                "properties": props,
             },
         )
         if not _contact_ok(created):
@@ -155,7 +169,7 @@ def add_contact(email: str, page: str = "") -> dict:
     added = add_to_segment(email, segment_id)
     added_msg = (added.get("message") or added.get("error") or "").lower()
     if added.get("id") or "already" in added_msg or not added.get("error"):
-        remember_signup(email, page)
+        remember_signup(email, page, source)
         return {"id": created.get("id") or email}
     return added
 
@@ -235,6 +249,7 @@ class handler(BaseHTTPRequestHandler):
             email = data.get("email", "").strip()
             source = data.get("source", "").strip() or None
             page = data.get("page", "")
+            attribution = (data.get("attribution") or "").strip()
 
             if not email or "@" not in email:
                 self.send_response(400)
@@ -252,7 +267,7 @@ class handler(BaseHTTPRequestHandler):
                 self.wfile.write(json.dumps({"error": "Email service not configured"}).encode())
                 return
 
-            response = add_contact(email, page)
+            response = add_contact(email, page, attribution)
 
             if _contact_ok(response):
                 email_result = send_welcome_email(email, source=source)
