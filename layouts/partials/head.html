@@ -110,12 +110,14 @@ src="https://www.facebook.com/tr?id=928008257024433&ev=PageView&noscript=1"
 {{- end -}}
 
 {{- /* Favicons — peach + white NCR, ?v=2 busts stale 404 cache */}}
-<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | absURL }}?v=2">
-<link rel="icon" href="{{ site.Params.assets.favicon | default "favicon.ico" | absURL }}?v=2">
-<link rel="icon" type="image/png" sizes="16x16" href="{{ site.Params.assets.favicon16x16 | default "favicon-16x16.png" | absURL }}?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="{{ site.Params.assets.favicon32x32 | default "favicon-32x32.png" | absURL }}?v=2">
-<link rel="apple-touch-icon" href="{{ site.Params.assets.apple_touch_icon | default "apple-touch-icon.png" | absURL }}?v=2">
-<link rel="mask-icon" href="{{ site.Params.assets.safari_pinned_tab | default "safari-pinned-tab.svg" | absURL }}?v=2" color="#e8a87c">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ site.Params.assets.favicon192 | default "favicon-192x192.png" | absURL }}?v=3">
+<link rel="icon" type="image/png" sizes="96x96" href="{{ site.Params.assets.favicon96 | default "favicon-96x96.png" | absURL }}?v=3">
+<link rel="icon" type="image/png" sizes="48x48" href="{{ site.Params.assets.favicon48 | default "favicon-48x48.png" | absURL }}?v=3">
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | absURL }}?v=3">
+<link rel="icon" href="{{ site.Params.assets.favicon | default "favicon.ico" | absURL }}?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ site.Params.assets.favicon32x32 | default "favicon-32x32.png" | absURL }}?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ site.Params.assets.favicon16x16 | default "favicon-16x16.png" | absURL }}?v=3">
+<link rel="apple-touch-icon" href="{{ site.Params.assets.apple_touch_icon | default "apple-touch-icon.png" | absURL }}?v=3">
 <meta name="theme-color" content="{{ site.Params.assets.theme_color | default "#2e2e33" }}">
 <meta name="msapplication-TileColor" content="{{ site.Params.assets.msapplication_TileColor | default "#2e2e33" }}">
 

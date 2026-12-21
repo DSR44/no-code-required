@@ -7,9 +7,9 @@
   "url": {{ site.Home.Permalink }},
   "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
   {{- if (eq site.Params.schema.publisherType "Person") }}
-  "image": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }},
+  "image": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }},
   {{- else }}
-  "logo": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }},
+  "logo": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }},
   {{- end }}
   "sameAs": [
     {{- if site.Params.schema.sameAs }}
@@ -78,7 +78,7 @@
     "url": {{ site.Home.Permalink | safeHTML }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+      "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
     }
   }
 }
@@ -127,7 +127,7 @@
     "url": {{ site.Home.Permalink | safeHTML }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+      "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
     }
   }
 }
@@ -168,7 +168,7 @@
     "url": {{ site.Home.Permalink | safeHTML }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+      "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
     }
   }
 }
@@ -207,7 +207,7 @@
   "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
   "logo": {
     "@type": "ImageObject",
-    "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+    "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
   },
   "sameAs": [
     {{- if site.Params.schema.sameAs }}
@@ -294,7 +294,7 @@
   "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
   "logo": {
     "@type": "ImageObject",
-    "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+    "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
   },
   "sameAs": [
     {{- if site.Params.schema.sameAs }}
@@ -360,7 +360,7 @@
   "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
   "logo": {
     "@type": "ImageObject",
-    "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+    "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
   },
   "sameAs": [
     {{- if site.Params.schema.sameAs }}
@@ -406,7 +406,7 @@
   "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
   "logo": {
     "@type": "ImageObject",
-    "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+    "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
   },
   "sameAs": [
     {{- if site.Params.schema.sameAs }}
@@ -505,7 +505,7 @@
     "url": {{ site.Home.Permalink | safeHTML }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+      "url": {{ site.Params.assets.favicon | default "favicon-192x192.png" | absURL }}
     }
   }
 }
