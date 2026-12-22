@@ -58,7 +58,7 @@ Here's the build, as I'd do it if I started today:
 4. **Add a filter before the AI step.** This is the step every tutorial skips. Filters stop the Zap from running on empty days, test messages, or irrelevant channels. Without one, you'll burn task credits summarizing "someone joined #general."
 5. **Test with real data, then schedule it.** Zapier's test button runs the whole chain once. Check the output carefully — the first version of my digest included a thread about someone's lunch order.
 
-Budget about 40 minutes for your first Zap — most of it goes on authorising apps and rewriting the prompt more than once.
+Budget about 40 minutes for your first Zap — most of it goes on authorizing apps and rewriting the prompt more than once.
 
 ## The two ways mine broke (and the fixes)
 

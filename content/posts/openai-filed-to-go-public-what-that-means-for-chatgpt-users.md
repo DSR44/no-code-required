@@ -45,3 +45,8 @@ The filing tells us this much: OpenAI sent the SEC a draft registration statemen
 Nothing on day one. Your login works, your chat history stays put, and your $20 Plus subscription renews at the same price — until it doesn't.
 
 The pressure shows up later. A public company reports to shareholders every quarter, and shareholders want revenue growth. OpenAI's money comes from subscriptions, API usage, and enterprise contracts. When growth needs a push, the free tier is the
+## Related reading
+
+- [OpenAI vs Apple: What Happened and What It Means for AI User](https://www.nocoderequired.net/posts/openai-vs-apple-chatgpt/)
+- [Claude Memory & OpenAI's Super App: What It Means for You](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)
+- [ChatGPT Absorbs Codex: What Non-Coders Need to Know](https://www.nocoderequired.net/posts/chatgpt-work-codex-merger-what-changes/)

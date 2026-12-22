@@ -1,5 +1,5 @@
 ---
-title: "How to Hear About Your AI Agent's Mistakes Same Day, Not 12 Weeks Later"
+title: "How to Catch Your AI Agent's Mistakes Same Day, Not Weeks Later"
 date: 2026-11-21
 draft: true
 description: "OpenAI told Australia about a June breach with one email to a public inbox. Build the notification chain that catches your AI agent's accidents same-day."

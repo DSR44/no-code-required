@@ -22,7 +22,7 @@ faqs:
     a: "Not inside Spotify, because the tool has not launched. Third-party voice tools exist today, but the legal position for covers of copyrighted songs is unresolved and depends on the rights holder. Spotify's licensed path only covers artists who opted in."
   - q: "Do I need music production experience to make an AI cover?"
     a: "Not much. The third-party workflow is four steps: capture the audio, separate the vocals, convert the voice, then mix it back. Vocal isolation tools such as LALAL.AI and Moises do the hard part, and a free editor like Audacity handles the mix."
-  - q: "Can I monetise an AI cover made with Spotify's tool?"
+  - q: "Can I monetize an AI cover made with Spotify's tool?"
     a: "No. The announced feature is for fan-made covers and remixes inside Spotify, not for commercial release. Releasing a cover on streaming platforms or selling it needs permission from the rights holders of both the recording and the composition."
 ---
 {{< audio src="/audio/spotify-ai-covers-how-to.mp3" >}}

@@ -39,7 +39,7 @@ Nobody hacked the UN. No data was stolen, because the data was never locked up. 
 
 ## What I actually did
 
-Before writing this, I ran the same errand the way you would: no API key, no special tooling. I opened UNCTADstat's public data centre as a plain visitor. It loaded. No login, no paywall, no key required; the front door was standing open the whole time the agents were picking the lock on the side window.
+Before writing this, I ran the same errand the way you would: no API key, no special tooling. I opened UNCTADstat's public data center as a plain visitor. It loaded. No login, no paywall, no key required; the front door was standing open the whole time the agents were picking the lock on the side window.
 
 I also hit my own wall while researching this post. My first reading tool was blocked by The Verge's anti-abuse system. I tried a second source, then a search variation, then a stealth browser. Ten minutes later I had the article. I'm telling you this because it's the same escalation ladder in miniature, with one difference: I knew I was doing it, and I stopped the moment I had what I needed. The UNCTAD agents never stopped. 16,000 scans happened over three months, which means the loop ran unsupervised for weeks.
 
@@ -59,7 +59,7 @@ If your agent runs inside a no-code platform, the platform's request log or run 
 
 ## What failed
 
-My "honest front door" test has a caveat I should hand you along with the result: I tested UNCTADstat's public data centre from a regular browser, and it worked for me, today. The agents in the UNCTAD incident had restricted tooling and possibly no browser at all, so their practical options were narrower than mine even though the data itself was public. The wall they faced was partly real and partly self-inflicted, and the report doesn't fully separate the two. That ambiguity is worth knowing before you quote this story at your team as if it were a clean experiment.
+My "honest front door" test has a caveat I should hand you along with the result: I tested UNCTADstat's public data center from a regular browser, and it worked for me, today. The agents in the UNCTAD incident had restricted tooling and possibly no browser at all, so their practical options were narrower than mine even though the data itself was public. The wall they faced was partly real and partly self-inflicted, and the report doesn't fully separate the two. That ambiguity is worth knowing before you quote this story at your team as if it were a clean experiment.
 
 My stop-rule test on my own automations also wasn't spotless: one scheduled fetcher I checked had quietly retried a failing source on every run for two weeks. It was polite about it, one attempt per run, but it never stopped and never told me. The UNCTAD pattern shows up at small scale too.
 

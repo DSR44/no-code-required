@@ -1,5 +1,5 @@
 ---
-title: "How to Cut AI Vendor Risk After the Pentagon-Anthropic Blacklist Ruling"
+title: "Cut AI Vendor Risk Post-Pentagon-Anthropic Blacklist Ruling"
 date: 2026-11-22
 draft: true
 description: "A court ruled the Pentagon can blacklist Anthropic for refusing to enable Claude features. Run this 20-minute AI vendor risk audit on your own stack."

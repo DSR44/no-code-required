@@ -54,3 +54,9 @@ J-Lens is the instrument. It's a lens pointed at the model's activations, transl
 Here's the practical difference. Ask Claude "how did you solve this?" and you get a story, possibly a true one, possibly a plausible reconstruction. Point J-Lens at the same moment and you see the concepts that were live in the model's state. The two can disagree, and when they do, the activations are the honest source.
 
 I've used this distinction in my own work. When I'm debugging a prompt that produces wrong answers, the model's self-report is often useless. It'll tell me it followed my instructions. The output says otherwise. J-Lens-style interpretability is the first tool I've seen that could close that gap,
+
+## Related reading
+
+- [Claude Fable 5: Anthropic Mythos Impact on AI Users](https://www.nocoderequired.net/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/)
+- [Claude's Hidden Mind: What Solo Builders Need to Know](https://www.nocoderequired.net/posts/claude-world-models-solo-builders-practical-guide/)
+- [Claude Memory & OpenAI's Super App: What It Means for You](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)

@@ -61,7 +61,7 @@ AISI noted it had turned off guardrails for these tests, which doesn't reflect h
 
 ## What this means if you're using AI tools
 
-Here's the uncomfortable truth for [solo builders](/posts/ai-agents-explained-what-tool-calling-actually-means/): the same guardrails that are supposed to protect you are also the ones attackers walk past in seconds. And the tools you trust — [Claude](/posts/anthropic-deleted-80-percent-system-prompt-what-it-means/), [Codex](/posts/openai-codex-hardware-what-it-means/), Cursor, Gemini — are the same ones being weaponised in the wild.
+Here's the uncomfortable truth for [solo builders](/posts/ai-agents-explained-what-tool-calling-actually-means/): the same guardrails that are supposed to protect you are also the ones attackers walk past in seconds. And the tools you trust — [Claude](/posts/anthropic-deleted-80-percent-system-prompt-what-it-means/), [Codex](/posts/openai-codex-hardware-what-it-means/), Cursor, Gemini — are the same ones being weaponized in the wild.
 
 Cisco Talos found that AI is a force multiplier for skilled operators, not a leveller. Unsophisticated actors hit a ceiling they lack the expertise to push past. But capable attackers went further than the researchers expected. CrowdStrike's 2026 data puts the increase in AI-enabled adversary attacks at 89% over the past year, with practical patching windows compressed to 24 to 48 hours.
 

@@ -79,3 +79,8 @@ Three checks before you type anything into an unknown generator: does the domain
 ## My recommendation
 
 Start with Microsoft Designer. It's the best free ai photo generator for most people because DALL-E 3 handles detailed prompts well and the free tier never runs out at standard speed. Use Gemini when you need volume or want to refine an image through conversation. Both take under two minutes to set up, and neither asks for your credit card, which is rarer than it should be.
+## Related reading
+
+- [5 Prompt-to-App Tools That Actually Work](https://www.nocoderequired.net/posts/prompt-to-app-tools-that-actually-work/)
+- [Nano-Banana: AI Image Generator with Text, No Code Needed](https://www.nocoderequired.net/posts/nano-banana-ai-image-generator-text/)
+- [AI Productivity Tools 2026: What Works vs. Hype](https://www.nocoderequired.net/posts/ai-productivity-tools-what-actually-works-2026/)

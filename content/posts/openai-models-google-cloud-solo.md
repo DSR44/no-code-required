@@ -65,3 +65,8 @@ None of this killed the setup for me. It just means the "one cloud bill" pitch i
 If you're a solo builder shipping a single model, skip it. The setup overhead isn't worth it, and a direct API key from OpenAI or Anthropic is simpler.
 
 The single-bill approach pays off when you're running three or more models in production, when finance wants one line item, or when you're already deep in Google Cloud and don't want a second vendor relationship. That's the actual use case. Everything else is a nice-to-have.
+## Related reading
+
+- [Anthropic vs OpenAI: How to Choose the Right AI Model](https://www.nocoderequired.net/posts/its-not-about-anthropic-vs-openai-anymore/)
+- [OpenAI vs Apple: What Happened and What It Means for AI User](https://www.nocoderequired.net/posts/openai-vs-apple-chatgpt/)
+- [OpenAI's Hardware Pivot: Devices for Non-Coders](https://www.nocoderequired.net/posts/openai-hardware-pivot-devices-non-coders/)
