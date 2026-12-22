@@ -37,7 +37,7 @@ Let me walk through a real example. Say you published a 1,200-word post about [b
 
 **From each H2 section:** A single tip that works as a standalone social post. If your post has five sections, that's five tweets, five LinkedIn posts, or five Instagram carousel slides. Each one links back to the full post.
 
-**From the data or quotes you cited:** An infographic or data visualisation. Pull the stat, add one sentence of context, and you have a Pinterest pin, a Twitter image post, or a Story slide. I covered [AI images that actually work](/posts/ai-images-which-tool-actually-works/) — use them.
+**From the data or quotes you cited:** An infographic or data visualization. Pull the stat, add one sentence of context, and you have a Pinterest pin, a Twitter image post, or a Story slide. I covered [AI images that actually work](/posts/ai-images-which-tool-actually-works/) — use them.
 
 **From the conclusion:** An email to your list. "I wrote about X this week, and the biggest takeaway was Y. Here's why it matters for you." One paragraph, one link, done.
 
@@ -53,7 +53,7 @@ Here's the actual process I use. It takes about 20 minutes per post and produces
 
 **Step 2: Find the quotable lines.** Scan for sentences that make a point in under 280 characters. If you can't find any, your post might be too academic — but usually there are 3–5 lines that work as tweets. Pull them into a document.
 
-**Step 3: Extract the data.** Any statistic, study reference, or specific number becomes a data visualisation. Tools like [Canva](https://www.canva.com/) or [VistaCreate](https://create.vista.com/) let you build branded data cards in minutes. I covered [the tools I actually use](/posts/the-tools-i-actually-use-every-day/) — Canva is in there for a reason.
+**Step 3: Extract the data.** Any statistic, study reference, or specific number becomes a data visualization. Tools like [Canva](https://www.canva.com/) or [VistaCreate](https://create.vista.com/) let you build branded data cards in minutes. I covered [the tools I actually use](/posts/the-tools-i-actually-use-every-day/) — Canva is in there for a reason.
 
 **Step 4: Write the email summary.** Three sentences: what I wrote, why it matters, link to read more. Your email list doesn't need the full post — they need the insight and the link.
 
