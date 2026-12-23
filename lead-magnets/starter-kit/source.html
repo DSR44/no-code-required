@@ -158,6 +158,17 @@
   }
   .intro-box p { margin: 0; font-size: 9.5pt; color: #4b5563; }
 
+  /* The flow diagram — shows the sequence instead of describing it. */
+  .flow { margin: 10px 0 18px; }
+  .flow-item { position: relative; padding-left: 22px; margin: 0 0 11px; font-size: 9.5pt; color: #4b5563; }
+  .flow-item::before { content: ""; position: absolute; left: 4px; top: 4px; width: 8px; height: 8px; border-radius: 50%; background: #e8a87c; }
+  .flow-item::after { content: ""; position: absolute; left: 8px; top: 16px; bottom: -11px; width: 2px; background: #e8d3bb; }
+  .flow-item:last-child::after { display: none; }
+  .flow-when { display: inline-block; font-family: 'Outfit', sans-serif; font-size: 7pt; letter-spacing: 1.2px; text-transform: uppercase; color: #a09a90; margin-right: 7px; }
+  .flow-what { font-weight: 600; color: #1f2937; }
+
+  .tier-note { margin: 12px 0 4px; font-size: 8.5pt; color: #8a8880; border-top: 1px solid #e5e7eb; padding-top: 8px; }
+
   .path-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -426,6 +437,8 @@
     <div class="tool-meta"><strong>I use it for:</strong> Blog covers, reel thumbnails, lead magnets like this one.</div>
   </div>
 
+  <p class="tier-note"><strong>Free tiers change.</strong> Make, Zapier and the rest adjust their limits from time to time — and tools rename their models. If a number or a plan name here looks stale, check the tool's own pricing page before you plan around it.</p>
+
   <div class="tip">
     <strong>Not sure which tool fits your stack?</strong> Use the free AI Tool Advisor at www.nocoderequired.net/ai-tool-advisor.html — answer 3 questions, get one specific recommendation.
   </div>
@@ -435,11 +448,15 @@
 <div class="page">
   <h1>Path A: Client Follow-Up Sequence</h1>
   <p><span class="time-badge">~90 min setup</span> <span class="time-badge">Make.com</span></p>
-  <p>80% of sales need at least 5 follow-ups — but most solo owners give up after one. This workflow sends 3 automatic follow-ups to every new lead. You write the emails once. The system runs forever.</p>
+  <p>Most solo owners follow up once and stop. In my experience the reply rarely comes from that first email — it comes from the second or third. This workflow sends 3 automatic follow-ups to every new lead. You write the emails once. The system runs forever.</p>
 
   <h2>The logic</h2>
-  <p><strong>Trigger:</strong> Someone fills out your contact form<br>
-  <strong>Then:</strong> Wait 24h → Email 1 → Wait 3 days → Email 2 → Wait 4 days → Email 3 (final)</p>
+  <div class="flow">
+    <div class="flow-item"><span class="flow-when">trigger</span><span class="flow-what">Someone fills out your contact form</span></div>
+    <div class="flow-item"><span class="flow-when">wait 24 hours</span><span class="flow-what">Email 1 — “Following up on your inquiry”</span></div>
+    <div class="flow-item"><span class="flow-when">wait 3 days</span><span class="flow-what">Email 2 — “Quick thought on [their problem]”</span></div>
+    <div class="flow-item"><span class="flow-when">wait 4 days</span><span class="flow-what">Email 3 — “Last note from me” (final)</span></div>
+  </div>
 
   <h2>Steps 1–4: Set up the trigger</h2>
   <ol class="steps">
