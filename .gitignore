@@ -4,3 +4,6 @@ resources/
 .vercel
 .env*.local
 ncr_stray_pending.json
+
+__pycache__/
+*.pyc
