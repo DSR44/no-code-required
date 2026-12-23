@@ -21,7 +21,10 @@ faqs:
     a: "Because agent tasks are heavier than chat. A single request can involve reading files, running several steps, and checking a service, which spends more compute than a one-line question. On the free tier that adds up fast, so the skill is matching the task to the budget."
   - q: "How do I avoid hitting the limit?"
     a: "Do the heavy reasoning yourself and hand the agent the light, mechanical steps. Batch related tasks into one conversation instead of many separate ones. Know when your quota resets, and keep a fallback for the tasks you cannot afford to have blocked."
+lastmod: 2026-12-23
 ---
+> **Update December 2026: recent developments in gemini may affect the information in this post — see details below.**
+
 
 {{< audio src="/audio/use-free-gemini-agent-without-burning-quota.mp3" >}}
 
