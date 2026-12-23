@@ -197,3 +197,20 @@ nav a[href*="ai-tool-advisor"]::before {
   .latest-posts__link { transition: none; }
 }
 </style>
+
+{{- /* Author bio + recency meta (NCR upgrade, 2026-12-23) */ -}}
+<style>
+  .post-meta .post-updated, .post-meta .post-tested { color: var(--primary); }
+  .author-bio {
+    margin: 2.2rem 0 1.2rem; padding: 1.1rem 1.25rem;
+    border: 1px solid var(--border); border-radius: 10px;
+    background: var(--entry);
+  }
+  .author-bio-head {
+    margin: 0 0 .35rem; font-size: .72rem; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--secondary); font-weight: 600;
+  }
+  .author-bio-name { margin: 0 0 .35rem; font-weight: 700; }
+  .author-bio-kicker { margin: 0 0 .4rem; font-style: italic; color: var(--secondary); }
+  .author-bio-text { margin: 0; font-size: .92rem; line-height: 1.6; }
+</style>

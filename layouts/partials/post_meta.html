@@ -1,0 +1,33 @@
+{{- $scratch := newScratch }}
+
+{{- if not .Date.IsZero -}}
+{{- $scratch.Add "meta" (slice (printf "<span title='%s'>%s</span>" (.Date) (.Date | time.Format (default "January 2, 2006" site.Params.DateFormat)))) }}
+{{- end }}
+
+{{- /* Visible recency: show Updated only when it is a real, later edit (more than a day). */ -}}
+{{- if and (not .Lastmod.IsZero) (gt (sub .Lastmod.Unix .Date.Unix) 86400) -}}
+{{- $scratch.Add "meta" (slice (printf "<span class='post-updated' title='%s'>Updated %s</span>" (.Lastmod) (.Lastmod | time.Format "January 2, 2006"))) }}
+{{- end }}
+
+{{- /* Evidence line. Renders only when a post carries a real 'tested' date in frontmatter. */ -}}
+{{- with (.Param "tested") -}}
+{{- $scratch.Add "meta" (slice (printf "<span class='post-tested'>Tested on %s</span>" .)) }}
+{{- end }}
+
+{{- if (.Param "ShowReadingTime") -}}
+{{- $scratch.Add "meta" (slice (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime))) }}
+{{- end }}
+
+{{- if (.Param "ShowWordCount") -}}
+{{- $scratch.Add "meta" (slice (i18n "words" .WordCount | default (printf "%d words" .WordCount))) }}
+{{- end }}
+
+{{- if not (.Param "hideAuthor") -}}
+{{- with (partial "author.html" .) }}
+{{- $scratch.Add "meta" (slice .) }}
+{{- end }}
+{{- end }}
+
+{{- with ($scratch.Get "meta") }}
+{{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
+{{- end -}}
