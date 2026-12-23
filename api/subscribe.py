@@ -184,7 +184,9 @@ def send_welcome_email(email: str, source: str | None = None) -> dict:
         "subject": subject,
         "html": html,
     }
-    if source == "starter-kit" and os.path.exists(STARTER_KIT_PDF):
+    # Everyone gets the kit (Manal, 2026-12-23): the free PDF is the welcome gift from
+    # EVERY signup box, not only the Starter Kit page. Only the wording varies.
+    if os.path.exists(STARTER_KIT_PDF):
         with open(STARTER_KIT_PDF, "rb") as f:
             payload["attachments"] = [{
                 "filename": "The-0-Dollar-AI-Starter-Kit.pdf",
@@ -205,6 +207,7 @@ WELCOME_HTML = """
     <div style="padding: 32px 24px;">
         <p style="font-size: 18px; color: #e8e6e1; margin-bottom: 16px;">Hey,</p>
         <p style="font-size: 16px; line-height: 1.7; color: #8a8880; margin-bottom: 16px;">Thanks for subscribing to No Code Required.</p>
+        <p style="font-size: 16px; line-height: 1.7; color: #e8e6e1; margin: 0 0 16px 0; padding: 14px 16px; background: #131316; border-left: 3px solid #e8a87c; border-radius: 8px;"><strong>Your $0 AI Starter Kit is attached to this email</strong> — five free tools and one working client follow-up automation you can build tonight. No code needed.</p>
         <p style="font-size: 16px; line-height: 1.7; color: #8a8880; margin-bottom: 16px;">I test AI tools so you don't waste money on the ones that don't work. Every review is based on real experience. Not product pages. Not press releases.</p>
         <p style="font-size: 16px; line-height: 1.7; color: #8a8880; margin-bottom: 16px;">You will get an email when I publish something new. No daily digests. No spam. Just honest reviews from someone who started from zero.</p>
         <p style="font-size: 16px; line-height: 1.7; color: #8a8880; margin-bottom: 24px;">Hit reply if you ever want to suggest a tool for me to test. I actually read them.</p>
@@ -271,13 +274,13 @@ class handler(BaseHTTPRequestHandler):
 
             if _contact_ok(response):
                 email_result = send_welcome_email(email, source=source)
-                if source == "starter-kit" and not email_result.get("id"):
+                if not email_result.get("id"):
                     self.send_response(502)
                     self.send_header("Content-Type", "application/json")
                     self.send_header("Access-Control-Allow-Origin", "*")
                     self.end_headers()
                     self.wfile.write(json.dumps({
-                        "error": email_result.get("message") or email_result.get("error") or "Could not send starter kit email",
+                        "error": email_result.get("message") or email_result.get("error") or "Could not send the welcome email",
                     }).encode())
                     return
 
