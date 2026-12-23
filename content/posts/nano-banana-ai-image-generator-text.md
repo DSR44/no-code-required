@@ -14,7 +14,7 @@ cover:
   image: "/images/posts/nano-banana-ai-image-generator-text.jpg"
   alt: "Zoe at her laptop excited about AI-generated images with text rendering on screen"
 
-lastmod: 2026-09-07
+lastmod: 2026-12-20
 faqs:
   - q: "What is nano-banana, exactly?"
     a: "nano-banana is Google's AI image generation model, built on top of Gemini 3 Pro. It powers the image generation features in Gemini, Google AI Studio, and the image tools bundled with Google's subscription plans. There are two tiers: the standard nano-banana, and nano-banana Pro, which comes with Google AI Pro and Ultra subscriptions. The Pro version handles complex layouts, charts, diagrams, and —"
@@ -94,3 +94,11 @@ Depends on the job. Midjourney V7 produces the most aesthetic images but is weak
 
 **What is nano-banana?**
 nano-banana is Google's AI image generation model, built on Gemini 3 Pro. It powers image generation in Gemini, Google AI Studio, and Google's paid subscription plans. A Pro tier (available with Google AI Pro and Ultra) adds higher quality output, complex layouts, charts, and reliable text rendering. Users generated over 1 billion images with it in its first 53 days.
+
+## Related reading
+
+- [Spotify AI Covers: What's Confirmed, What's Rumour, and How to Do It Today](/posts/spotify-ai-covers-how-to/)
+- [Google's Redesigned AI Search: What Changed for Non-Coders](/posts/google-redesigned-search-25-years/)
+- [Free AI Image Generators That Actually Work](/posts/free-ai-image-generators-no-credit-card/)
+- [Gemini's Free AI Image Generation: What It Means for You](/posts/gemini-personalized-ai-image-generation-free/)
+

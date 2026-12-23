@@ -22,7 +22,7 @@ faqs:
     a: "Yes, absolutely. ChatGPT Work now includes Codex's functionality, allowing non-coders to generate, explain, and debug code through natural language prompts without prior programming knowledge."
   - q: "What should non-coders do to adapt to the new ChatGPT Work setup?"
     a: "Start by exploring ChatGPT Work's integrated features for coding assistance, such as asking for code explanations or simple automation scripts. Familiarize yourself with prompt-based interactions to leverage the merged capabilities effectively."
-lastmod: 2026-08-08
+lastmod: 2026-12-20
 ---
 {{< audio src="/audio/chatgpt-work-codex-merger-what-changes.mp3" >}}
 
@@ -62,3 +62,11 @@ Here's what I'd do if I were you. Open ChatGPT on desktop. You'll see **ChatGPT 
 For a task in Work mode, try this: "Research the top five project management tools for small teams, compare their pricing, and format it as a table with pros and cons." That's the kind of multi-step job Work is built for. Watch the credit counter in the bottom right — it'll show you how much that task costs in real time.
 
 If you're on a free or Go plan, stick with Classic for now. The unlimited text chats mean you can do 90% of what most non-coders need without touching the credit system at all.
+
+## Related reading
+
+- [Spotify AI Covers: What's Confirmed, What's Rumour, and How to Do It Today](/posts/spotify-ai-covers-how-to/)
+- [Google's Redesigned AI Search: What Changed for Non-Coders](/posts/google-redesigned-search-25-years/)
+- [ChatGPT Work: 3 Costly First-Workflow Mistakes](/posts/chatgpt-work-setup-guide-credits-mistakes/)
+- [OpenAI Codex Macro Pad: AI Hardware for Non-Coders | No Code Needed](/posts/openai-codex-work-louder-macro-pad/)
+

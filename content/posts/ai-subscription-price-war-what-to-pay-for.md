@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/ai-subscription-price-war-what-to-pay-for.jpg"
   alt: "Zoe comparing AI subscription prices on her laptop at a coffee shop"
-lastmod: 2026-08-15
+lastmod: 2026-12-20
 faqs:
   - q: "How much will Google Document AI cost in 2026?"
     a: "Based on current trends, Google Document AI is expected to significantly lower its per-page processing fees by 2026, potentially dropping below $0.005 per page for standard document types. This is part of the broader AI subscription price war driving down costs for developers and businesses."
@@ -83,3 +83,11 @@ Where each one earns its keep:
 Price cuts feel like a win for consumers. They are, short-term. But the pattern should make you pause: Google, OpenAI, and Anthropic are all willing to lose money on subscriptions right now. They're buying market share. Once enough users are locked in, prices will climb — we've seen this movie with streaming services, ride-sharing, and cloud storage.
 
 The smartest move right now isn't picking the cheapest plan. It's staying portable. Use multiple free tiers. Export your data regularly. Don't build your entire workflow inside one company's garden, no matter how good the deal looks today.
+
+## Related reading
+
+- [Google's Redesigned AI Search: What Changed for Non-Coders](/posts/google-redesigned-search-25-years/)
+- [Spotify AI Covers: What's Confirmed, What's Rumour, and How to Do It Today](/posts/spotify-ai-covers-how-to/)
+- [Testing 10 AI Writing Tools: What Actually Works](/posts/i-tested-10-ai-writing-tools/)
+- [Choose the Right AI Subscription for Your Business](/posts/how-to-pick-ai-subscription-for-business/)
+

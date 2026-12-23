@@ -22,7 +22,7 @@ faqs:
     a: "Not MIT — Remotion ships under its own license: free for individuals and companies of up to three people, with a paid Company License above that. You can sell the videos you make either way, because the fee is about the tool, not the output. Optional paid plans cover cloud rendering and team features."
   - q: "What are the main advantages of coding videos instead of using an editor?"
     a: "Coding videos with tools like Remotion enables version control, easy updates, and dynamic content generation from data sources. It's particularly powerful for creating many similar videos efficiently, like personalized marketing clips or data visualizations. This method also allows seamless integration with other web technologies and APIs."
-lastmod: 2026-08-22
+lastmod: 2026-12-20
 ---
 {{< audio src="/audio/remotion-the-open-source-tool-that-renders-videos-from-code.mp3" >}}
 

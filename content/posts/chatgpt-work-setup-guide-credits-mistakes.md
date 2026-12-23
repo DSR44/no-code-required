@@ -2,6 +2,7 @@
 title: "ChatGPT Work: 3 Costly First-Workflow Mistakes"
 hiddenInHomeList: true
 date: 2026-07-23
+lastmod: 2026-12-20
 draft: false
 description: "ChatGPT Work launched July 9. Before you burn credits on your first workflow, avoid these 3 costly beginner mistakes — evidence-based fixes, no code required."
 tags: ["AI tools", "automation", "OpenAI", "ChatGPT"]
@@ -91,3 +92,11 @@ But it's not ready for everyone. If you're on Free or Go, access is limited enou
 The sweet spot right now: Plus or Pro plan, non-sensitive workflows, specific prompts, and the patience to watch your credit dashboard for the first week. That's how you build the intuition for what this tool can actually do — without the surprise bill at the end of the month.
 
 If you're exploring more ways to [automate your business without code](https://www.nocoderequired.net/ai-tool-advisor.html), ChatGPT Work is one piece of the puzzle. The skill isn't coding — it's being specific about what you want. And that's a skill [anyone can build](/start-here/).
+
+## Related reading
+
+- [ChatGPT Automation While You Sleep: No Code Required](/posts/openai-chatgpt-work-autonomous-agent/)
+- [OpenAI&#39;s Browser Shutdown: Impact on No-Code Workers](/posts/openai-agent-consolidation-what-changes/)
+- [OpenAI vs Apple: What Happened and What It Means for AI Users](/posts/openai-vs-apple-chatgpt/)
+- [Render Videos From Code With React Using Remotion](/posts/remotion-the-open-source-tool-that-renders-videos-from-code/)
+

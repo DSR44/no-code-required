@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/openai-chatgpt-work-autonomous-agent.jpg"
   alt: "Zoe at her laptop watching a progress bar run on its own, coffee in hand, warm editorial lighting"
-lastmod: 2026-10-28
+lastmod: 2026-12-22
 faqs:
   - q: "How does ChatGPT Work run tasks automatically?"
     a: "ChatGPT Work lets you build AI agents that can perform tasks like research, data analysis, or scheduling on your behalf, even when you're not actively using the chat interface. You set up the agent with specific instructions and it runs autonomously in the background."

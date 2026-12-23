@@ -14,7 +14,7 @@ cover:
   image: "/images/posts/faceless-youtube-pipeline-free.jpg"
   alt: "Zoe at laptop with YouTube workflow automation on screen"
 
-lastmod: 2026-08-20
+lastmod: 2026-12-20
 faqs:
   - q: "What does \"faceless YouTube\" actually mean?"
     a: "Faceless YouTube means you create videos without ever appearing on camera. The content runs on voiceover, stock footage, AI-generated visuals, screen recordings, or animated text. Your personality doesn't carry the channel — the writing and production do."
@@ -123,3 +123,11 @@ The gurus who promise "passive income in 30 days" are lying. But the pipeline wo
 ---
 
 **Affiliate disclosure:** Some links above are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you. I only recommend tools I actually use in this pipeline.
+
+## Related reading
+
+- [Render Videos From Code With React Using Remotion](/posts/remotion-the-open-source-tool-that-renders-videos-from-code/)
+- [Spotify AI Covers: What's Confirmed, What's Rumour, and How to Do It Today](/posts/spotify-ai-covers-how-to/)
+- [Google's Redesigned AI Search: What Changed for Non-Coders](/posts/google-redesigned-search-25-years/)
+- [ChatGPT Work: 3 Costly First-Workflow Mistakes](/posts/chatgpt-work-setup-guide-credits-mistakes/)
+

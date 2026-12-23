@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/google-redesigned-search-25-years.jpg"
   alt: "Zoe at laptop discovering the new Google Search AI features"
-lastmod: 2026-08-15
+lastmod: 2026-12-20
 faqs:
   - q: "What changed with the Google Search box?"
     a: "The old box trained us to keep queries short. The new one does the opposite. It grows as you type, pushing you toward full, detailed questions — the kind you'd normally break into multiple searches. Instead of \"standing desk under 400,\" you'd type \"What's the best standing desk under $400 for a small apartment with hardwood floors?\""

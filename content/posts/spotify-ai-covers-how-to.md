@@ -14,7 +14,7 @@ TocOpen: false
 cover:
   image: "/images/posts/spotify-ai-covers-how-to.jpg"
   alt: "Person at laptop creating an AI music cover with headphones and Spotify interface"
-lastmod: 2026-08-01
+lastmod: 2026-12-22
 faqs:
   - q: "Is Spotify's AI covers tool available yet?"
     a: "No. Spotify announced licensing agreements for fan-made covers and remixes with Universal Music Group in May 2026, Kobalt in August 2026 and Believe in October 2026. Reports in October 2026 said the tool would launch in Q1 2027 at around $4-5 a month. Verified 20 December 2026."
@@ -79,6 +79,15 @@ When you use a tool like Kits.AI, you're essentially creating a derivative work.
 **My rule of thumb:** If you're making AI covers for fun and sharing them casually on social media, you're probably fine — especially if you're not monetizing. But if you're planning to release it on streaming platforms or use it commercially, you need explicit permission.
 
 The industry is catching up fast. A recent report from the **RIAA** noted that AI-generated music accounted for over **100,000 uploads per day** to streaming platforms in 2023. That volume is forcing platforms and labels to create clear rules. The Spotify deal is just the beginning.
+
+
+## Related reading
+
+- [Google's Redesigned AI Search: What Changed for Non-Coders](/posts/google-redesigned-search-25-years/)
+- [Render Videos From Code With React Using Remotion](/posts/remotion-the-open-source-tool-that-renders-videos-from-code/)
+- [Free AI Image Generators That Actually Work](/posts/free-ai-image-generators-no-credit-card/)
+- [The privacy problem nobody talks about](/posts/the-privacy-problem-nobody-talks-about/)
+
 
 ## Sources
 

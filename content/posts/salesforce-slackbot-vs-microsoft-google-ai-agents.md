@@ -14,7 +14,7 @@ TocOpen: false
 cover:
   image: "/images/posts/salesforce-slackbot-vs-microsoft-google-ai-agents.jpg"
   alt: "Zoe comparing AI agent platforms on her laptop"
-lastmod: 2026-09-19
+lastmod: 2026-12-20
 faqs:
   - q: "Which AI agent is cheapest for a small team?"
     a: "Google wins on price, and it's not close. If you're on a Google Workspace Business Standard plan or higher, Gemini is already included in Gmail, Docs, Sheets, and Meet. No add-on license, no new invoice. For a team already paying for Google Workspace, the AI features are essentially a free upgrade."

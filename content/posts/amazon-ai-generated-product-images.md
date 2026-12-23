@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/amazon-ai-generated-product-images.jpg"
   alt: "Zoe examining Amazon product images on her laptop with a skeptical expression"
-lastmod: 2026-07-25
+lastmod: 2026-12-20
 faqs:
   - q: "How can I tell if an Amazon product image is AI-generated?"
     a: "Look for telltale signs like unnatural textures, warped text or logos, inconsistent lighting, and oddly shaped objects like hands or fingers. Zooming in often reveals blurry or nonsensical details that real photos wouldn't have."

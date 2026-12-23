@@ -14,7 +14,7 @@ cover:
   image: "/images/posts/stop-doing-things-manually-5-ai-workflows.jpg"
   alt: "Zoe at her laptop with automation workflow diagrams on screen, looking relieved"
 
-lastmod: 2026-09-10
+lastmod: 2026-12-20
 faqs:
   - q: "What are the easiest AI workflows to automate without code?"
     a: "The five with the biggest time savings are email-to-task capture, social media scheduling, automatic meeting notes, client follow-up sequences, and AI-assisted research. Each connects tools you already use through Zapier or Make, so there's nothing to program. I'll walk through exactly how each one works below, including setup time and where I got stuck."
@@ -88,3 +88,11 @@ Ready to start? Check out the [AI Tool Advisor](/ai-tool-advisor.html) to find t
 **Which tools do I need for a basic AI automation setup?** Start with Zapier or Make as the connector, plus the apps you already use: Gmail, Notion or Trello, and ChatGPT. Add Otter.ai or Fireflies.ai for meetings, Buffer or Later for social posting, and Perplexity for research. All of these have free plans that cover light usage.
 
 **Can AI write client follow-up emails that sound personal?** Yes, if you feed it context. My workflow passes the client's name, their last interaction, and relevant notes to ChatGPT, which drafts a message referencing those specifics. I review every draft before sending for anything important, and the personalization holds up well enough that clients haven't noticed a difference.
+
+## Related reading
+
+- [My automation pipeline](/posts/my-automation-pipeline/)
+- [How I use AI for my fitness business](/posts/how-i-use-ai-fitness-business/)
+- [Hidden AI Tools With 95% User Satisfaction Rates](/posts/the-ai-tools-with-the-highest-satisfaction-rates-youve-never-heard-of/)
+- [Build Tools That Work While You Sleep](/posts/build-a-tool-that-actually-does-something/)
+

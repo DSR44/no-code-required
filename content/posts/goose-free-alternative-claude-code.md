@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/goose-free-alternative-claude-code.jpg"
   alt: "Zoe discovering Goose open source coding agent on her laptop"
-lastmod: 2026-10-30
+lastmod: 2026-12-20
 faqs:
   - q: "What is Goose, and how does it work?"
     a: "Goose is an AI agent you run from your terminal: you type a task in plain English, and it reads your code, edits files, runs commands, and works through multi-step problems on its own. It's built in Rust, so it's fast and light on resources, and it connects to your existing tools through MCP extensions covering databases, GitHub, Slack, cloud APIs, and browser automation."

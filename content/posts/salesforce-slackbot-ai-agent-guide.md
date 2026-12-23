@@ -22,7 +22,7 @@ faqs:
     a: "If your Slack workspace is on Business+ or Enterprise, Slackbot AI is already built in. No installation needed. Here's how to start using it:"
   - q: "How this compares to other options"
     a: "Slackbot isn't the only AI in Slack anymore. Anthropic just launched Claude Tag (June 2026), which replaces the old Claude app and turns the AI into more of a teammate — it can run multi-step tasks, stay on a project for hours, and even speak up on its own in \"ambient\" mode. Viktor, a startup that raised $75 million in May, offers a similar agentic coworker concept."
-lastmod: 2026-08-22
+lastmod: 2026-12-20
 ---
 
 *Last verified: 20 December 2026. Product, price and plan details on this page were checked against the vendor's own documentation on that date, not measured in a private test run.*
@@ -64,3 +64,11 @@ Don't oversell it. Slackbot hallucinates occasionally, especially when summarizi
 It also can't access apps you haven't explicitly connected. If your team uses Notion or Jira but hasn't linked them, Slackbot treats those as invisible. And the natural language search works best in English right now; multilingual support exists but produces less reliable results.
 
 Still, for a no-code tool that lives where you already spend your workday, Slackbot does enough to replace a few of the tabs you open every morning.
+
+## Related reading
+
+- [Render Videos From Code With React Using Remotion](/posts/remotion-the-open-source-tool-that-renders-videos-from-code/)
+- [Spotify AI Covers: What's Confirmed, What's Rumour, and How to Do It Today](/posts/spotify-ai-covers-how-to/)
+- [Google's Redesigned AI Search: What Changed for Non-Coders](/posts/google-redesigned-search-25-years/)
+- [Agentforce vs Copilot vs Google: Best AI for Solo Builders](/posts/salesforce-slackbot-vs-microsoft-google-ai-agents/)
+

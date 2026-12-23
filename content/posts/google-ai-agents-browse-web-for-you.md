@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/google-ai-agents-browse-web-for-you.jpg"
   alt: "Zoe watching a laptop screen where Gemini Spark handles multiple web tasks autonomously"
-lastmod: 2026-08-30
+lastmod: 2026-12-20
 faqs:
   - q: "How is Gemini Spark different from Chrome's AI feature?"
     a: "Chrome's AI browsing, which we covered back in May, asked you to highlight text and right-click for a summary. Useful enough, but passive — you had to be sitting in front of the screen, selecting text, making requests. Spark runs 24/7 server-side without needing your browser open. Your laptop can be closed. Your phone can be dead. It keeps working."
@@ -99,3 +99,11 @@ Google states that agent connections are off by default and the agent requests p
 
 **Who is Gemini Spark best suited for?**
 Google targets power users and professionals who want AI to handle multi-step work — research, scheduling, email drafting — rather than simple question-and-answer interactions, particularly those already embedded in Google's ecosystem.
+
+## Related reading
+
+- [I Tested Google Maps' New Agent Features: Ordering & Booking](/posts/ask-maps-agent-features-tested/)
+- [Render Videos From Code With React Using Remotion](/posts/remotion-the-open-source-tool-that-renders-videos-from-code/)
+- [Google's Redesigned AI Search: What Changed for Non-Coders](/posts/google-redesigned-search-25-years/)
+- [What Solo Builders Should Build With Spatial AI Now](/posts/spatial-ai-agents-what-to-build-now/)
+

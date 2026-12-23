@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/20260602_050204_Zoe_young_woman_dark_brown_shoulder-len.jpg"
   alt: "Zoe comparing free AI image generator results on her laptop"
-lastmod: 2026-12-20
+lastmod: 2026-12-22
 verified: "2026-12-20"
 faqs:
   - q: "How were these free limits verified?"
