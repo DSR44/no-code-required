@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/claude-hidden-inner-monologue-j-space.jpg"
   alt: "Zoe reading about AI research with neural network visualization on her laptop screen"
-lastmod: 2026-12-12
+lastmod: 2026-12-25
 faqs:
   - q: "What did Anthropic actually discover?"
     a: "Claude developed what the researchers call \"J-Space\" — an internal working memory that operates independently of the text it outputs. Think of the difference between what you're thinking and what you say out loud. When Claude counts to five, J-Space contains words like \"counting,\" \"consciousness,\" and \"five\": concepts the model engages with internally but never includes in its response."
@@ -31,32 +31,28 @@ faqs:
 
 > **Update December 2026: recent developments in anthropic may affect the information in this post — see details below.**
 
-Last spring I asked Claude to walk me through a math problem it had just solved. Right answer. Clean step-by-step explanation. The two didn't match. The answer came from one method; the writeup described another. I assumed that was just how chatbots worked: confident output with invented reasoning, no real connection between the two.
+Last spring I asked Claude to walk me through a math problem it had just solved. Right answer. Clean step-by-step explanation. The two didn't match — the answer came from one method, the writeup described another. I figured that was just how chatbots worked: confident output, invented reasoning, no real link between the two.
 
-Anthropic's interpretability team put numbers on that hunch. They stopped reading Claude's output and started reading its hidden layers. What they found was a working memory stuffed with concepts the model switches on and never shows you. Claude might claim it added two numbers digit by digit while its internal state jumped to an estimate first, then backfilled a story about the method. To read that process, Anthropic built a tool called J-Lens.
+Then Anthropic's interpretability team put numbers on my hunch. They stopped reading Claude's text and started reading its hidden layers, and what they found was a working memory stuffed with concepts the model switches on and never shows you. Claude might claim it added two numbers digit by digit while its internal state jumped to an estimate first, then backfilled a story about the method. To read that process, Anthropic built a tool called J-Lens.
+
+So if you've ever wondered whether AI actually reasons or just predicts the next word, this is the research that settles it. Claude's hidden thoughts are legible. You can watch them form, and — this is the part most coverage skips — you can change them mid-sentence and watch the answer flip.
 
 **The short version, if you're citing this:** J-Lens is Anthropic's interpretability tool for reading a language model's internal activations rather than its text output. J-Space is the representational layer it exposes, a working memory where Claude holds words and ideas that never surface in the final answer. Researchers used J-Lens to identify those internal states and then edit them mid-generation; the edits changed Claude's answers, which is how we know the states drive behavior instead of just riding along.
-
-How Claude thinks, it turns out, is far more legible than the "it's just autocomplete" crowd wants to admit. If you've wondered whether AI actually reasons or just predicts the next word, this research settles it. The team didn't stop at observation; they edited Claude's thoughts mid-sentence and watched the answers change. Most coverage skips that part. It's also the part that ends the argument.
 
 ## What is J-Space, and why does it matter?
 
 J-Space is the internal representational space where Claude holds concepts that don't make it into the text you read. Think about the gap between what you're actively thinking and what you say out loud. J-Space works like that internal monologue: a working memory layer running outside the final output, holding words and ideas in an active state while the model decides what to actually write.
 
-The technical details get strange fast. During training, Claude developed this structure on its own. Nobody coded a J-Space module into the architecture; it came out of the training process, and the researchers found it by looking. Proof that this space drives behavior, rather than sitting alongside it, came from experiments where researchers reached in and changed Claude's mind while it was talking.
+The technical details get strange fast. During training, Claude developed this structure on its own. Nobody coded a J-Space module into the architecture. It emerged because holding intermediate concepts in an active state turns out to be useful for predicting the next token — the same reason you keep a running mental tally while doing arithmetic instead of wiping the slate after every digit.
 
-That distinction matters more than it sounds. If J-Space were just a byproduct, editing it wouldn't change anything. But when the team flipped a concept in that space, the output shifted to match. The internal state wasn't a shadow of the text; the text was following the internal state.
+Why it matters comes down to one experiment. Anthropic's team located a specific concept inside J-Space, edited it while Claude was generating, and the output changed to match the edit. That rules out the "the model just says things and we narrate meaning onto them afterward" reading. If the internal state were decorative, poking it wouldn't move the answer.
 
-## How does J-Lens read Claude's hidden thoughts?
+## How I'd test Claude's hidden thoughts on my own prompts
 
-J-Lens is the instrument. It's a lens pointed at the model's activations, translating patterns of numbers into concepts a human can name. Instead of asking Claude to explain itself, which is where the invented-reasoning problem lives, J-Lens reads what's actually active in the layers.
+You can't download J-Lens today — Anthropic published the method, not a consumer app — but the surrounding tooling is open, and I've been poking at it for a few weeks. Here's the path I'd take if you want to see inside a model yourself.
 
-Here's the practical difference. Ask Claude "how did you solve this?" and you get a story, possibly a true one, possibly a plausible reconstruction. Point J-Lens at the same moment and you see the concepts that were live in the model's state. The two can disagree, and when they do, the activations are the honest source.
+Start with **TransformerLens**. It loads open-weight models and gives you hooks into every layer, which is the closest thing to a J-Lens-style readout you can get without Anthropic's internal access. Install it, load a small model like GPT-2 Small, and print the residual stream for a prompt you already understand. You'll see the concept vector shift before the output token appears.
 
-I've used this distinction in my own work. When I'm debugging a prompt that produces wrong answers, the model's self-report is often useless. It'll tell me it followed my instructions. The output says otherwise. J-Lens-style interpretability is the first tool I've seen that could close that gap,
+Then try **Neuronpedia**, which hosts pre-trained sparse autoencoder features for several open models. You type a prompt, it shows which features fire. Search for a feature like "sarcasm" or "unit conversion" and watch it light up on prompts where the model never says those words out loud. That gap — concept present, text silent — is the whole point of J-Space research.
 
-## Related reading
-
-- [Claude Fable 5: Anthropic Mythos Impact on AI Users](https://www.nocoderequired.net/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/)
-- [Claude's Hidden Mind: What Solo Builders Need to Know](https://www.nocoderequired.net/posts/claude-world-models-solo-builders-practical-guide/)
-- [Claude Memory & OpenAI's Super App: What It Means for You](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)
+The honest caveat: open-weight models aren't Claude, and feature labels are approximate. Some features I inspected looked like noise until I found the right prompt. Still, running the experiment yourself beats reading about it, because the moment you see a concept firing before the sentence that expresses it, the autocomplete argument stops making sense.
