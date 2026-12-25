@@ -56,3 +56,8 @@ Start with **TransformerLens**. It loads open-weight models and gives you hooks 
 Then try **Neuronpedia**, which hosts pre-trained sparse autoencoder features for several open models. You type a prompt, it shows which features fire. Search for a feature like "sarcasm" or "unit conversion" and watch it light up on prompts where the model never says those words out loud. That gap — concept present, text silent — is the whole point of J-Space research.
 
 The honest caveat: open-weight models aren't Claude, and feature labels are approximate. Some features I inspected looked like noise until I found the right prompt. Still, running the experiment yourself beats reading about it, because the moment you see a concept firing before the sentence that expresses it, the autocomplete argument stops making sense.
+## Related reading
+
+- [Claude Fable 5: Anthropic Mythos Impact on AI Users](https://www.nocoderequired.net/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/)
+- [Claude's Hidden Mind: What Solo Builders Need to Know](https://www.nocoderequired.net/posts/claude-world-models-solo-builders-practical-guide/)
+- [Claude Memory & OpenAI's Super App: What It Means for You](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)

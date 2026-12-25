@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/power-automate-with-ai-agent.jpg"
   alt: "Zoe at a laptop wiring a Power Automate flow into an AI agent"
+faqs:
+  - q: "What I actually did"
+    a: "I started with something small on purpose. A form submission arrives, an AI agent reads the message, decides whether it is a sales enquiry, a support question, or noise, and Power Automate routes it to the right place. No CRM, no database, just a decision and a destination."
+  - q: "Do this yourself"
+    a: "1. Pick a decision, not a task. Agents are good at sorting and judging. They are bad at doing anything a rule could do. If your step is \"if the subject contains 'invoice', route to billing,\" keep that as a rule and save the agent for the messages a rule can't read."
+  - q: "What failed"
+    a: "The first failure was the input. The agent was fine. The form was not. Half the submissions came through with the name field attached to the message, so the agent read \"Hi, this is Dana from Acme\" as part of the question and classified accordingly. Garbage in, confident wrong answer out."
+  - q: "Who should skip this"
+    a: "Skip it if your decision is a rule. If you can write it as \"if this, then that,\" an agent adds cost, latency, and a new way to be wrong. Keep the rule."
 ---
 
 {{< audio src="/audio/power-automate-with-ai-agent.mp3" >}}

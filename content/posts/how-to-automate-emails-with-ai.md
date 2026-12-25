@@ -1,5 +1,5 @@
 ---
-title: "How to Automate Emails With AI: the 4-Part Setup I Use for Client Follow-Ups"
+title: "Automate Emails With AI: My 4-Part Client Follow-Up Setup"
 date: 2026-12-23
 draft: false
 description: "How to automate emails with AI without losing your voice: the 4-part setup I use for client follow-ups, the exact prompt, and what I refuse to automate."
@@ -12,6 +12,13 @@ TocOpen: false
 cover:
   image: "/images/posts/how-to-automate-emails-with-ai.jpg"
   alt: "A laptop on a desk at night with an inbox open beside a notebook of handwritten follow-up notes"
+faqs:
+  - q: "What I actually automated, and what stays mine"
+    a: "The mistake people make is trying to automate the whole email. Then it sounds like a machine, and the client can tell in one sentence, and the trust you were trying to protect is the thing you just spent."
+  - q: "What I refuse to automate"
+    a: "This list is shorter than the other one, and it matters more:"
+  - q: "How I tested it before I trusted it"
+    a: "I ran it beside myself for two weeks before I let it touch anything real. Concretely:"
 ---
 
 {{< audio src="/audio/how-to-automate-emails-with-ai.mp3" >}}

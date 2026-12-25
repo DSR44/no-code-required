@@ -1,5 +1,5 @@
 ---
-title: "Spotify AI Covers: What's Confirmed, What's Rumour, and How to Do It Today"
+title: "Spotify AI Covers: Confirmed Facts, Rumors, and How to Start Now"
 seo_title: "Spotify AI Covers: What's Confirmed and What's Still Rumour"
 hiddenInHomeList: true
 date: 2026-06-22
