@@ -122,3 +122,9 @@ And knowing how the restaurant works? That's how you stop overpaying for mediocr
 ---
 
 *What's the most confusing tech term you've come across? I'll explain it like you're 5 next time.*
+
+## Related reading
+
+- [Webhooks: how tools talk to each other](https://www.nocoderequired.net/posts/webhooks-how-tools-talk-to-each-other/)
+- [Build Your First Automation in 15 Minutes](https://www.nocoderequired.net/posts/build-your-first-automation-in-15-minutes/)
+- [Free Funnel Builders: Which One Actually Works?](https://www.nocoderequired.net/posts/free-funnel-builders-compared/)

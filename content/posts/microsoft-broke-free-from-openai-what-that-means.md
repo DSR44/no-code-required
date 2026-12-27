@@ -86,3 +86,8 @@ If you pay for Copilot Pro, try the MAI model selector on your actual work for a
 If you build on Azure, price your workload on MAI before renewing commitments. The 10x cost claim is marketing, but the real discounts I've seen are still worth a spreadsheet.
 
 And if you skipped AI tools because you didn't want another subscription tethered to one company's roadmap — that objection just got weaker. Competition at the model layer was the thing this industry was missing. Now it exists, and users are the ones who benefit when two giants stop being codependent.
+## Related reading
+
+- [OpenAI vs Apple: What Happened and What It Means for AI User](https://www.nocoderequired.net/posts/openai-vs-apple-chatgpt/)
+- [OpenAI Files for IPO: What It Means for ChatGPT Users](https://www.nocoderequired.net/posts/openai-filed-to-go-public-what-that-means-for-chatgpt-users/)
+- [Microsoft Copilot Review: Is $30/Month Worth It?](https://www.nocoderequired.net/posts/20-million-people-pay-microsoft-copilot-should-you/)

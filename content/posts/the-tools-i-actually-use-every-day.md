@@ -143,3 +143,9 @@ The tools aren't the bottleneck. The work is.
 *I test AI tools so you don't waste money on the ones that don't work. If I recommend something, I use it. If it sucks, I'll say so.*
 
 *Built with AI. Written by a human. Tested in the real world.*
+
+## Related reading
+
+- [Testing 10 AI Writing Tools: What Actually Works](https://www.nocoderequired.net/posts/i-tested-10-ai-writing-tools/)
+- [Webhooks: how tools talk to each other](https://www.nocoderequired.net/posts/webhooks-how-tools-talk-to-each-other/)
+- [How to actually make money with AI tools](https://www.nocoderequired.net/posts/how-to-actually-make-money-with-ai-tools/)

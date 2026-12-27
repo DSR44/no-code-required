@@ -75,3 +75,8 @@ None of this is exciting. All of it beats finding out your business runs on a pr
 Yes, in the sense that its lobbying created the legal mechanism that shut it down. The company argued for fast, unilateral emergency controls on frontier AI. It got them. Then a competitor found a jailbreak, made one phone call, and those controls did exactly what Anthropic designed them to do.
 
 The deeper story is about the gap between writing policy and living under it. Anthropic's policy team imagined emergency powers as a tool for restraining bad actors. Emergency powers don't come with that kind of fine print. They come with a clock, and on June 12, 2026, Anthropic found out how fast it runs — 90 minutes, to be exact.
+## Related reading
+
+- [Anthropic AI Ban: What It Means for AI Users](https://www.nocoderequired.net/posts/who-decides-when-ai-is-too-dangerous/)
+- [Claude Fable 5: Anthropic Mythos Impact on AI Users](https://www.nocoderequired.net/posts/claude-fable-5-is-here-what-anthropic-mythos-means-for-ai-users/)
+- [Claude Science: What Anthropic's Pharma Play Means for AI Bu](https://www.nocoderequired.net/posts/anthropic-claude-science-pharma-solo-builders/)

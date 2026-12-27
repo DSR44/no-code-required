@@ -132,3 +132,9 @@ And that's what this blog is for.
 *Want to learn more about my journey? Read ["I didn't plan to learn AI"](/posts/i-didnt-plan-to-learn-ai/)*
 
 *Not sure where to start? Check the [Start Here](/start-here/) page.*
+
+## Related reading
+
+- [Testing 10 AI Writing Tools: What Actually Works](https://www.nocoderequired.net/posts/i-tested-10-ai-writing-tools/)
+- [I didn't plan to learn AI](https://www.nocoderequired.net/posts/i-didnt-plan-to-learn-ai/)
+- [APIs explained like you're 5](https://www.nocoderequired.net/posts/apis-explained-like-youre-5/)

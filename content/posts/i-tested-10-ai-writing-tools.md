@@ -155,3 +155,9 @@ Build the system first. Then pick the tool that fits.
 ---
 
 *What AI writing tools are you using? And are they actually working for you?*
+
+## Related reading
+
+- [The AI Tools I Actually Use Every Day (Honest Review)](https://www.nocoderequired.net/posts/the-tools-i-actually-use-every-day/)
+- [AI Productivity Tools 2026: What Works vs. Hype](https://www.nocoderequired.net/posts/ai-productivity-tools-what-actually-works-2026/)
+- [Free Funnel Builders: Which One Actually Works?](https://www.nocoderequired.net/posts/free-funnel-builders-compared/)

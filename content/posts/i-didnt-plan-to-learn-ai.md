@@ -94,3 +94,9 @@ If you're reading this and you feel like you're behind — you're not. You're ju
 ---
 
 *Next up: "What is AI actually? (No jargon, I promise)"*
+
+## Related reading
+
+- [What is AI Actually? No Jargon Explained](https://www.nocoderequired.net/posts/what-is-ai-actually/)
+- [7 AI Tools to](https://www.nocoderequired.net/posts/the-7-ai-tools-id-learn-first-if-i-started-over-in-2026/)
+- [ChatGPT Education Study Retracted: What Went Wrong](https://www.nocoderequired.net/posts/chatgpt-education-study-retracted-what-went-wrong/)

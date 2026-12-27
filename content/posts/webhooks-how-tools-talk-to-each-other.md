@@ -174,3 +174,9 @@ And now you know how the plumbing works.
 ---
 
 *What's the most useful automation you've built? I'd love to hear about it.*
+
+## Related reading
+
+- [Build Your First Automation in 15 Minutes](https://www.nocoderequired.net/posts/build-your-first-automation-in-15-minutes/)
+- [How to actually make money with AI tools](https://www.nocoderequired.net/posts/how-to-actually-make-money-with-ai-tools/)
+- [How AI Calls Other Tools (And Why You Should Care) | No Code](https://www.nocoderequired.net/posts/how-ai-calls-other-tools/)

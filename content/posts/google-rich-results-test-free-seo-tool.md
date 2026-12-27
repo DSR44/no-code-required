@@ -73,3 +73,8 @@ For FAQ schema, I add it manually with a small JSON-LD block in the post, then p
 After every fix, re-run the test. Changes to schema don't show up in search results immediately; Google has to recrawl the page, which can take days. Don't panic if the live URL still shows old results an hour after you fixed them. Use the "Test live URL" option rather than the cached code view to confirm what Google sees right now.
 
 Run the test monthly on your top ten posts. Schema breaks quietly — a plugin update, a theme change, a migration — and you won't notice until your FAQ dropdowns vanish from search. Fifteen minutes a month keeps that from happening.
+## Related reading
+
+- [Google Gemini&#39;s Free AI Image Generation: What It Means](https://www.nocoderequired.net/posts/gemini-personalized-ai-images-free-what-it-means/)
+- [Google Gemini in Cars: What It Means for Everyday Drivers](https://www.nocoderequired.net/posts/google-gemini-in-cars-what-changes-for-you/)
+- [Google's Redesigned AI Search: What Changed for Non-Coders](https://www.nocoderequired.net/posts/google-redesigned-search-25-years/)

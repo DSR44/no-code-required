@@ -129,3 +129,9 @@ Yes. Flux is well-suited for this, available via Replicate API with per-image bi
 
 **Is Midjourney worth the subscription cost?**
 For consistent, high-quality visual output with a short learning curve, the $10/month Basic plan offers strong value. It’s a worthwhile investment if you regularly need polished images for publications or client work.
+
+## Related reading
+
+- [Nano-Banana: AI Image Generator with Text, No Code Needed](https://www.nocoderequired.net/posts/nano-banana-ai-image-generator-text/)
+- [Free AI Image Generators That Actually Work](https://www.nocoderequired.net/posts/free-ai-image-generators-no-credit-card/)
+- [HeyGen's Video Agent: AI Video Creation Without Code](https://www.nocoderequired.net/posts/heygen-video-agent-create-videos-from-text/)

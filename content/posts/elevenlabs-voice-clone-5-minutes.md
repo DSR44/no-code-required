@@ -113,3 +113,9 @@ Yes. The free tier includes 10,000 characters per month (about 10 minutes of aud
 
 **Will my cloned voice be deleted if I cancel my plan?**
 No. Your cloned voices persist across all plans, including when you downgrade. You only consume character credits when generating new audio; playing back existing clips doesn't count against your quota.
+
+## Related reading
+
+- [From Prompting to Graphs: How AI Workflows Evolved, No Code ](https://www.nocoderequired.net/posts/from-prompting-to-graphs-how-ai-workflows-evolved/)
+- [HeyGen's Video Agent: AI Video Creation Without Code](https://www.nocoderequired.net/posts/heygen-video-agent-create-videos-from-text/)
+- [Voice AI: what GPT-5 can actually do now](https://www.nocoderequired.net/posts/voice-ai-what-gpt5-can-do-now/)
