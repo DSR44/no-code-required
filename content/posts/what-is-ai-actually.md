@@ -6,7 +6,7 @@ tags: ["basics", "tutorial", "AI history"]
 categories: ["basics"]
 description: "AI didn't start with ChatGPT. Here's what it actually is, where it came from, and why you should care — explained like you're five."
 ShowToc: true
-image: "/images/ncr/NCR-AI-01.jpg"
+image: "/images/posts/what-is-ai-actually.jpg"
 faqs:
   - q: "How does artificial intelligence work in simple terms?"
     a: "AI works by finding patterns in huge amounts of data, then using those patterns to make predictions or decisions. Think of it like teaching a computer to recognize cats by showing it thousands of cat photos until it learns what makes a cat a cat."
