@@ -13,7 +13,7 @@ TocOpen: false
 cover:
   image: "/images/posts/claude-hidden-inner-monologue-j-space.jpg"
   alt: "Zoe reading about AI research with neural network visualization on her laptop screen"
-lastmod: 2026-12-25
+lastmod: 2026-12-28
 faqs:
   - q: "What did Anthropic actually discover?"
     a: "Claude developed what the researchers call \"J-Space\" — an internal working memory that operates independently of the text it outputs. Think of the difference between what you're thinking and what you say out loud. When Claude counts to five, J-Space contains words like \"counting,\" \"consciousness,\" and \"five\": concepts the model engages with internally but never includes in its response."
@@ -26,6 +26,8 @@ faqs:
   - q: "What does this mean if you're building with AI?"
     a: "If you use Claude for business automation, content creation, or coding, nothing changes about what you do today. Claude works the same way from your side of the screen. What changes is how you should think about evaluation."
 ---
+> **Update December 2026: recent developments in anthropic may affect the information in this post — see details below.**
+
 {{< audio src="/audio/claude-hidden-inner-monologue-j-space.mp3" >}}
 
 
