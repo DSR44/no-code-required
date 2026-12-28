@@ -46,13 +46,183 @@
       "permanent": true
     },
     {
+      "source": "/posts/ai-agent-activity-log-solo-builders/",
+      "destination": "/posts/delegate-to-ai-agent-without-losing-control/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-handle-customer-messages-solopreneur/",
+      "destination": "/posts/how-to-automate-emails-with-ai/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-music-i-made-an-album-without-knowing-theory/",
+      "destination": "/posts/spotify-ai-covers-how-to/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-orchestrators-one-model-controlling-all-the-others/",
+      "destination": "/posts/which-ai-agent-framework-should-you-use-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ai-tools-actually-useful/",
+      "destination": "/posts/the-tools-i-actually-use-every-day/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/anthropic-pauses-token-billing-claude-agent-sdk/",
+      "destination": "/posts/claude-sonnet-5-agents-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ask-maps-agent-features-tested/",
+      "destination": "/posts/google-ai-agents-browse-web-for-you/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/build-a-tool-that-actually-does-something/",
+      "destination": "/posts/prompt-to-app-tools-that-actually-work/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/build-your-own-ai-chatbot-in-30-minutes/",
+      "destination": "/posts/how-to-build-first-ai-workflow-online-business/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/chatgpt-alternatives-2026-actually-worth-switching/",
+      "destination": "/posts/chatgpt-alternatives-2026-task-based-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/chrome-ai-browse-web-for-you/",
+      "destination": "/posts/google-ai-agents-browse-web-for-you/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/claude-accidentally-hacked-real-companies-trust/",
+      "destination": "/posts/the-agent-security-gap-what-solo-builders-need-to-know/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/cursor-composer-2-5-free-claude-killer/",
+      "destination": "/posts/open-weight-models-when-free-wins/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/cursor-sdk-building-apps-non-developers/",
+      "destination": "/posts/prompt-to-app-tools-that-actually-work/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/cursor-vs-copilot-non-developers/",
+      "destination": "/posts/20-million-people-pay-microsoft-copilot-should-you/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/fix-ai-agent-incident-without-breaking-workflow/",
+      "destination": "/posts/ai-incident-response-plan-no-code/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-i-built-a-blog-in-1-hour-with-ai/",
+      "destination": "/posts/how-to-build-first-ai-workflow-online-business/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-i-replaced-my-support-desk-with-claude/",
+      "destination": "/posts/how-to-automate-emails-with-ai/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-i-use-ai-fitness-business/",
+      "destination": "/posts/replace-va-with-ai-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-i-use-ai-to-run-two-blogs-without-hiring-anyone/",
+      "destination": "/posts/replace-va-with-ai-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/kimu-free-open-source-alternative-capcut/",
+      "destination": "/posts/remotion-the-open-source-tool-that-renders-videos-from-code/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/my-automation-pipeline/",
+      "destination": "/posts/build-your-first-automation-in-15-minutes/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/my-favorite-lazy-genius-ai-workflows-for-solo-creators/",
+      "destination": "/posts/stop-doing-things-manually-5-ai-workflows/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/nouscoder-14b-op/",
+      "destination": "/posts/nouscoder-14b-open-source-coding-for-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/okta-permiso-ai-security-what-changed/",
+      "destination": "/posts/the-agent-security-gap-what-solo-builders-need-to-know/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/openai-agent-consolidation-what-changes/",
+      "destination": "/posts/chatgpt-work-codex-merger-what-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/reddit-rules-hub-keyword-rules-audit/",
+      "destination": "/posts/ai-moderator-rules-stay-in-control/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/the-ai-tools-with-the-highest-satisfaction-rates-youve-never-heard-of/",
+      "destination": "/posts/the-7-ai-tools-id-learn-first-if-i-started-over-in-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/the-mistakes-i-made-so-you-dont-have-to/",
+      "destination": "/posts/verify-ai-output-habit/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/the-privacy-problem-nobody-talks-about/",
+      "destination": "/posts/enterprise-ai-context-gap-trust-problem-solo-builders/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/turn-meeting-into-follow-ups-automatically/",
+      "destination": "/posts/automate-client-follow-ups-no-code/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/v0-by-vercel-what-it-means-for-non-developers/",
+      "destination": "/posts/prompt-to-app-tools-that-actually-work/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/vibe-coding-built-my-app-tried-to-fix/",
+      "destination": "/posts/vibe-coding-built-my-app-tried-to-fix-it/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/why-your-ai-output-sucks/",
+      "destination": "/posts/verify-ai-output-habit/",
+      "permanent": true
+    },
+    {
       "source": "/posts/ai-privacy-problem/",
-      "destination": "/posts/the-privacy-problem-nobody-talks-about/",
+      "destination": "/posts/enterprise-ai-context-gap-trust-problem-solo-builders/",
       "permanent": true
     },
     {
       "source": "/posts/ai-privacy-problem",
-      "destination": "/posts/the-privacy-problem-nobody-talks-about/",
+      "destination": "/posts/enterprise-ai-context-gap-trust-problem-solo-builders/",
       "permanent": true
     },
     {
