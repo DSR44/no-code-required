@@ -420,3 +420,6 @@ footer a {
 /* ad boxes (2026-12-24): contained, on-brand, labelled */
 .ad-box{margin:2rem 0;padding:.9rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card)}
 .ad-box__label{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-dim);margin-bottom:.6rem;text-align:center}
+
+/* ad box: stays hidden until the ad actually fills (no bare "Advertisement" label) */
+.ad-box[hidden]{display:none !important}
