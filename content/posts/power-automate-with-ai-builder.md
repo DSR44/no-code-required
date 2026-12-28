@@ -2,7 +2,7 @@
 title: "How to Use Power Automate With AI Builder Without Code"
 date: 2026-12-28
 draft: false
-description: "AI Builder puts a trained model inside a Power Automate flow. Here's how to use a prebuilt one to read documents and route them, without writing code."
+description: "How to use Power Automate with AI Builder without code: drop a prebuilt model into a flow to read and route documents, no scripts required at all."
 tags: ["AI Builder", "Power Automate", "no-code", "automation", "Microsoft"]
 categories: ["tools"]
 slug: "power-automate-with-ai-builder"
@@ -52,7 +52,7 @@ I kept it deliberately small. One model, one flow, one list. If you're new to fl
 
 **5. Read the confidence score and route on it.** AI Builder returns a confidence value per field. Set a threshold, send anything under it to a human queue, and let the clean ones pass. Skipping this step is how bad numbers get into your books silently.
 
-**6. Log what it extracted.** Write the raw output somewhere you can look back at it. When a total is wrong, you want the exact document that fooled it, not a memory. I keep my own running record the same way I [logged what my AI agent actually did for a week](/posts/ai-agent-activity-log-solo-builders/).
+**6. Log what it extracted.** Write the raw output somewhere you can look back at it. When a total is wrong, you want the exact document that fooled it, not a memory. I keep my own running record the same way I [keep an agent where I can still see what it did](/posts/delegate-to-ai-agent-without-losing-control/).
 
 {{< starter-kit-box >}}
 
@@ -64,7 +64,7 @@ I kept it deliberately small. One model, one flow, one list. If you're new to fl
 
 **Credit surprise.** Document processing is the thirsty model. A busy inbox can eat the monthly allowance faster than you'd think, and the failure mode is a flow that simply stops. Check usage the same week you go live, not the month after.
 
-**The confidence field everyone ignores.** My first flow threw the score away and wrote everything into the list. It looked fine. It was wrong about one in twenty rows, and nobody would have caught it until a payment mismatched. The lesson is the same one that runs through [fixing an agent that misfires](/posts/fix-ai-agent-incident-without-breaking-workflow/): wire the human check before you wire the volume.
+**The confidence field everyone ignores.** My first flow threw the score away and wrote everything into the list. It looked fine. It was wrong about one in twenty rows, and nobody would have caught it until a payment mismatched. The lesson is the same one that runs through [having a plan for the day an agent misfires](/posts/ai-incident-response-plan-no-code/): wire the human check before you wire the volume.
 
 ## Who should skip this
 
@@ -78,6 +78,6 @@ And skip the urge to build a custom model on day one. The prebuilt ones cover mo
 
 ## The bottom line
 
-AI Builder is the model layer inside Power Automate: prebuilt models you drop in, custom ones you train with examples, both handed back to your flow as structured fields. No code, but not no thinking — you still have to pick the right model, test it on your worst documents, and route the low-confidence results to a person. Do that and a flow that reads and files your paperwork is an afternoon's work, and it grows from the same [automation pipeline](/posts/my-automation-pipeline/) you already run.
+AI Builder is the model layer inside Power Automate: prebuilt models you drop in, custom ones you train with examples, both handed back to your flow as structured fields. No code, but not no thinking — you still have to pick the right model, test it on your worst documents, and route the low-confidence results to a person. Do that and a flow that reads and files your paperwork is an afternoon's work, and it grows from the same [set of automations](/posts/stop-doing-things-manually-5-ai-workflows/) you already run.
 
 Ready to go from zero? [Start here](/start-here/).
