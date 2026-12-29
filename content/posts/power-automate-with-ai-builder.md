@@ -12,6 +12,17 @@ TocOpen: false
 cover:
   image: "/images/posts/power-automate-with-ai-builder.jpg"
   alt: "Zoe at a laptop adding an AI Builder document step to a Power Automate flow"
+faqs:
+  - q: "What's actually happening"
+    a: "AI Builder is where Microsoft keeps the models. Two kinds matter here."
+  - q: "What I actually did"
+    a: "The target was invoices. A shared mailbox collects supplier PDFs. A person used to open each one, find the invoice number, date and total, and type them into a tracking list."
+  - q: "Do this yourself"
+    a: "1. Check your AI Builder access before you build. AI Builder runs on credits seeded with most Microsoft 365 and Power Platform plans; heavy document volume can exhaust them. Find the allowance in the admin center first, or you'll build a flow that stops mid-month."
+  - q: "What failed"
+    a: "Scanned and photographed documents. The prebuilt model reads text; it does not perform miracles on a 200 DPI photo of a page under a desk lamp. My accuracy fell off a cliff the moment the input stopped being a digital PDF. The fix was a text-recognition step first, and even then the bad scans stayed bad."
+  - q: "Who should skip this"
+    a: "Skip it if a rule already works. If your invoices arrive from three suppliers you can name, a subject-line filter and a rename step will beat a model on cost and reliability. AI Builder earns its credits on documents you can't pattern-match."
 ---
 
 {{< audio src="/audio/power-automate-with-ai-builder.mp3" >}}

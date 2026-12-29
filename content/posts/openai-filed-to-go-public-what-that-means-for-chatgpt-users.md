@@ -53,3 +53,8 @@ The pressure shows up later. A public company reports to shareholders every quar
 Ars Technica published a piece in December 2026 asking what makes humans special when AI can outthink us. Sounds like a philosophy seminar, but it has a practical edge if you're paying for ChatGPT.
 
 An
+## Related reading
+
+- [OpenAI vs Apple: What Happened and What It Means for AI User](https://www.nocoderequired.net/posts/openai-vs-apple-chatgpt/)
+- [Claude Memory & OpenAI's Super App: What It Means for You](https://www.nocoderequired.net/posts/the-download-claude-inner-workings-openai-super-app/)
+- [ChatGPT Absorbs Codex: What Non-Coders Need to Know](https://www.nocoderequired.net/posts/chatgpt-work-codex-merger-what-changes/)
