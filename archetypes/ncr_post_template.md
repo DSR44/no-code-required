@@ -15,11 +15,11 @@ cover:
 ---
 {{< audio src="/audio/SLUG.mp3" >}}
 
-Opening hook — one sentence that states the problem you had. No # title here. PaperMod renders the title from frontmatter.
+Opening hook — one sentence. Start with a MOMENT, not a topic: a scene, a time, the thing you were doing when it went wrong. No # title here. PaperMod renders the title from frontmatter.
 
-Second paragraph — expand the pain or curiosity. First person ("I"). Get the reader nodding.
+Second paragraph — the COST. First person ("I"). Say what the problem was costing you in time, money or sleep — a number or a consequence, not "it was annoying". She should nod because she's paying the same price.
 
-Third paragraph — what you did and what this post covers. Link to the primary tool if relevant.
+Third paragraph — the TURN. The moment something changed: "I stopped X and started Y." Then what this post covers, and a link to the primary tool if relevant.
 
 ## First H2 — match the content brief outline
 
