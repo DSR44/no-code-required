@@ -1,5 +1,5 @@
 ---
-title: "How I Automated My Browser With an AI Agent (No Code)"
+title: "How I Automate AI Browser Tasks Without Code"
 date: 2027-01-01
 draft: false
 description: "How to automate AI browser tasks without code: pick the right agent, script one boring job, and know exactly where these tools still break."
@@ -32,7 +32,7 @@ I built it in three passes. First pass, three steps, no conditions, one order. I
 
 That last decision is the whole trick, and it is not a browser problem. It is the same discipline I use in [automating client follow-ups](/posts/automate-client-follow-ups-no-code/): let the machine do the volume, and keep one human eye on the output.
 
-## The three ways to automate a browser without code
+## The three ways to automate AI browser work without code
 
 **Recorded flow.** You perform the steps once, the tool repeats them. Fast to build, brittle to change. Best for a site you control or one that rarely changes, like reporting dashboards.
 
@@ -74,4 +74,4 @@ And skip all of it if the job happens once. Ten minutes of typing beats any setu
 
 ## The bottom line
 
-Automate the browser only when there is no connector, and only for work that genuinely repeats. Recorded flows win on sites that hold still; AI-mode browsers win on messy, one-off pages; connectors beat both whenever they exist. Put one human check in front of the output and you can stop watching. That single habit is what turned my forty-minute Friday into a glance at a column, and it is what I would keep if I dropped every tool tomorrow. The handful of jobs I would still automate by hand are in [five AI workflows that save hours weekly](/posts/stop-doing-things-manually-5-ai-workflows/). If you are deciding where to start, [start here](/start-here/).
+Automate AI browser steps only when there is no connector, and only for work that genuinely repeats. Recorded flows win on sites that hold still; AI-mode browsers win on messy, one-off pages; connectors beat both whenever they exist. Put one human check in front of the output and you can stop watching. That single habit is what turned my forty-minute Friday into a glance at a column, and it is what I would keep if I dropped every tool tomorrow. The handful of jobs I would still automate by hand are in [five AI workflows that save hours weekly](/posts/stop-doing-things-manually-5-ai-workflows/). If you are deciding where to start, [start here](/start-here/).
