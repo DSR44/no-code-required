@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/automate-ai-browser.jpg"
   alt: "Zoe watching an AI browser agent work through a repetitive task on screen"
+faqs:
+  - q: "What I actually did"
+    a: "I picked one job and nothing else: log into a supplier portal, search an order reference, read the quoted price, write it into a spreadsheet. Four steps, one website, repeated twelve times."
+  - q: "Do this yourself"
+    a: "1. Write the job as four steps or fewer. If it takes more, you are describing two jobs and you will not finish either. 2. Check whether the site has a connector or API before you touch a browser agent. If it does, stop there and use it. 3. If the site rarely changes, record a flow. If it changes constantly, use the AI-mode browser and accept the babysitting. 4. Build it on one item, not the whole "
+  - q: "What failed"
+    a: "The login screen. Every time. A recorded flow can hold a session if you let it reuse cookies, but the moment the site adds a second factor or a captcha, the run dies silently and you do not find out until the sheet is empty. I now check the output row count every morning, not the tool's green checkmark."
+  - q: "Who should skip this"
+    a: "Skip browser automation entirely if the site has a connector. You would be trading a reliable integration for a fragile imitation of one."
 ---
 
 {{< audio src="/audio/automate-ai-browser.mp3" >}}

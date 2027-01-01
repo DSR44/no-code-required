@@ -12,6 +12,15 @@ TocOpen: false
 cover:
   image: "/images/posts/make-vs-zapier-vs-power-automate.jpg"
   alt: "Zoe comparing three automation tools on one laptop, thoughtful expression"
+faqs:
+  - q: "What I actually did"
+    a: "The job was deliberately boring: a form submission lands, the row gets written to a sheet, and anything over a set amount emails me so I can eyeball it. Trigger, action, filter. Nothing clever, which is the point — a comparison only means something when each tool faces the same work."
+  - q: "Do this yourself"
+    a: "1. Write the job as one sentence with a trigger and an outcome. \"When a form arrives, save the row and email me if it is over X.\" If it takes two sentences, you are describing two automations. 2. Sort by where you already live. Microsoft 365 shop, use Power Automate. Need branching or many steps on a tight budget, use Make. Fastest possible first win with mainstream apps, use Zapier. 3. Build the "
+  - q: "What failed"
+    a: "Rebuilding the same flow in a second tool to \"compare properly\" was the worst decision of the month. It cost a weekend and taught me nothing the first build had not already shown me. Compare on paper, build once."
+  - q: "Who should skip this"
+    a: "Skip Power Automate entirely if you are not in the Microsoft ecosystem. You would be paying for a license to use a fraction of it."
 ---
 
 {{< audio src="/audio/make-vs-zapier-vs-power-automate.mp3" >}}
